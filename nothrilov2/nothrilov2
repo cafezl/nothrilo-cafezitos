@@ -171,7 +171,8 @@ for _, guiRoot in ipairs(guiRoots) do
                 local main   = gui:FindFirstChild("Main")
                 local header = main and main:FindFirstChild("MainHeader")
                 local title  = header and header:FindFirstChild("title")
-                if title and title:IsA("TextLabel") and title.Text:find("Nothrilo", 1, true) then
+                if title and title:IsA("TextLabel") and (title.Text:find("Nothrilo", 1, true)
+                    or title.Text:find("Gatitoz", 1, true)) then
                     gui:Destroy()
                 end
             end
@@ -576,8 +577,8 @@ do
 
     local shade = Instance.new("Frame")
     shade.Size = UDim2.fromScale(1, 1)
-    shade.BackgroundColor3 = Color3.fromRGB(3, 3, 5)
-    shade.BackgroundTransparency = 0.06
+    shade.BackgroundColor3 = Color3.fromRGB(8, 14, 27)
+    shade.BackgroundTransparency = 0.38
     shade.BorderSizePixel = 0
     shade.Parent = gate
 
@@ -585,42 +586,289 @@ do
     card.Name = "Card"
     card.AnchorPoint = Vector2.new(0.5, 0.5)
     card.Position = UDim2.fromScale(0.5, 0.5)
-    card.Size = UDim2.fromOffset(520, 420)
-    card.BackgroundColor3 = Theme.Background
+    local viewportWidth = 1024
+    pcall(function()
+        if workspace.CurrentCamera then
+            viewportWidth = workspace.CurrentCamera.ViewportSize.X
+        end
+    end)
+    local compactLayout = viewportWidth < 760
+    card.Size = compactLayout and UDim2.fromOffset(420, 700)
+        or UDim2.fromOffset(920, 492)
+    card.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
+    card.BackgroundTransparency = 1
     card.BorderSizePixel = 0
-    card.ClipsDescendants = true
+    card.ClipsDescendants = false
     card.Parent = shade
-    rounded(card, 22)
-    local cardStroke = Instance.new("UIStroke")
-    cardStroke.Thickness = 2
-    cardStroke.Color = Theme.SchemeColor
-    cardStroke.Parent = card
+    rounded(card, 20)
+    local gateScale = Instance.new("UIScale")
+    gateScale.Name = "FitScale"
+    gateScale.Parent = card
+
+    -- Capa nativa: arte estática em 3D, sem downloads ou assets externos.
+    local promo = Instance.new("Frame")
+    promo.Name = "PromoPanel"
+    promo.Position = UDim2.fromOffset(0, 0)
+    promo.Size = compactLayout
+        and UDim2.new(1, 0, 0, 210)
+        or UDim2.new(0.44, -4, 1, 0)
+    promo.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    promo.BorderSizePixel = 0
+    promo.ClipsDescendants = true
+    promo.Parent = card
+    rounded(promo, 20)
+    do
+        local sky = Instance.new("UIGradient")
+        sky.Rotation = 90
+        sky.Color = ColorSequence.new({
+            ColorSequenceKeypoint.new(0, Color3.fromRGB(28, 32, 79)),
+            ColorSequenceKeypoint.new(0.30, Color3.fromRGB(86, 45, 133)),
+            ColorSequenceKeypoint.new(0.51, Color3.fromRGB(238, 116, 117)),
+            ColorSequenceKeypoint.new(0.65, Color3.fromRGB(255, 206, 119)),
+            ColorSequenceKeypoint.new(1, Color3.fromRGB(123, 67, 96)),
+        })
+        sky.Parent = promo
+        local border = Instance.new("UIStroke")
+        border.Color = Color3.fromRGB(246, 211, 145)
+        border.Thickness = 2
+        border.Transparency = 0.12
+        border.Parent = promo
+
+        local function disc(name, x, y, width, color, transparency)
+            local item = Instance.new("Frame")
+            item.Name = name
+            item.AnchorPoint = Vector2.new(0.5, 0.5)
+            item.Position = UDim2.fromScale(x, y)
+            item.Size = UDim2.fromScale(width, width)
+            item.BackgroundColor3 = color
+            item.BackgroundTransparency = transparency or 0
+            item.BorderSizePixel = 0
+            item.ZIndex = 1
+            item.Parent = promo
+            local aspect = Instance.new("UIAspectRatioConstraint")
+            aspect.AspectRatio = 1
+            aspect.Parent = item
+            rounded(item, 1000)
+            return item
+        end
+        disc("SunHalo", 0.58, 0.53, 0.50, Color3.fromRGB(255, 222, 143), 0.83)
+        disc("SunGlow", 0.58, 0.53, 0.36, Color3.fromRGB(255, 229, 146), 0.62)
+        disc("Sun", 0.58, 0.53, 0.22, Color3.fromRGB(255, 243, 177), 0)
+        for _, cloud in ipairs({
+            {-0.04, 0.40, 0.30}, {0.10, 0.42, 0.25}, {0.20, 0.44, 0.17},
+            {0.97, 0.37, 0.28}, {0.85, 0.40, 0.22}, {0.75, 0.42, 0.16},
+        }) do
+            disc("SunsetCloud", cloud[1], cloud[2], cloud[3], Color3.fromRGB(244, 186, 211), 0.25)
+        end
+
+        local scene = Instance.new("ViewportFrame")
+        scene.Name = "CartRideArtwork"
+        scene.Position = UDim2.fromScale(-0.05, 0.24)
+        scene.Size = UDim2.fromScale(1.10, 0.88)
+        scene.BackgroundTransparency = 1
+        scene.BorderSizePixel = 0
+        scene.ZIndex = 2
+        scene.Ambient = Color3.fromRGB(174, 143, 184)
+        scene.LightColor = Color3.fromRGB(255, 218, 157)
+        scene.LightDirection = Vector3.new(-1, -0.7, -1)
+        scene.Parent = promo
+        -- Uma falha de renderização afeta somente a ilustração, nunca a key.
+        local sceneOk = pcall(function()
+            local world = Instance.new("WorldModel")
+            world.Parent = scene
+            local camera = Instance.new("Camera")
+            camera.FieldOfView = 43
+            camera.CFrame = CFrame.lookAt(Vector3.new(19, 15, 26), Vector3.new(-1, 0, -13))
+            camera.Parent = scene
+            scene.CurrentCamera = camera
+
+            local function part(name, size, transform, color, shape)
+                local item = Instance.new("Part")
+                item.Name = name
+                item.Size = size
+                item.CFrame = transform
+                item.Color = color
+                item.Material = Enum.Material.SmoothPlastic
+                item.Anchored = true
+                item.CanCollide = false
+                item.CastShadow = false
+                item.TopSurface = Enum.SurfaceType.Smooth
+                item.BottomSurface = Enum.SurfaceType.Smooth
+                if shape then item.Shape = shape end
+                item.Parent = world
+                return item
+            end
+            local gold = Color3.fromRGB(255, 194, 100)
+            local timber = Color3.fromRGB(121, 76, 66)
+            local steel = Color3.fromRGB(155, 166, 192)
+            for track = 0, 1 do
+                local offset = track == 0 and 0 or -13
+                for index = -11, 9 do
+                    local z = index * 3.5
+                    local x = offset + math.max(0, -z - 6) * 0.12
+                    local frame = CFrame.new(x, 0, z)
+                    part("WoodenSleeper", Vector3.new(8.3, 0.45, 1.3), frame, timber)
+                    for _, railX in ipairs({-2.65, 2.65}) do
+                        part("TrackRail", Vector3.new(0.32, 0.44, 3.6), frame * CFrame.new(railX, 0.43, 0), steel)
+                        part("SunlitRailEdge", Vector3.new(0.40, 0.08, 3.6), frame * CFrame.new(railX, 0.68, 0), gold)
+                    end
+                end
+            end
+            local function cart(base, scale)
+                local function piece(name, size, position, color, shape)
+                    return part(name, size * scale, base * CFrame.new(position * scale), color, shape)
+                end
+                local body = Color3.fromRGB(83, 98, 133)
+                local edge = Color3.fromRGB(189, 202, 218)
+                local dark = Color3.fromRGB(38, 42, 63)
+                piece("CartFloor", Vector3.new(4.9, 0.4, 6), Vector3.new(0, 1.45, 0), dark)
+                for _, x in ipairs({-2.36, 2.36}) do
+                    piece("CartSide", Vector3.new(0.30, 2.4, 6.0), Vector3.new(x, 2.75, 0), body)
+                    piece("CartRim", Vector3.new(0.43, 0.20, 6.2), Vector3.new(x, 4.0, 0), edge)
+                    for _, z in ipairs({-1.9, 1.9}) do
+                        piece("CartWheel", Vector3.new(0.60, 1.45, 1.45), Vector3.new(x * 1.13, 1.03, z), dark, Enum.PartType.Cylinder)
+                        piece("WheelHub", Vector3.new(0.65, 0.55, 0.55), Vector3.new(x * 1.13, 1.03, z), gold, Enum.PartType.Cylinder)
+                    end
+                end
+                for _, z in ipairs({-2.88, 2.88}) do
+                    piece("CartEnd", Vector3.new(4.6, 2.4, 0.30), Vector3.new(0, 2.75, z), body)
+                    piece("CartEndRim", Vector3.new(4.9, 0.20, 0.43), Vector3.new(0, 4.0, z), edge)
+                    for _, x in ipairs({-1.8, 1.8}) do
+                        piece("CartRivet", Vector3.new(0.17, 0.17, 0.18), Vector3.new(x, 2.8, z * 1.06), gold, Enum.PartType.Ball)
+                    end
+                end
+            end
+            cart(CFrame.new(0, 0, 3), 1)
+            cart(CFrame.new(-10, 0, -25), 0.80)
+            -- Alguns studs na borda preservam o visual de brinquedo do mapa.
+            part("FloatingPlatform", Vector3.new(6, 0.8, 58), CFrame.new(8, -1.0, -3), Color3.fromRGB(151, 130, 65))
+            for row = 0, 17 do
+                for column = 0, 2 do
+                    part("PlatformStud", Vector3.new(0.65, 0.15, 0.65), CFrame.new(6 + column * 1.7, -0.51, 23 - row * 3), Color3.fromRGB(201, 169, 83))
+                end
+            end
+        end)
+        if not sceneOk then scene:Destroy() end
+
+        local topShade = Instance.new("Frame")
+        topShade.Size = UDim2.fromScale(1, 0.43)
+        topShade.BackgroundColor3 = Color3.fromRGB(15, 16, 42)
+        topShade.BorderSizePixel = 0
+        topShade.ZIndex = 3
+        topShade.Parent = promo
+        local fade = Instance.new("UIGradient")
+        fade.Rotation = 90
+        fade.Transparency = NumberSequence.new({NumberSequenceKeypoint.new(0, 0.10), NumberSequenceKeypoint.new(1, 1)})
+        fade.Parent = topShade
+
+        local function title(text, y, height, first, last, size)
+            local item = Instance.new("TextLabel")
+            item.Name = text == "Nothrilo V2" and "ArtworkTitle" or "ArtworkSubtitle"
+            item.BackgroundTransparency = 1
+            item.Position = UDim2.new(0, 12, y, 0)
+            item.Size = UDim2.new(1, -24, 0, height)
+            item.Font = Enum.Font.GothamBlack
+            item.Text = text
+            item.TextColor3 = Color3.new(1, 1, 1)
+            item.TextScaled = true
+            item.ZIndex = 4
+            item.Parent = promo
+            local limit = Instance.new("UITextSizeConstraint")
+            limit.MaxTextSize = size
+            limit.MinTextSize = 16
+            limit.Parent = item
+            local outline = Instance.new("UIStroke")
+            outline.Color = Color3.fromRGB(43, 22, 42)
+            outline.Thickness = 2.5
+            outline.Parent = item
+            local gradient = Instance.new("UIGradient")
+            gradient.Rotation = 90
+            gradient.Color = ColorSequence.new(first, last)
+            gradient.Parent = item
+        end
+        title("Nothrilo V2", 0.065, compactLayout and 35 or 48, Color3.fromRGB(255, 247, 193), Color3.fromRGB(255, 184, 73), 42)
+        title("Menu Completo", compactLayout and 0.22 or 0.17, compactLayout and 30 or 42, Color3.fromRGB(255, 237, 252), Color3.fromRGB(243, 105, 203), 34)
+
+        local badge = Instance.new("TextLabel")
+        badge.Name = "ArtworkBadge"
+        badge.AnchorPoint = Vector2.new(0.5, 0)
+        badge.Position = UDim2.fromScale(0.5, compactLayout and 0.39 or 0.29)
+        badge.Size = UDim2.fromOffset(186, 25)
+        badge.BackgroundColor3 = Color3.fromRGB(30, 25, 48)
+        badge.BackgroundTransparency = 0.10
+        badge.BorderSizePixel = 0
+        badge.Font = Enum.Font.GothamSemibold
+        badge.Text = "KEY JNKIE   •   ACESSO 24H"
+        badge.TextSize = 10
+        badge.TextColor3 = Color3.fromRGB(255, 238, 213)
+        badge.ZIndex = 4
+        badge.Parent = promo
+        rounded(badge, 13)
+
+        local footer = Instance.new("Frame")
+        footer.Name = "ArtworkFooter"
+        footer.AnchorPoint = Vector2.new(0, 1)
+        footer.Position = UDim2.fromScale(0, 1)
+        footer.Size = UDim2.new(1, 0, 0, compactLayout and 35 or 62)
+        footer.BackgroundColor3 = Color3.fromRGB(17, 17, 31)
+        footer.BackgroundTransparency = 0.18
+        footer.BorderSizePixel = 0
+        footer.ZIndex = 4
+        footer.Parent = promo
+        local maker = Instance.new("TextLabel")
+        maker.Name = "ArtworkCredit"
+        maker.BackgroundTransparency = 1
+        maker.Position = UDim2.fromOffset(18, 0)
+        maker.Size = UDim2.new(1, -36, 1, 0)
+        maker.Font = Enum.Font.GothamSemibold
+        maker.Text = compactLayout and "Feito por Cafezl" or "CAFEZL\nCriador do Nothrilo"
+        maker.TextSize = compactLayout and 12 or 14
+        maker.TextColor3 = Color3.fromRGB(255, 233, 204)
+        maker.TextXAlignment = Enum.TextXAlignment.Left
+        maker.ZIndex = 5
+        maker.Parent = footer
+    end
+
+    local panel = Instance.new("Frame")
+    panel.Name = "ValidationPanel"
+    panel.Position = compactLayout
+        and UDim2.fromOffset(0, 218)
+        or UDim2.new(0.44, 8, 0, 0)
+    panel.Size = compactLayout
+        and UDim2.new(1, 0, 1, -218)
+        or UDim2.new(0.56, -8, 1, 0)
+    panel.BackgroundColor3 = Color3.fromRGB(20, 29, 47)
+    panel.BorderSizePixel = 0
+    panel.ClipsDescendants = true
+    panel.Parent = card
+    rounded(panel, 20)
+    local panelStroke = Instance.new("UIStroke")
+    panelStroke.Thickness = 1
+    panelStroke.Color = Color3.fromRGB(87, 107, 138)
+    panelStroke.Transparency = 0.26
+    panelStroke.Parent = panel
 
     local header = Instance.new("Frame")
-    header.Size = UDim2.new(1, 0, 0, 68)
-    header.BackgroundColor3 = Theme.Header
+    header.Position = UDim2.fromOffset(0, 0)
+    header.Size = UDim2.new(1, 0, 0, 110)
+    header.BackgroundTransparency = 1
     header.BorderSizePixel = 0
-    header.Parent = card
-    local dot = Instance.new("Frame")
-    dot.Position = UDim2.new(0, 18, 0.5, -6)
-    dot.Size = UDim2.fromOffset(12, 12)
-    dot.BackgroundColor3 = Theme.SchemeColor
-    dot.BorderSizePixel = 0
-    dot.Parent = header
-    rounded(dot, 12)
-    local title = label(header, "Nothrilo V2 • Key JNKIE", 27, 19, Theme.TextColor)
-    title.Position = UDim2.new(0, 42, 0, 8)
-    title.Size = UDim2.new(1, -96, 0, 27)
+    header.Parent = panel
+    local title = label(header, "Nothrilo V2 • Validação\nde Chave", 58, 25, Theme.TextColor)
+    title.Name = "GateTitle"
+    title.Position = UDim2.fromOffset(22, 17)
+    title.Size = UDim2.new(1, -76, 0, 58)
     title.Font = Enum.Font.GothamBold
-    local subtitle = label(header, "Key gratuita • menu completo por 24 horas", 20, 13, Color3.fromRGB(214, 214, 224))
-    subtitle.Position = UDim2.new(0, 42, 0, 36)
-    subtitle.Size = UDim2.new(1, -96, 0, 20)
+    title.TextYAlignment = Enum.TextYAlignment.Top
+    local subtitle = label(header, "Obtenha seu acesso total (24 horas)", 24, 16, Color3.fromRGB(216, 225, 238))
+    subtitle.Position = UDim2.fromOffset(22, 78)
+    subtitle.Size = UDim2.new(1, -44, 0, 24)
     local close = Instance.new("TextButton")
     close.Name = "Close"
-    close.AnchorPoint = Vector2.new(1, 0.5)
-    close.Position = UDim2.new(1, -10, 0.5, 0)
-    close.Size = UDim2.fromOffset(46, 46)
-    close.BackgroundColor3 = Color3.fromRGB(24, 24, 30)
+    close.AnchorPoint = Vector2.new(1, 0)
+    close.Position = UDim2.new(1, -12, 0, 14)
+    close.Size = UDim2.fromOffset(32, 32)
+    close.BackgroundColor3 = Color3.fromRGB(33, 45, 65)
     close.BorderSizePixel = 0
     close.Font = Enum.Font.GothamBold
     close.Text = "×"
@@ -631,58 +879,67 @@ do
 
     local content = Instance.new("ScrollingFrame")
     content.Name = "Content"
-    content.Position = UDim2.fromOffset(0, 68)
-    content.Size = UDim2.new(1, 0, 1, -68)
+    content.Position = UDim2.fromOffset(0, 110)
+    content.Size = UDim2.new(1, 0, 1, -110)
     content.BackgroundTransparency = 1
     content.BorderSizePixel = 0
-    content.ScrollBarThickness = 5
+    content.ScrollBarThickness = 4
     content.ScrollBarImageColor3 = Theme.SchemeColor
     content.AutomaticCanvasSize = Enum.AutomaticSize.Y
     content.CanvasSize = UDim2.new()
-    content.Parent = card
+    content.Parent = panel
     local padding = Instance.new("UIPadding")
-    padding.PaddingLeft = UDim.new(0, 18)
-    padding.PaddingRight = UDim.new(0, 18)
-    padding.PaddingTop = UDim.new(0, 14)
-    padding.PaddingBottom = UDim.new(0, 16)
+    padding.PaddingLeft = UDim.new(0, 22)
+    padding.PaddingRight = UDim.new(0, 22)
+    padding.PaddingTop = UDim.new(0, 4)
+    padding.PaddingBottom = UDim.new(0, 12)
     padding.Parent = content
     local layout = Instance.new("UIListLayout")
     layout.HorizontalAlignment = Enum.HorizontalAlignment.Center
     layout.SortOrder = Enum.SortOrder.LayoutOrder
-    layout.Padding = UDim.new(0, 10)
+    layout.Padding = UDim.new(0, 8)
     layout.Parent = content
 
-    local intro = label(content, "Conclua a etapa da Linkvertise pelo JNKIE e cole a key aqui. A validação é feita pelo serviço oficial.", 58, 15, Color3.fromRGB(238, 238, 244))
-    intro.LayoutOrder = 1
+    local linkGreen = Color3.fromRGB(38, 190, 119)
+    local linkBlue = Color3.fromRGB(191, 216, 243)
+    local fieldBlue = Color3.fromRGB(35, 43, 64)
     local providerButton = Instance.new("TextButton")
     providerButton.Name = "linkvertise"
-    providerButton.Size = UDim2.new(1, 0, 0, 54)
-    providerButton.BackgroundColor3 = Theme.ElementColor
+    providerButton.Size = UDim2.new(1, 0, 0, 44)
+    providerButton.BackgroundColor3 = linkGreen
     providerButton.BorderSizePixel = 0
     providerButton.Font = Enum.Font.GothamBold
-    providerButton.Text = "Linkvertise 🔗  •  GERAR LINK"
-    providerButton.TextColor3 = Theme.TextColor
-    providerButton.TextSize = 14
-    providerButton.LayoutOrder = 2
+    providerButton.Text = "🔗  1. GERAR LINK LINKVERTISE"
+    providerButton.TextColor3 = Color3.fromRGB(248, 255, 251)
+    providerButton.TextSize = 13
+    providerButton.LayoutOrder = 1
     providerButton.Parent = content
     rounded(providerButton, 12)
     local providerStroke = Instance.new("UIStroke")
-    providerStroke.Color = Theme.SchemeColor
-    providerStroke.Transparency = 0.18
+    providerStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+    providerStroke.Color = linkGreen
+    providerStroke.Transparency = 0.08
     providerStroke.Parent = providerButton
+
+    local linkLabel = label(content, "Link gerado:", 20, 14, Color3.fromRGB(222, 232, 245))
+    linkLabel.Font = Enum.Font.GothamSemibold
+    linkLabel.LayoutOrder = 2
 
     local keyLink = Instance.new("TextBox")
     keyLink.Name = "KeyLink"
-    keyLink.Size = UDim2.new(1, 0, 0, 46)
-    keyLink.BackgroundColor3 = Theme.ElementColor
+    keyLink.Size = UDim2.new(1, 0, 0, 44)
+    keyLink.BackgroundColor3 = fieldBlue
     keyLink.BorderSizePixel = 0
     keyLink.ClearTextOnFocus = false
     keyLink.Font = Enum.Font.Code
-    keyLink.PlaceholderText = "O link do JNKIE aparece aqui"
-    keyLink.PlaceholderColor3 = Color3.fromRGB(188, 188, 201)
+    keyLink.TextEditable = false
+    keyLink.PlaceholderText = "O link gerado aparece aqui..."
+    keyLink.PlaceholderColor3 = Color3.fromRGB(188, 198, 216)
     keyLink.Text = ""
     keyLink.TextColor3 = Theme.TextColor
-    keyLink.TextSize = 13
+    keyLink.TextSize = 12
+    keyLink.TextXAlignment = Enum.TextXAlignment.Left
+    keyLink.TextWrapped = false
     keyLink.TextTruncate = Enum.TextTruncate.AtEnd
     keyLink.LayoutOrder = 3
     keyLink.Parent = content
@@ -691,44 +948,136 @@ do
     linkPadding.PaddingLeft = UDim.new(0, 12)
     linkPadding.PaddingRight = UDim.new(0, 12)
     linkPadding.Parent = keyLink
+    local keyLinkStroke = Instance.new("UIStroke")
+    keyLinkStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+    keyLinkStroke.Color = linkBlue
+    keyLinkStroke.Transparency = 0.18
+    keyLinkStroke.Parent = keyLink
 
+    local copyLink = Instance.new("TextButton")
+    copyLink.Name = "CopyLink"
+    copyLink.Size = UDim2.new(1, 0, 0, 34)
+    copyLink.BackgroundColor3 = linkBlue
+    copyLink.BorderSizePixel = 0
+    copyLink.Font = Enum.Font.GothamBold
+    copyLink.Text = "COPIAR LINK"
+    copyLink.TextColor3 = Color3.fromRGB(17, 25, 38)
+    copyLink.TextSize = 12
+    copyLink.LayoutOrder = 4
+    copyLink.Parent = content
+    rounded(copyLink, 10)
+    local copyLinkStroke = Instance.new("UIStroke")
+    copyLinkStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+    copyLinkStroke.Color = linkBlue
+    copyLinkStroke.Transparency = 0.16
+    copyLinkStroke.Parent = copyLink
+
+    local sessionKey = configValue("SCRIPT_KEY", "")
     local input = Instance.new("TextBox")
     input.Name = "KeyInput"
-    input.Size = UDim2.new(1, 0, 0, 52)
-    input.BackgroundColor3 = Theme.ElementColor
+    input.Size = UDim2.new(1, 0, 0, 44)
+    input.BackgroundColor3 = fieldBlue
     input.BorderSizePixel = 0
     input.ClearTextOnFocus = false
     input.Font = Enum.Font.RobotoMono
-    input.PlaceholderText = "Cole sua key do JNKIE aqui"
-    input.PlaceholderColor3 = Color3.fromRGB(195, 195, 208)
-    input.Text = ""
+    input.PlaceholderText = "2. COLE A CHAVE DO JNKIE AQUI"
+    input.PlaceholderColor3 = Color3.fromRGB(195, 201, 216)
+    input.Text = sessionKey
     input.TextColor3 = Theme.TextColor
-    input.TextSize = 15
-    input.LayoutOrder = 4
+    input.TextSize = 13
+    input.TextXAlignment = Enum.TextXAlignment.Left
+    input.TextWrapped = false
+    input.LayoutOrder = 5
     input.Parent = content
     rounded(input, 12)
     local inputPadding = Instance.new("UIPadding")
-    inputPadding.PaddingLeft = UDim.new(0, 14)
-    inputPadding.PaddingRight = UDim.new(0, 14)
+    inputPadding.PaddingLeft = UDim.new(0, 12)
+    inputPadding.PaddingRight = UDim.new(0, 12)
     inputPadding.Parent = input
+    local inputStroke = Instance.new("UIStroke")
+    inputStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+    inputStroke.Color = linkBlue
+    inputStroke.Transparency = 0.32
+    inputStroke.Parent = input
 
     local verify = Instance.new("TextButton")
     verify.Name = "Verify"
-    verify.Size = UDim2.new(1, 0, 0, 52)
-    verify.BackgroundColor3 = Theme.SchemeColor
+    verify.Size = UDim2.new(1, 0, 0, 46)
+    verify.BackgroundTransparency = 1
     verify.BorderSizePixel = 0
     verify.Font = Enum.Font.GothamBold
-    verify.Text = "VALIDAR E ABRIR O NOTHRILO V2"
-    verify.TextColor3 = Color3.fromRGB(8, 8, 10)
-    verify.TextSize = 14
-    verify.LayoutOrder = 5
+    verify.Text = ""
+    verify.TextColor3 = Color3.fromRGB(255, 255, 255)
+    verify.TextSize = 13
+    verify.LayoutOrder = 6
     verify.Parent = content
     rounded(verify, 13)
+    local verifyFill = Instance.new("Frame")
+    verifyFill.Size = UDim2.fromScale(1, 1)
+    verifyFill.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+    verifyFill.BorderSizePixel = 0
+    verifyFill.ZIndex = 1
+    verifyFill.Parent = verify
+    rounded(verifyFill, 13)
+    local verifyGradient = Instance.new("UIGradient")
+    verifyGradient.Color = ColorSequence.new({
+        ColorSequenceKeypoint.new(0, Color3.fromRGB(255, 0, 168)),
+        ColorSequenceKeypoint.new(1, Color3.fromRGB(166, 56, 255)),
+    })
+    verifyGradient.Parent = verifyFill
+    local verifyText = label(verify, "VALIDAR KEY E ABRIR O NOTHRILO V2", 46, 13, Color3.fromRGB(255, 255, 255))
+    verifyText.Name = "ButtonText"
+    verifyText.Font = Enum.Font.GothamBold
+    verifyText.TextXAlignment = Enum.TextXAlignment.Center
+    verifyText.ZIndex = 2
 
-    local status = label(content, "", 56, 14, Color3.fromRGB(232, 232, 240))
-    status.LayoutOrder = 6
-    local footer = label(content, "🔒 Nenhuma senha é pedida. O segredo do JNKIE fica no painel do serviço.", 42, 13, Color3.fromRGB(205, 205, 216))
-    footer.LayoutOrder = 7
+    local status = label(content, "", 46, 13, Color3.fromRGB(232, 232, 240))
+    status.Name = "GateStatus"
+    status.LayoutOrder = 7
+    local footer = label(content, "🔒 A validação é feita pelo JNKIE. Nunca informe sua senha.", 30, 12, Color3.fromRGB(205, 205, 216))
+    footer.LayoutOrder = 8
+
+    -- Ajusta o conjunto à janela, inclusive ao girar o celular ou trocar câmera.
+    local function fitGate()
+        if not isAlive() then return end
+        local camera = workspace.CurrentCamera
+        local size = camera and camera.ViewportSize or Vector2.new(1024, 768)
+        if size.X <= 0 or size.Y <= 0 then return end
+        compactLayout = size.X < 760 and size.Y > size.X
+        local width, height = compactLayout and 420 or 920, compactLayout and 718 or 492
+        card.Size = UDim2.fromOffset(width, height)
+        promo.Size = compactLayout and UDim2.new(1, 0, 0, 210) or UDim2.new(0.44, -4, 1, 0)
+        panel.Position = compactLayout and UDim2.fromOffset(0, 226) or UDim2.new(0.44, 12, 0, 0)
+        panel.Size = compactLayout and UDim2.new(1, 0, 0, 492) or UDim2.new(0.56, -12, 1, 0)
+        local artTitle = promo:FindFirstChild("ArtworkTitle")
+        local artSubtitle = promo:FindFirstChild("ArtworkSubtitle")
+        local artBadge = promo:FindFirstChild("ArtworkBadge")
+        local artFooter = promo:FindFirstChild("ArtworkFooter")
+        if artTitle then artTitle.Size = UDim2.new(1, -24, 0, compactLayout and 35 or 48) end
+        if artSubtitle then
+            artSubtitle.Position = UDim2.new(0, 12, compactLayout and 0.22 or 0.17, 0)
+            artSubtitle.Size = UDim2.new(1, -24, 0, compactLayout and 30 or 42)
+        end
+        if artBadge then artBadge.Position = UDim2.fromScale(0.5, compactLayout and 0.39 or 0.29) end
+        if artFooter then
+            artFooter.Size = UDim2.new(1, 0, 0, compactLayout and 35 or 62)
+            local credit = artFooter:FindFirstChild("ArtworkCredit")
+            if credit then
+                credit.Text = compactLayout and "Feito por Cafezl" or "CAFEZL\nCriador do Nothrilo"
+                credit.TextSize = compactLayout and 12 or 14
+            end
+        end
+        gateScale.Scale = math.min(1, (size.X - 28) / width, (size.Y - 28) / height)
+    end
+    local viewportConnection
+    local function watchViewport()
+        if viewportConnection then viewportConnection:Disconnect() end
+        local camera = workspace.CurrentCamera
+        if camera then viewportConnection = connect(camera:GetPropertyChangedSignal("ViewportSize"), fitGate) end
+        fitGate()
+    end
+    connect(workspace:GetPropertyChangedSignal("CurrentCamera"), watchViewport)
+    watchViewport()
 
     local function setStatus(text, kind)
         status.Text = text
@@ -737,37 +1086,101 @@ do
             or Color3.fromRGB(232, 232, 240)
     end
 
+    local validating = false
+    local linkBusy = false
+    local lastLinkAt = -math.huge
+    local LINK_COOLDOWN = 3
+
     local function setBusy(busy)
-        providerButton.Active = not busy
-        providerButton.AutoButtonColor = not busy
+        validating = busy
+        local enabled = not busy and not linkBusy
+        providerButton.Active = enabled
+        providerButton.AutoButtonColor = enabled
+        copyLink.Active = enabled
+        copyLink.AutoButtonColor = enabled
         verify.Active = not busy
         verify.AutoButtonColor = not busy
-        verify.Text = busy and "VERIFICANDO..." or "VALIDAR E ABRIR O NOTHRILO V2"
-        pcall(function() input.TextEditable = not busy end)
+        verifyText.Text = busy and "VERIFICANDO..." or "VALIDAR KEY E ABRIR O NOTHRILO V2"
+        pcall(function() input.TextEditable = not busy and not linkBusy end)
+    end
+
+    local function setLinkBusy(busy)
+        linkBusy = busy
+        local enabled = not busy and not validating
+        providerButton.Active = enabled
+        providerButton.AutoButtonColor = enabled
+        copyLink.Active = enabled
+        copyLink.AutoButtonColor = enabled
+        pcall(function() input.TextEditable = not busy and not validating end)
+        providerButton.Text = busy and "GERANDO LINK..." or "🔗  1. GERAR LINK LINKVERTISE"
+    end
+
+    local function explainJunkieError(value, fallback)
+        local raw = tostring(value or "")
+        local upper = raw:upper()
+        if upper:find("RATE_LIMIT", 1, true) or upper:find("429", 1, true) then
+            return "O JNKIE limitou novos links. Aguarde alguns minutos e tente novamente."
+        elseif upper == "KEY_INVALID" then
+            return "Essa key não foi encontrada. Gere uma nova e cole o valor completo."
+        elseif upper == "KEY_EXPIRED" then
+            return "Essa key expirou. Gere outra pelo botão acima."
+        elseif upper == "HWID_MISMATCH" then
+            return "Essa key está vinculada a outro dispositivo/executor."
+        elseif upper == "SERVICE_MISMATCH" or upper == "SERVICE_NOT_FOUND" then
+            return "A key não pertence ao serviço Nothrilo V2."
+        elseif upper:find("HTTP 400", 1, true) then
+            return "O JNKIE recusou o valor. Cole a key exibida no fim do fluxo."
+        end
+        return raw ~= "" and raw or fallback
     end
 
     connect(providerButton.Activated, function()
-        if not isAlive() then return end
-        local link, err = invoke("get_key_link")
-        if type(link) ~= "string" or link == "" then
-            setStatus("O JNKIE não gerou um link agora. " .. tostring(err or "Tente novamente em alguns minutos."), "bad")
+        if not isAlive() or linkBusy or validating then return end
+        local remaining = LINK_COOLDOWN - (os.clock() - lastLinkAt)
+        if remaining > 0 then
+            setStatus("Aguarde " .. math.ceil(remaining) .. "s antes de gerar outro link.", nil)
             return
         end
-        keyLink.Text = link
+        lastLinkAt = os.clock()
+        setLinkBusy(true)
+        setStatus("Gerando um link seguro no JNKIE...", nil)
+        task.spawn(function()
+            local link, err = invoke("get_key_link")
+            if not isAlive() then return end
+            setLinkBusy(false)
+            if type(link) ~= "string" or link == "" then
+                setStatus(explainJunkieError(err, "O JNKIE não gerou um link agora. Tente novamente em alguns minutos."), "bad")
+                return
+            end
+            keyLink.Text = link
+            if copyText(link) then
+                setStatus("Link pronto e copiado. Abra no navegador, conclua o fluxo e cole a key abaixo.", "good")
+            else
+                setStatus("Link pronto. Abra-o no navegador, conclua o fluxo e cole a key abaixo.", nil)
+            end
+        end)
+    end)
+
+    connect(copyLink.Activated, function()
+        if not isAlive() then return end
+        local link = tostring(keyLink.Text or ""):match("^%s*(.-)%s*$")
+        if link == "" then
+            setStatus("Gere o link primeiro usando o botão acima.", "bad")
+            return
+        end
         if copyText(link) then
-            setStatus("Link JNKIE copiado. Conclua e cole a key aqui.", "good")
+            setStatus("Link copiado. Conclua o fluxo no navegador.", "good")
         else
-            setStatus("Abra o link acima no navegador, conclua e volte com a key.", nil)
-            pcall(function()
-                keyLink:CaptureFocus()
-                keyLink.CursorPosition = #keyLink.Text + 1
-                keyLink.SelectionStart = 1
-            end)
+            setStatus("Não consegui copiar automaticamente; selecione o link acima.", nil)
         end
     end)
 
     local function verifyKey()
-        if not isAlive() or attempts >= 5 then return end
+        if not isAlive() or validating or linkBusy then return end
+        if attempts >= 5 then
+            setStatus("Limite de tentativas nesta execução. Feche e reabra para tentar novamente.", "bad")
+            return
+        end
         local value = tostring(input.Text or ""):match("^%s*(.-)%s*$")
         if value == "" then
             setStatus("Cole uma key do JNKIE antes de validar.", "bad")
@@ -782,6 +1195,7 @@ do
             local valid = type(result) == "table"
                 and (result.valid == true or result.success == true or result.active == true)
             if valid then
+                pcall(function() suiteEnvironment.SCRIPT_KEY = value end)
                 setStatus("Key aprovada. Abrindo o Nothrilo V2...", "good")
                 accepted = true
                 task.wait(0.45)
@@ -789,10 +1203,7 @@ do
             else
                 setBusy(false)
                 local message = type(result) == "table" and (result.error or result.message) or err
-                if tostring(message):lower():find("http 400", 1, true) then
-                    message = "Esse valor foi recusado pelo JNKIE. Cole a key exibida depois de concluir o fluxo, não o ID da URL."
-                end
-                setStatus(tostring(message or "Key inválida ou expirada."), "bad")
+                setStatus(explainJunkieError(message, "Key inválida ou expirada."), "bad")
             end
         end)
     end
@@ -801,14 +1212,25 @@ do
     connect(input.FocusLost, function(enterPressed)
         if enterPressed then verifyKey() end
     end)
+    connect(input:GetPropertyChangedSignal("Text"), function()
+        if not isAlive() or validating or linkBusy then return end
+        local value = tostring(input.Text or ""):match("^%s*(.-)%s*$")
+        if value == "" then
+            setStatus("Cole a key recebida depois de concluir o fluxo.", nil)
+        else
+            setStatus("Key preenchida. Clique em validar para continuar.", nil)
+        end
+    end)
     connect(close.Activated, function()
         gateClosed = true
     end)
 
     if not configured then
         setStatus("Configure NOTHRILO_JNKIE_IDENTIFIER com o identificador do seu serviço JNKIE.", "bad")
+    elseif sessionKey ~= "" then
+        setStatus("Key desta sessão encontrada. Clique em validar para continuar.", "good")
     else
-        setStatus("Escolha Linkvertise para gerar sua key gratuita.", nil)
+        setStatus("Clique em GERAR LINK para começar.", nil)
     end
 
     repeat task.wait(0.05) until gateClosed or not isAlive()
@@ -4348,7 +4770,7 @@ task.delay(0.3, function()
     addShortcutBadge("B  •  Boost do Carrinho",     "B")
     addShortcutBadge("NumPad 1/2/3  •  Checkpoints","1/2/3")
     addShortcutBadge("K  •  Minimizar / Abrir",     "K")
-    addShortcutBadge("X  •  Fechar o Nothrilo",     "X")
+                    addShortcutBadge("X  •  Fechar o Nothrilo",     "X")
 end)
 
 -- =============================================================================
