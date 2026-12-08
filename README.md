@@ -113,7 +113,7 @@ Jogo: [Natural Disaster Survival](https://www.roblox.com/games/189707)
 Loadstring do ScriptBlox:
 
 ~~~lua
-loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/ebea6u/4hb23EbncEpS0byf"))()
+loadstring(game:HttpGet("https://cdn.luaprotect.dev/u/ebea56/4hb23EbncEpS0byf"))()
 ~~~
 
 ---
