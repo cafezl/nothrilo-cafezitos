@@ -96,6 +96,21 @@ Escolha um projeto, veja a capa, confira os recursos e abra a publicação compl
 Interface responsiva para PC e mobile. Sem coleta de dados.
 
 
+### 🎮 Sobre este jogo
+
+**cart ride around nothing** — Você consegue andar de carrinho ao redor do nada? O jogo pode ser bem difícil, mas uma das chaves do sucesso é ter muito cuidado nas lombadas e curvas.
+
+#### Informações
+
+| | |
+|---|---|
+| Desenvolvedor | OneSkyVed |
+| Visitas | 542,8 mi |
+| Gênero | Aventura / Obby e plataforma |
+| Criado | 20/8/2022 |
+| Tamanho do servidor | 20 |
+| Maturidade do conteúdo | Leve |
+
 <p align="center"><sub>Versão V10 · Funciona em qualquer executor</sub></p>
 
 ---
@@ -138,6 +153,22 @@ Interface responsiva para PC e mobile. Sem coleta de dados.
 Menu independente, organizado e com abertura no Poema. As proteções são locais; o funcionamento dos recursos depende das regras do jogo.
 
 
+### 🎮 Sobre este jogo
+
+**Sobrevivência de Desastres Naturais** — Rápido, corra em círculos! Sua vida depende disso!
+
+#### Informações
+
+| | |
+|---|---|
+| Desenvolvedor | Stickmasterluke |
+| Visitas | 4,6 bi |
+| Gênero | Sobrevivência |
+| Criado | 28/3/2008 |
+| Atualizado | 24/11/2026 |
+| Tamanho do servidor | 30 |
+| Maturidade do conteúdo | Mínima |
+
 <p align="center"><sub>Versão V12 · Funciona em qualquer executor</sub></p>
 
 ---
@@ -172,6 +203,20 @@ Menu independente, organizado e com abertura no Poema. As proteções são locai
 
 Menu independente com interface personalizada. Chave gratuita com validade de 24 horas pelo LuaProtect. As proteções são locais; o funcionamento dos recursos depende das regras do jogo.
 
+
+### 🎮 Sobre este jogo
+
+**DOORS** — Um jogo de terror que envolve portas. Recomendamos entrar sem guia; use cada morte como lição. Sons altos e luzes piscando à frente! Fones de ouvido e gráficos no máximo recomendados.
+
+#### Informações
+
+| | |
+|---|---|
+| Desenvolvedor | LSPLASH |
+| Visitas | 8,1 bi |
+| Gênero | Terror / Sobrevivência |
+| Criado | 14/3/2021 |
+| Atualizado | 27/11/2026 |
 
 <p align="center"><sub>Versão V4 · Funciona em qualquer executor</sub></p>
 
@@ -211,6 +256,22 @@ Interface para computador e celular. Ordem das abas: Poema → Proteção → Ty
 🎉 **Domingo e segunda: acesso grátis sem chave!** Nos outros dias, chave gratuita de 24 horas. As proteções locais e a coleta de itens dependem das regras do jogo.
 
 
+### 🎮 Sobre este jogo
+
+**Giga Mansion Tycoon** — Bem-vindo a Blockywood! Construa suas casas dos sonhos: uma moderna Giga Mansão, casa de praia, Giga Villa e até um GIGA IATE! Compre carros esportivos de luxo, helicópteros e muito mais. O tycoon com mais botões do Roblox e as maiores casas/mansões do Roblox!
+
+#### Informações
+
+| | |
+|---|---|
+| Desenvolvedor | Loaded Studios |
+| Visitas | 348,1 mi |
+| Gênero | Simulação / Tycoon |
+| Criado | 29/7/2023 |
+| Atualizado | 5/11/2026 |
+| Tamanho do servidor | 6 |
+| Maturidade do conteúdo | Mínima |
+
 <p align="center"><sub>Versão V13 · Funciona em qualquer executor</sub></p>
 
 ---
@@ -246,6 +307,17 @@ Interface para computador e celular. Ordem das abas: Poema → Proteção → Ty
 
 Sistema de chave LuaProtect: conclua os passos, receba sua chave e cole no campo quando o script pedir. As proteções locais dependem das regras do jogo.
 
+
+### 🎮 Sobre este jogo
+
+**+1 Money Per Click** — Clique para ganhar dinheiro, suba de nível, faça rebirths, abra ovos e colete pets. Atualizações semanais.
+
+#### Informações
+
+| | |
+|---|---|
+| Desenvolvedor | SimpleSim |
+| Gênero | Clicker / Simulador |
 
 <p align="center"><sub>Versão V6 · Funciona em qualquer executor</sub></p>
 
