@@ -21,14 +21,16 @@ Escolha um projeto, veja a capa, confira os recursos e abra a publicação compl
       <strong><a href="#cafezitos-v10">☕ Cafezitos — Definitive Edition</a></strong><br>
       <a href="https://www.roblox.com/games/10660791703">Cart Ride Around Nothing</a> ·
       <a href="https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909">ScriptBlox ↗</a><br>
-      <a href="https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909"><img src="https://scriptblox.com/badge/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909" alt="Reviewed on ScriptBlox"></a>
+      <a href="https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909"><img src="https://scriptblox.com/badge/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909" alt="Reviewed on ScriptBlox"></a><br>
+      <a href="https://www.youtube.com/watch?v=znpPmNiJh9Q"><img src="https://img.shields.io/badge/YouTube-Gameplay-FF0000?logo=youtube&logoColor=white" alt="Gameplay no YouTube"></a>
     </td>
     <td align="center" width="50%">
       <a href="#desastres-v12"><img src="thumbnail/new-desastres.jpg" width="420" alt="Capa de Desastres V12"></a><br>
       <strong><a href="#desastres-v12">🌪️ Desastres — Definitive Edition</a></strong><br>
       <a href="https://www.roblox.com/games/189707">Natural Disaster Survival</a> ·
       <a href="https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234">ScriptBlox ↗</a><br>
-      <a href="https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234"><img src="https://scriptblox.com/badge/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234" alt="Reviewed on ScriptBlox"></a>
+      <a href="https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234"><img src="https://scriptblox.com/badge/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234" alt="Reviewed on ScriptBlox"></a><br>
+      <a href="https://www.youtube.com/watch?v=2q8fFsBd1fM"><img src="https://img.shields.io/badge/YouTube-Gameplay-FF0000?logo=youtube&logoColor=white" alt="Gameplay no YouTube"></a>
     </td>
   </tr>
   <tr>
@@ -37,14 +39,16 @@ Escolha um projeto, veja a capa, confira os recursos e abra a publicação compl
       <strong><a href="#doors-v4">🚪 Doors — Definitive Edition</a></strong><br>
       <a href="https://www.roblox.com/games/6516141723">DOORS</a> ·
       <a href="https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035">ScriptBlox ↗</a><br>
-      <a href="https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035"><img src="https://scriptblox.com/badge/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035" alt="Reviewed on ScriptBlox"></a>
+      <a href="https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035"><img src="https://scriptblox.com/badge/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035" alt="Reviewed on ScriptBlox"></a><br>
+      <a href="https://www.youtube.com/watch?v=VUXIqiQhgmw"><img src="https://img.shields.io/badge/YouTube-Gameplay-FF0000?logo=youtube&logoColor=white" alt="Gameplay no YouTube"></a>
     </td>
     <td align="center" width="50%">
       <a href="#giga-mansao-v13"><img src="thumbnail/giga-mansao-v13.jpg" width="420" alt="Capa do Giga Mansão Tycoon V13"></a><br>
       <strong><a href="#giga-mansao-v13">🏰 Giga Mansão — Definitive Edition</a></strong><br>
       <a href="https://www.roblox.com/games/14238596528">Giga Mansion Tycoon</a> ·
       <a href="https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235">ScriptBlox ↗</a><br>
-      <a href="https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235"><img src="https://scriptblox.com/badge/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235" alt="Reviewed on ScriptBlox"></a>
+      <a href="https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235"><img src="https://scriptblox.com/badge/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235" alt="Reviewed on ScriptBlox"></a><br>
+      <a href="https://www.youtube.com/watch?v=Fur8YuCWNJo"><img src="https://img.shields.io/badge/YouTube-Gameplay-FF0000?logo=youtube&logoColor=white" alt="Gameplay no YouTube"></a>
     </td>
   </tr>
   <tr>
