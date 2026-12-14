@@ -75,6 +75,8 @@ Escolha um projeto, veja a capa, confira os recursos e abra a publicação compl
   &nbsp; · &nbsp;
   <a href="https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909">Ver publicação</a>
   <br><br>
+  <a href="https://www.youtube.com/watch?v=znpPmNiJh9Q"><img src="https://img.shields.io/badge/YouTube-Gameplay-FF0000?logo=youtube&logoColor=white" alt="Gameplay no YouTube"></a>
+  <br><br>
   <a href="https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909"><img src="https://scriptblox.com/badge/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909" alt="Reviewed on ScriptBlox"></a>
   <br>
   <img src="thumbnail/cafezitos-v10.jpg" width="820" alt="Capa do Cafezitos V10">
@@ -134,6 +136,8 @@ Interface responsiva para PC e mobile. Sem coleta de dados.
   &nbsp; · &nbsp;
   <a href="https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234">Ver publicação</a>
   <br><br>
+  <a href="https://www.youtube.com/watch?v=2q8fFsBd1fM"><img src="https://img.shields.io/badge/YouTube-Gameplay-FF0000?logo=youtube&logoColor=white" alt="Gameplay no YouTube"></a>
+  <br><br>
   <a href="https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234"><img src="https://scriptblox.com/badge/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234" alt="Reviewed on ScriptBlox"></a>
   <br>
   <img src="thumbnail/new-desastres.jpg" width="820" alt="Capa de Desastres V12">
@@ -185,6 +189,8 @@ Menu independente, organizado e com abertura no Poema. As proteções são locai
   &nbsp; · &nbsp;
   <a href="https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035">Ver publicação</a>
   <br><br>
+  <a href="https://www.youtube.com/watch?v=VUXIqiQhgmw"><img src="https://img.shields.io/badge/YouTube-Gameplay-FF0000?logo=youtube&logoColor=white" alt="Gameplay no YouTube"></a>
+  <br><br>
   <a href="https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035"><img src="https://scriptblox.com/badge/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035" alt="Reviewed on ScriptBlox"></a>
   <br>
   <img src="thumbnail/doors-v4.jpg" width="820" alt="Capa do DOORS V4">
@@ -233,6 +239,8 @@ Menu independente com interface personalizada. Chave gratuita com validade de 24
   <a href="https://www.roblox.com/games/14238596528">🎮 Giga Mansion Tycoon</a>
   &nbsp; · &nbsp;
   <a href="https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235">Ver publicação</a>
+  <br><br>
+  <a href="https://www.youtube.com/watch?v=Fur8YuCWNJo"><img src="https://img.shields.io/badge/YouTube-Gameplay-FF0000?logo=youtube&logoColor=white" alt="Gameplay no YouTube"></a>
   <br><br>
   <a href="https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235"><img src="https://scriptblox.com/badge/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235" alt="Reviewed on ScriptBlox"></a>
   <br>
