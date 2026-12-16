@@ -1,0 +1,970 @@
+"use strict";
+const catalog = {
+  "ui": {
+    "pt": {
+      "home": "Início",
+      "catalog": "Catálogo",
+      "saved": "Favoritos",
+      "lang": "Idioma",
+      "light": "Tema claro",
+      "dark": "Tema escuro",
+      "edition": "Especial de Natal",
+      "intro": "Explore os projetos do Cafezl para Roblox, com menus traduzidos em 7 idiomas.",
+      "explore": "Explorar catálogo",
+      "videos": "Vídeos",
+      "search": "Buscar projeto ou jogo",
+      "all": "Todos",
+      "adventure": "Aventura",
+      "survival": "Sobrevivência",
+      "tycoon": "Tycoon",
+      "see": "Ver detalhes",
+      "back": "Voltar ao catálogo",
+      "fav": "Adicionar aos favoritos",
+      "unfav": "Remover dos favoritos",
+      "about": "Destaques",
+      "play": "Abrir no Roblox",
+      "video": "Ver gameplay",
+      "publication": "Publicação",
+      "languages": "Idiomas",
+      "region": "País ou região",
+      "translations": "7 idiomas de interface",
+      "translationNote": "As bandeiras mostram as regiões. Algumas regiões compartilham o mesmo idioma.",
+      "start": "O menu começa em português do Brasil. Para mudar, use a bandeira no canto superior esquerdo.",
+      "controls": "Controles",
+      "device": "Teclado, toque e controle",
+      "shortcut": "L3 + R3 abre ou minimiza o menu.",
+      "clear": "Limpar filtros",
+      "empty": "Nenhum projeto encontrado",
+      "noFav": "Use o coração para guardar seus projetos favoritos neste navegador.",
+      "close": "Fechar",
+      "more": "Ver projetos",
+      "by": "Criado por Cafezl",
+      "skip": "Ir para o catálogo",
+      "results": "Resultados",
+      "settings": "Preferências",
+      "motionOn": "Ativar neve",
+      "motionOff": "Pausar neve",
+      "type": "Tipo de jogo",
+      "copy": "Copiar link",
+      "copied": "Link copiado",
+      "previous": "Anterior",
+      "next": "Próximo",
+      "watch": "Com vídeo",
+      "featured": "Em destaque",
+      "desc": "Descrição",
+      "controlsTitle": "Como navegar",
+      "choose": "Escolha um idioma",
+      "visit": "Visitar canal",
+      "catalogTitle": "Projetos",
+      "menu": "Menu",
+      "local": "Os favoritos ficam salvos neste navegador.",
+      "soon": "Mais projetos em breve",
+      "summary": "38 países · 40 opções regionais",
+      "langLabel": "Português"
+    },
+    "en": {
+      "home": "Home",
+      "catalog": "Catalog",
+      "saved": "Favorites",
+      "lang": "Language",
+      "light": "Light theme",
+      "dark": "Dark theme",
+      "edition": "Christmas Special",
+      "intro": "Explore Cafezl’s Roblox collection. Six menus with translations in seven languages.",
+      "explore": "Explore the catalog",
+      "videos": "Videos",
+      "search": "Search for a project or game",
+      "all": "All",
+      "adventure": "Adventure",
+      "survival": "Survival",
+      "tycoon": "Tycoon",
+      "see": "View details",
+      "back": "Back to catalog",
+      "fav": "Add to favorites",
+      "unfav": "Remove from favorites",
+      "about": "Highlights",
+      "play": "Open in Roblox",
+      "video": "Watch gameplay",
+      "publication": "Post",
+      "languages": "Languages",
+      "region": "Country or region",
+      "translations": "7 interface languages",
+      "translationNote": "Flags represent regions. Some regions share a language.",
+      "start": "The menu opens in Brazilian Portuguese. Use the flag in the top left to switch languages.",
+      "controls": "Controls",
+      "device": "Keyboard, touch, and controller",
+      "shortcut": "L3 + R3 opens or minimizes the menu.",
+      "clear": "Clear filters",
+      "empty": "No projects found",
+      "noFav": "Select the heart to save your favorite projects in this browser.",
+      "close": "Close",
+      "more": "View projects",
+      "by": "Created by Cafezl",
+      "skip": "Skip to catalog",
+      "results": "Results",
+      "settings": "Preferences",
+      "motionOn": "Turn on snow",
+      "motionOff": "Pause snow",
+      "type": "Game genre",
+      "copy": "Copy link",
+      "copied": "Link copied",
+      "previous": "Previous",
+      "next": "Next",
+      "watch": "With video",
+      "featured": "Featured",
+      "desc": "Description",
+      "controlsTitle": "How to navigate",
+      "choose": "Choose a language",
+      "visit": "Visit channel",
+      "catalogTitle": "Projects",
+      "menu": "Menu",
+      "local": "Favorites are saved in this browser.",
+      "soon": "More projects coming soon",
+      "summary": "38 countries · 40 regional options",
+      "langLabel": "English"
+    },
+    "es": {
+      "home": "Inicio",
+      "catalog": "Catálogo",
+      "saved": "Favoritos",
+      "lang": "Idioma",
+      "light": "Tema claro",
+      "dark": "Tema oscuro",
+      "edition": "Especial de Navidad",
+      "intro": "Conoce los proyectos de Cafezl para Roblox. Seis menús traducidos a siete idiomas.",
+      "explore": "Explorar el catálogo",
+      "videos": "Videos",
+      "search": "Buscar un proyecto o juego",
+      "all": "Todos",
+      "adventure": "Aventura",
+      "survival": "Supervivencia",
+      "tycoon": "Tycoon",
+      "see": "Ver detalles",
+      "back": "Volver al catálogo",
+      "fav": "Agregar a favoritos",
+      "unfav": "Quitar de favoritos",
+      "about": "Lo más destacado",
+      "play": "Abrir en Roblox",
+      "video": "Ver gameplay",
+      "publication": "Publicación",
+      "languages": "Idiomas",
+      "region": "País o región",
+      "translations": "Interfaz en 7 idiomas",
+      "translationNote": "Las banderas representan regiones. Algunas comparten el mismo idioma.",
+      "start": "El menú se abre en portugués de Brasil. Usa la bandera de la esquina superior izquierda para cambiar el idioma.",
+      "controls": "Controles",
+      "device": "Teclado, pantalla táctil y mando",
+      "shortcut": "L3 + R3 abre o minimiza el menú.",
+      "clear": "Borrar filtros",
+      "empty": "No se encontraron proyectos",
+      "noFav": "Usa el corazón para guardar tus proyectos favoritos en este navegador.",
+      "close": "Cerrar",
+      "more": "Ver proyectos",
+      "by": "Creado por Cafezl",
+      "skip": "Ir al catálogo",
+      "results": "Resultados",
+      "settings": "Preferencias",
+      "motionOn": "Activar nieve",
+      "motionOff": "Pausar nieve",
+      "type": "Género del juego",
+      "copy": "Copiar enlace",
+      "copied": "Enlace copiado",
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "watch": "Con video",
+      "featured": "Destacado",
+      "desc": "Descripción",
+      "controlsTitle": "Cómo navegar",
+      "choose": "Elige un idioma",
+      "visit": "Visitar el canal",
+      "catalogTitle": "Proyectos",
+      "menu": "Menú",
+      "local": "Los favoritos se guardan en este navegador.",
+      "soon": "Pronto habrá más proyectos",
+      "summary": "38 países · 40 opciones regionales",
+      "langLabel": "Español"
+    },
+    "fr": {
+      "home": "Accueil",
+      "catalog": "Catalogue",
+      "saved": "Favoris",
+      "lang": "Langue",
+      "light": "Thème clair",
+      "dark": "Thème sombre",
+      "edition": "Spécial Noël",
+      "intro": "Découvrez les projets Roblox de Cafezl. Six menus traduits en sept langues.",
+      "explore": "Explorer le catalogue",
+      "videos": "Vidéos",
+      "search": "Chercher un projet ou un jeu",
+      "all": "Tous",
+      "adventure": "Aventure",
+      "survival": "Survie",
+      "tycoon": "Tycoon",
+      "see": "Voir les détails",
+      "back": "Retour au catalogue",
+      "fav": "Ajouter aux favoris",
+      "unfav": "Retirer des favoris",
+      "about": "Points forts",
+      "play": "Ouvrir dans Roblox",
+      "video": "Voir le gameplay",
+      "publication": "Publication",
+      "languages": "Langues",
+      "region": "Pays ou région",
+      "translations": "Interface en 7 langues",
+      "translationNote": "Les drapeaux représentent les régions. Certaines partagent la même langue.",
+      "start": "Le menu s’ouvre en portugais du Brésil. Pour changer de langue, utilise le drapeau en haut à gauche.",
+      "controls": "Commandes",
+      "device": "Clavier, écran tactile et manette",
+      "shortcut": "L3 + R3 ouvre ou réduit le menu.",
+      "clear": "Effacer les filtres",
+      "empty": "Aucun projet trouvé",
+      "noFav": "Sélectionne le cœur pour enregistrer tes projets favoris dans ce navigateur.",
+      "close": "Fermer",
+      "more": "Voir les projets",
+      "by": "Créé par Cafezl",
+      "skip": "Aller au catalogue",
+      "results": "Résultats",
+      "settings": "Préférences",
+      "motionOn": "Activer la neige",
+      "motionOff": "Mettre la neige en pause",
+      "type": "Genre de jeu",
+      "copy": "Copier le lien",
+      "copied": "Lien copié",
+      "previous": "Précédent",
+      "next": "Suivant",
+      "watch": "Avec vidéo",
+      "featured": "À la une",
+      "desc": "Description",
+      "controlsTitle": "Comment naviguer",
+      "choose": "Choisis une langue",
+      "visit": "Voir la chaîne",
+      "catalogTitle": "Projets",
+      "menu": "Menu",
+      "local": "Les favoris sont enregistrés dans ce navigateur.",
+      "soon": "D’autres projets arrivent bientôt",
+      "summary": "38 pays · 40 options régionales",
+      "langLabel": "Français"
+    },
+    "ja": {
+      "home": "ホーム",
+      "catalog": "カタログ",
+      "saved": "お気に入り",
+      "lang": "言語",
+      "light": "ライトモード",
+      "dark": "ダークモード",
+      "edition": "クリスマス特集",
+      "intro": "Cafezl の Roblox プロジェクトをチェック。6つのメニューが7言語に対応しています。",
+      "explore": "カタログを見る",
+      "videos": "動画",
+      "search": "プロジェクトやゲームを検索",
+      "all": "すべて",
+      "adventure": "アドベンチャー",
+      "survival": "サバイバル",
+      "tycoon": "タイクーン",
+      "see": "詳細を見る",
+      "back": "カタログに戻る",
+      "fav": "お気に入りに追加",
+      "unfav": "お気に入りから削除",
+      "about": "注目の機能",
+      "play": "Robloxで開く",
+      "video": "プレイ動画を見る",
+      "publication": "投稿",
+      "languages": "対応言語",
+      "region": "国または地域",
+      "translations": "7言語に対応",
+      "translationNote": "旗は地域を表しています。同じ言語を使う地域もあります。",
+      "start": "メニューの初期言語はポルトガル語（ブラジル）です。左上の旗から言語を変更できます。",
+      "controls": "操作方法",
+      "device": "キーボード・タッチ・コントローラー",
+      "shortcut": "L3とR3を同時に押すと、メニューを開くか最小化できます。",
+      "clear": "絞り込みを解除",
+      "empty": "プロジェクトが見つかりません",
+      "noFav": "ハートを押すと、お気に入りのプロジェクトをこのブラウザに保存できます。",
+      "close": "閉じる",
+      "more": "プロジェクトを見る",
+      "by": "Cafezl 制作",
+      "skip": "カタログへ移動",
+      "results": "検索結果",
+      "settings": "設定",
+      "motionOn": "雪を降らせる",
+      "motionOff": "雪を一時停止",
+      "type": "ゲームのジャンル",
+      "copy": "リンクをコピー",
+      "copied": "リンクをコピーしました",
+      "previous": "前へ",
+      "next": "次へ",
+      "watch": "動画あり",
+      "featured": "おすすめ",
+      "desc": "説明",
+      "controlsTitle": "メニューの使い方",
+      "choose": "言語を選択",
+      "visit": "チャンネルを見る",
+      "catalogTitle": "プロジェクト",
+      "menu": "メニュー",
+      "local": "お気に入りはこのブラウザに保存されます。",
+      "soon": "新しいプロジェクトも近日公開",
+      "summary": "38か国・40の地域設定",
+      "langLabel": "日本語"
+    },
+    "hi": {
+      "home": "होम",
+      "catalog": "कैटलॉग",
+      "saved": "पसंदीदा",
+      "lang": "भाषा",
+      "light": "लाइट थीम",
+      "dark": "डार्क थीम",
+      "edition": "क्रिसमस स्पेशल",
+      "intro": "Roblox के लिए Cafezl के छह मेन्यू देखें, जो सात भाषाओं में उपलब्ध हैं।",
+      "explore": "कैटलॉग देखें",
+      "videos": "वीडियो",
+      "search": "प्रोजेक्ट या गेम खोजें",
+      "all": "सभी",
+      "adventure": "एडवेंचर",
+      "survival": "सर्वाइवल",
+      "tycoon": "टाइकून",
+      "see": "विवरण देखें",
+      "back": "कैटलॉग पर लौटें",
+      "fav": "पसंदीदा में जोड़ें",
+      "unfav": "पसंदीदा से हटाएँ",
+      "about": "खास बातें",
+      "play": "Roblox में खोलें",
+      "video": "गेमप्ले देखें",
+      "publication": "पोस्ट",
+      "languages": "भाषाएँ",
+      "region": "देश या क्षेत्र",
+      "translations": "7 भाषाओं में इंटरफ़ेस",
+      "translationNote": "झंडे अलग-अलग क्षेत्रों के हैं। कुछ क्षेत्रों में एक ही भाषा इस्तेमाल होती है।",
+      "start": "मेन्यू शुरू में ब्राज़ीली पुर्तगाली में खुलता है। भाषा बदलने के लिए ऊपर बाईं ओर झंडा चुनें।",
+      "controls": "कंट्रोल",
+      "device": "कीबोर्ड, टच और कंट्रोलर",
+      "shortcut": "मेन्यू खोलने या छोटा करने के लिए L3 और R3 एक साथ दबाएँ।",
+      "clear": "फ़िल्टर हटाएँ",
+      "empty": "कोई प्रोजेक्ट नहीं मिला",
+      "noFav": "अपने पसंदीदा प्रोजेक्ट इस ब्राउज़र में सेव करने के लिए दिल का निशान चुनें।",
+      "close": "बंद करें",
+      "more": "प्रोजेक्ट देखें",
+      "by": "Cafezl ने बनाया",
+      "skip": "कैटलॉग पर जाएँ",
+      "results": "नतीजे",
+      "settings": "सेटिंग्स",
+      "motionOn": "बर्फ़बारी चालू करें",
+      "motionOff": "बर्फ़बारी रोकें",
+      "type": "गेम का प्रकार",
+      "copy": "लिंक कॉपी करें",
+      "copied": "लिंक कॉपी हो गया",
+      "previous": "पिछला",
+      "next": "अगला",
+      "watch": "वीडियो वाले",
+      "featured": "खास पेशकश",
+      "desc": "विवरण",
+      "controlsTitle": "मेन्यू कैसे इस्तेमाल करें",
+      "choose": "भाषा चुनें",
+      "visit": "चैनल देखें",
+      "catalogTitle": "प्रोजेक्ट",
+      "menu": "मेन्यू",
+      "local": "पसंदीदा प्रोजेक्ट इस ब्राउज़र में सेव होते हैं।",
+      "soon": "जल्द ही और प्रोजेक्ट आएँगे",
+      "summary": "38 देश · 40 क्षेत्रीय विकल्प",
+      "langLabel": "हिन्दी"
+    },
+    "fa": {
+      "home": "خانه",
+      "catalog": "فهرست",
+      "saved": "علاقه‌مندی‌ها",
+      "lang": "زبان",
+      "light": "تم روشن",
+      "dark": "تم تیره",
+      "edition": "ویژهٔ کریسمس",
+      "intro": "با پروژه‌های روبلاکس Cafezl آشنا شوید. شش منو با ترجمه به هفت زبان.",
+      "explore": "مشاهدهٔ فهرست",
+      "videos": "ویدیوها",
+      "search": "جستجوی پروژه یا بازی",
+      "all": "همه",
+      "adventure": "ماجراجویی",
+      "survival": "بقا",
+      "tycoon": "تایکون",
+      "see": "مشاهدهٔ جزئیات",
+      "back": "بازگشت به فهرست",
+      "fav": "افزودن به علاقه‌مندی‌ها",
+      "unfav": "حذف از علاقه‌مندی‌ها",
+      "about": "ویژگی‌های اصلی",
+      "play": "باز کردن در Roblox",
+      "video": "تماشای گیم‌پلی",
+      "publication": "پست",
+      "languages": "زبان‌ها",
+      "region": "کشور یا منطقه",
+      "translations": "رابط کاربری به ۷ زبان",
+      "translationNote": "پرچم‌ها نشان‌دهندهٔ منطقه‌ها هستند. بعضی منطقه‌ها زبان مشترک دارند.",
+      "start": "منو در ابتدا به پرتغالی برزیل باز می‌شود. برای تغییر زبان، پرچم گوشهٔ بالا سمت چپ را انتخاب کن.",
+      "controls": "کنترل‌ها",
+      "device": "صفحه‌کلید، صفحهٔ لمسی و دستهٔ بازی",
+      "shortcut": "برای باز یا کوچک کردن منو، L3 و R3 را هم‌زمان فشار بده.",
+      "clear": "پاک کردن فیلترها",
+      "empty": "پروژه‌ای پیدا نشد",
+      "noFav": "روی قلب بزن تا پروژه‌های مورد علاقه‌ات در این مرورگر ذخیره شوند.",
+      "close": "بستن",
+      "more": "مشاهدهٔ پروژه‌ها",
+      "by": "ساختهٔ Cafezl",
+      "skip": "رفتن به فهرست",
+      "results": "نتایج",
+      "settings": "تنظیمات",
+      "motionOn": "شروع بارش برف",
+      "motionOff": "توقف بارش برف",
+      "type": "سبک بازی",
+      "copy": "کپی پیوند",
+      "copied": "پیوند کپی شد",
+      "previous": "قبلی",
+      "next": "بعدی",
+      "watch": "دارای ویدیو",
+      "featured": "ویژه",
+      "desc": "توضیحات",
+      "controlsTitle": "راهنمای منو",
+      "choose": "انتخاب زبان",
+      "visit": "مشاهدهٔ کانال",
+      "catalogTitle": "پروژه‌ها",
+      "menu": "منو",
+      "local": "علاقه‌مندی‌ها در همین مرورگر ذخیره می‌شوند.",
+      "soon": "پروژه‌های بیشتر به‌زودی",
+      "summary": "۳۸ کشور · ۴۰ گزینهٔ منطقه‌ای",
+      "langLabel": "فارسی"
+    }
+  },
+  "regions": [
+    [
+      "pt-BR",
+      "pt",
+      "Português · Brasil"
+    ],
+    [
+      "en-US",
+      "en",
+      "English · United States"
+    ],
+    [
+      "es-CO",
+      "es",
+      "Español · Colombia"
+    ],
+    [
+      "es-MX",
+      "es",
+      "Español · México"
+    ],
+    [
+      "es-CL",
+      "es",
+      "Español · Chile"
+    ],
+    [
+      "fa-IR",
+      "fa",
+      "فارسی · ایران"
+    ],
+    [
+      "ja-JP",
+      "ja",
+      "日本語 · 日本"
+    ],
+    [
+      "hi-IN",
+      "hi",
+      "हिन्दी · भारत"
+    ],
+    [
+      "en-CA",
+      "en",
+      "English · Canada"
+    ],
+    [
+      "fr-CA",
+      "fr",
+      "Français · Canada"
+    ],
+    [
+      "es-AR",
+      "es",
+      "Español · Argentina"
+    ],
+    [
+      "es-PE",
+      "es",
+      "Español · Perú"
+    ],
+    [
+      "es-ES",
+      "es",
+      "Español · España"
+    ],
+    [
+      "pt-PT",
+      "pt",
+      "Português · Portugal"
+    ],
+    [
+      "en-GB",
+      "en",
+      "English · United Kingdom"
+    ],
+    [
+      "en-ZA",
+      "en",
+      "English · South Africa"
+    ],
+    [
+      "en-PH",
+      "en",
+      "English · Philippines"
+    ],
+    [
+      "en-IN",
+      "en",
+      "English · India"
+    ],
+    [
+      "en-DE",
+      "en",
+      "English · Germany"
+    ],
+    [
+      "en-RU",
+      "en",
+      "English · Russia"
+    ],
+    [
+      "en-ID",
+      "en",
+      "English · Indonesia"
+    ],
+    [
+      "en-IT",
+      "en",
+      "English · Italy"
+    ],
+    [
+      "fr-FR",
+      "fr",
+      "Français · France"
+    ],
+    [
+      "fr-BE",
+      "fr",
+      "Français · Belgique"
+    ],
+    [
+      "es-GT",
+      "es",
+      "Español · Guatemala"
+    ],
+    [
+      "es-HN",
+      "es",
+      "Español · Honduras"
+    ],
+    [
+      "es-PA",
+      "es",
+      "Español · Panamá"
+    ],
+    [
+      "es-DO",
+      "es",
+      "Español · República Dominicana"
+    ],
+    [
+      "es-UY",
+      "es",
+      "Español · Uruguay"
+    ],
+    [
+      "en-JM",
+      "en",
+      "English · Jamaica"
+    ],
+    [
+      "en-NO",
+      "en",
+      "English · Norway"
+    ],
+    [
+      "en-CZ",
+      "en",
+      "English · Czechia"
+    ],
+    [
+      "en-HU",
+      "en",
+      "English · Hungary"
+    ],
+    [
+      "en-BA",
+      "en",
+      "English · Bosnia and Herzegovina"
+    ],
+    [
+      "en-AZ",
+      "en",
+      "English · Azerbaijan"
+    ],
+    [
+      "en-KZ",
+      "en",
+      "English · Kazakhstan"
+    ],
+    [
+      "en-LK",
+      "en",
+      "English · Sri Lanka"
+    ],
+    [
+      "en-KH",
+      "en",
+      "English · Cambodia"
+    ],
+    [
+      "en-VN",
+      "en",
+      "English · Vietnam"
+    ],
+    [
+      "en-RW",
+      "en",
+      "English · Rwanda"
+    ]
+  ],
+  "texts": {
+    "pt": [
+      [
+        "Escolha entre Cafezitos V11 e Cart Ride V10 na tela de abertura.",
+        "Grave rotas e marque até três checkpoints.",
+        "Ajuste o estabilizador do carrinho para as descidas.",
+        "Experimente três modos de treino com dois carrinhos simulados."
+      ],
+      [
+        "Explore a ilha de outro ângulo e alterne entre o dia e a noite.",
+        "Mova a câmera livremente ou ative a vista giratória.",
+        "Oculte os efeitos de neve e areia sem mudar o clima da partida.",
+        "Escolha entre 31 formações e ajuste o raio e a altura."
+      ],
+      [
+        "Confira o número de cada porta e escolha os avisos que quer receber.",
+        "Veja a distância até as portas das salas já carregadas.",
+        "Escolha quais entidades geram avisos na lateral da tela.",
+        "Ajuste a iluminação e o zoom da câmera."
+      ],
+      [
+        "Reserve parte do saldo e veja o que ainda cabe no orçamento da mansão.",
+        "Defina quanto dinheiro quer guardar.",
+        "Confira a próxima compra e a última ação no painel.",
+        "Ajuste os intervalos de compra e coleta separadamente."
+      ],
+      [
+        "Veja quanto falta para o próximo mundo e planeje suas compras.",
+        "O painel atualiza XP, vitórias e renascimentos a cada dois segundos.",
+        "Confira quantos renascimentos faltam para avançar.",
+        "Compare os preços das trilhas e veja quanto custa cada ovo."
+      ],
+      [
+        "Explore 111 poderes em 16 categorias e monte kits com seus favoritos.",
+        "Monte até três kits com quatro poderes cada.",
+        "Marque seus favoritos para encontrá-los durante a sessão.",
+        "Só dá para equipar poderes que já estão na mochila."
+      ]
+    ],
+    "en": [
+      [
+        "Choose between Cafezitos V11 and Cart Ride V10 on the welcome screen.",
+        "Record routes and set up to three checkpoints.",
+        "Adjust the cart stabilizer for downhill sections.",
+        "Try three practice modes with two simulated carts."
+      ],
+      [
+        "See the island from a new angle and switch between day and night.",
+        "Move the camera freely or let it orbit.",
+        "Hide snow and sand effects without changing the weather in the game.",
+        "Choose from 31 formations and adjust their radius and height."
+      ],
+      [
+        "Check the number on each door and choose which alerts to see.",
+        "See how far away each door is in rooms that have loaded.",
+        "Pick which entities trigger alerts at the side of the screen.",
+        "Adjust the lighting and camera zoom."
+      ],
+      [
+        "Set aside some cash and see which upgrades fit your mansion budget.",
+        "Choose how much of your balance to keep in reserve.",
+        "Check the panel for your next purchase and most recent action.",
+        "Set separate intervals for purchases and cash collection."
+      ],
+      [
+        "Track your progress toward the next world and plan your purchases.",
+        "The panel updates XP, wins and rebirths every two seconds.",
+        "See how many more rebirths you need to advance.",
+        "Compare trail prices and check the cost of each egg."
+      ],
+      [
+        "Browse 111 powers across 16 categories and build kits with your favorites.",
+        "Create up to three kits with four powers each.",
+        "Star your favorites to find them again during the session.",
+        "Only powers already in your backpack can be equipped."
+      ]
+    ],
+    "es": [
+      [
+        "Elige entre Cafezitos V11 y Cart Ride V10 en la pantalla de inicio.",
+        "Graba rutas y marca hasta tres puntos de control.",
+        "Ajusta el estabilizador del carrito para las bajadas.",
+        "Prueba tres modos de entrenamiento con dos carritos simulados."
+      ],
+      [
+        "Mira la isla desde otro ángulo y alterna entre el día y la noche.",
+        "Mueve la cámara libremente o activa la vista giratoria.",
+        "Oculta los efectos de nieve y arena sin cambiar el clima de la partida.",
+        "Elige entre 31 formaciones y ajusta el radio y la altura."
+      ],
+      [
+        "Consulta el número de cada puerta y elige qué avisos quieres recibir.",
+        "Mira a qué distancia están las puertas de las salas ya cargadas.",
+        "Elige qué entidades activan los avisos laterales.",
+        "Ajusta la iluminación y el zoom de la cámara."
+      ],
+      [
+        "Reserva parte de tu saldo y mira qué mejoras puedes comprar para la mansión.",
+        "Decide cuánto dinero quieres guardar.",
+        "Consulta tu próxima compra y la última acción en el panel.",
+        "Ajusta por separado los intervalos de compra y de cobro."
+      ],
+      [
+        "Consulta cuánto te falta para llegar al siguiente mundo y planea tus compras.",
+        "El panel actualiza los puntos de experiencia, las victorias y los renacimientos cada dos segundos.",
+        "Mira cuántos renacimientos necesitas para avanzar.",
+        "Compara los precios de las estelas y consulta cuánto cuesta cada huevo."
+      ],
+      [
+        "Explora 111 poderes en 16 categorías y arma kits con tus favoritos.",
+        "Crea hasta tres kits de cuatro poderes cada uno.",
+        "Marca tus favoritos para tenerlos a mano durante la sesión.",
+        "Solo puedes equipar los poderes que ya tienes en la mochila."
+      ]
+    ],
+    "fr": [
+      [
+        "Choisis entre Cafezitos V11 et Cart Ride V10 sur l’écran d’accueil.",
+        "Enregistre tes parcours et place jusqu’à trois points de contrôle.",
+        "Règle le stabilisateur du wagonnet pour les descentes.",
+        "Essaie trois modes d’entraînement avec deux wagonnets virtuels."
+      ],
+      [
+        "Découvre l’île sous un autre angle et passe du jour à la nuit.",
+        "Déplace librement la caméra ou active la vue orbitale.",
+        "Masque les effets de neige et de sable sans changer la météo de la partie.",
+        "Choisis parmi 31 formations et règle leur rayon et leur hauteur."
+      ],
+      [
+        "Repère le numéro de chaque porte et choisis les alertes à afficher.",
+        "Consulte la distance jusqu’aux portes des salles déjà chargées.",
+        "Choisis les entités qui déclenchent une alerte sur le côté de l’écran.",
+        "Règle l’éclairage et le zoom de la caméra."
+      ],
+      [
+        "Mets de l’argent de côté et choisis les améliorations pour ton manoir.",
+        "Choisis le montant à garder en réserve.",
+        "Retrouve ton prochain achat et ta dernière action dans le tableau de bord.",
+        "Règle séparément la fréquence des achats et celle des collectes."
+      ],
+      [
+        "Suis ta progression vers le monde suivant et prépare tes achats.",
+        "Le tableau de bord actualise l’XP, les victoires et les renaissances toutes les deux secondes.",
+        "Vérifie combien de renaissances il te manque pour avancer.",
+        "Compare les prix des traînées et consulte le prix de chaque œuf."
+      ],
+      [
+        "Parcours 111 pouvoirs en 16 catégories et crée des kits avec tes favoris.",
+        "Compose jusqu’à trois kits de quatre pouvoirs chacun.",
+        "Retrouve tes favoris tout au long de la session.",
+        "Seuls les pouvoirs déjà dans ton sac à dos peuvent être équipés."
+      ]
+    ],
+    "ja": [
+      [
+        "スタート画面でCafezitos V11とCart Ride V10のどちらかを選んで、カートの走りを自分好みに調整しよう。",
+        "走ったルートを記録し、チェックポイントを3か所まで設定できます。",
+        "下り坂に合わせてカートの安定装置の強さを調整できます。",
+        "2台のカートを使ったシミュレーションで、3つの練習モードを試せます。"
+      ],
+      [
+        "カメラを自由に動かして好きな角度から島を眺めよう。昼と夜の切り替えや雪と砂の表示も、自分の画面だけで調整できます。",
+        "自由に動かせるカメラと回転するカメラを切り替えられます。",
+        "雪や砂のエフェクトを隠しても、ゲーム内の天候は変わりません。",
+        "31種類の配置パターンから選び、半径と高さを調整できます。"
+      ],
+      [
+        "各部屋のドアの番号と距離をひと目で確認しながら先へ進もう。どのエンティティが現れたときに通知を受け取るかも選べます。",
+        "読み込み済みの部屋ではドアまでの距離を表示します。",
+        "選んだエンティティが現れると、画面の端に通知が出ます。",
+        "明るさとカメラのズームを調整できます。"
+      ],
+      [
+        "手元に残す金額を決めて、今の予算で買える邸宅のアップグレードを確認しよう。次の購入予定もパネルでチェックできます。",
+        "残高のうち、使わずに取っておく金額を設定できます。",
+        "次の購入予定と直前の操作をパネルに表示します。",
+        "購入と集金の間隔を別々に調整できます。"
+      ],
+      [
+        "次のワールドまでに必要な転生回数を確認しよう。トレイルや卵の値段も確認できるので、次に何を買うか計画を立てられます。",
+        "パネルのXP、勝利数、転生回数を2秒ごとに更新します。",
+        "次のワールドまでにあと何回転生が必要かを表示します。",
+        "トレイルの価格を比べたり、卵の値段を確認したりできます。"
+      ],
+      [
+        "16カテゴリーに分かれた111種類のパワーからお気に入りを探して、自分だけの組み合わせで最大3つのキットを作ろう。",
+        "パワーを4つずつ組み合わせて、最大3つのキットを作れます。",
+        "お気に入りに登録したパワーはセッション中いつでも見返せます。",
+        "装備できるのは、すでにバックパックにあるパワーだけです。"
+      ]
+    ],
+    "hi": [
+      [
+        "शुरुआती स्क्रीन पर Cafezitos V11 या Cart Ride V10 में से एक चुनें।",
+        "अपने रास्ते रिकॉर्ड करें और तीन चेकपॉइंट तक तय करें।",
+        "ढलान पर कार्ट को स्थिर रखने के लिए स्टेबलाइज़र की सेटिंग बदलें।",
+        "दो वर्चुअल कार्ट के साथ अभ्यास के तीन मोड आज़माएँ।"
+      ],
+      [
+        "द्वीप को नए कोण से देखें और अपनी स्क्रीन पर दिन या रात चुनें।",
+        "कैमरा अपनी मर्ज़ी से घुमाएँ या ऑर्बिट मोड चुनें।",
+        "गेम का मौसम बदले बिना बर्फ़ और रेत के दृश्य प्रभाव छिपाएँ।",
+        "31 आकृतियों में से चुनें और उनकी त्रिज्या और ऊँचाई तय करें।"
+      ],
+      [
+        "हर दरवाज़े का नंबर देखें और अपनी पसंद के हिसाब से अलर्ट चुनें।",
+        "लोड हो चुके कमरों में दरवाज़ों की दूरी देखें।",
+        "चुनें कि किन इकाइयों के दिखने पर स्क्रीन के किनारे अलर्ट आए।",
+        "रोशनी और कैमरे का ज़ूम अपने हिसाब से बदलें।"
+      ],
+      [
+        "कुछ पैसे बचाकर रखें और देखें कि हवेली के कौन से अपग्रेड बजट में हैं।",
+        "तय करें कि खाते में कितने पैसे बचाकर रखने हैं।",
+        "पैनल में अगली खरीदारी और पिछली कार्रवाई देखें।",
+        "खरीदारी और पैसे इकट्ठा करने का अंतराल अलग-अलग तय करें।"
+      ],
+      [
+        "देखें कि अगली दुनिया तक पहुँचने में कितना बाकी है और खरीदारी की योजना बनाएँ।",
+        "पैनल में XP, जीत और पुनर्जन्म की संख्या हर दो सेकंड में अपडेट होती है।",
+        "देखें कि आगे बढ़ने के लिए कितने और पुनर्जन्म चाहिए।",
+        "ट्रेल की कीमतों की तुलना करें और हर अंडे की कीमत देखें।"
+      ],
+      [
+        "16 श्रेणियों की 111 शक्तियाँ देखें और पसंदीदा शक्तियों से किट बनाएँ।",
+        "चार-चार शक्तियों वाली तीन किट तक बनाएँ।",
+        "इस सत्र में आसानी से ढूँढने के लिए शक्तियों को पसंदीदा में जोड़ें।",
+        "आप वही शक्तियाँ चुन सकते हैं जो आपके बैकपैक में पहले से हैं।"
+      ]
+    ],
+    "fa": [
+      [
+        "در صفحهٔ شروع بین Cafezitos V11 و Cart Ride V10 یکی را انتخاب کن.",
+        "مسیرهایت را ضبط کن و تا سه نقطهٔ ذخیره تعیین کن.",
+        "پایدارکنندهٔ واگن را برای سرازیری تنظیم کن.",
+        "با دو واگن شبیه‌سازی‌شده سه حالت تمرین را امتحان کن."
+      ],
+      [
+        "جزیره را از زاویه‌ای تازه ببین و بین روز و شب جابه‌جا شو.",
+        "دوربین را آزادانه حرکت بده یا حالت چرخشی را انتخاب کن.",
+        "بدون تغییر آب‌وهوای بازی، جلوه‌های برف و شن را پنهان کن.",
+        "از بین ۳۱ چیدمان انتخاب کن و شعاع و ارتفاع را تغییر بده."
+      ],
+      [
+        "شمارهٔ هر در را ببین و انتخاب کن کدام هشدارها نمایش داده شوند.",
+        "فاصله تا درهای اتاق‌هایی را ببین که بارگذاری شده‌اند.",
+        "انتخاب کن با ظاهر شدن کدام موجودات در کنار صفحه هشدار بگیری.",
+        "نور محیط و بزرگ‌نمایی دوربین را تنظیم کن."
+      ],
+      [
+        "بخشی از پولت را کنار بگذار و ببین بودجه‌ات برای کدام ارتقاهای عمارت کافی است.",
+        "تعیین کن چقدر از موجودی‌ات ذخیره بماند.",
+        "خرید بعدی و آخرین اقدام را در پنل ببین.",
+        "فاصلهٔ زمانی خرید و جمع‌آوری پول را جداگانه تنظیم کن."
+      ],
+      [
+        "ببین چقدر تا دنیای بعدی مانده و برای خریدهایت برنامه‌ریزی کن.",
+        "پنل هر دو ثانیه امتیاز تجربه، تعداد بردها و تولدهای دوباره را به‌روز می‌کند.",
+        "ببین برای پیشرفت چند بار دیگر باید از نو متولد شوی.",
+        "قیمت ردپاها را مقایسه کن و قیمت هر تخم را ببین."
+      ],
+      [
+        "۱۱۱ قدرت در ۱۶ دسته را مرور کن و با قدرت‌های محبوبت مجموعه بساز.",
+        "تا سه مجموعه بساز و در هر کدام حداکثر چهار قدرت قرار بده.",
+        "قدرت‌های دلخواهت را برای همین جلسه به فهرست علاقه‌مندی‌ها اضافه کن.",
+        "فقط قدرت‌هایی را می‌توانی به کار بگیری که در کوله‌پشتی‌ات هستند."
+      ]
+    ]
+  },
+  "items": [
+    {
+      "id": "hub",
+      "name": "Nothrilo Hub",
+      "v": "V4.2",
+      "game": "Cart Ride Around Nothing",
+      "category": "adventure",
+      "oldId": "cafezitos-v10",
+      "link": "https://www.roblox.com/games/10660791703",
+      "video": "https://www.youtube.com/watch?v=znpPmNiJh9Q",
+      "publication": "https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909"
+    },
+    {
+      "id": "desastres",
+      "name": "Desastres Naturais",
+      "v": "V12",
+      "game": "Natural Disaster Survival",
+      "category": "survival",
+      "oldId": "desastres-v12",
+      "link": "https://www.roblox.com/games/189707",
+      "video": "https://www.youtube.com/watch?v=2q8fFsBd1fM",
+      "publication": "https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234"
+    },
+    {
+      "id": "doors",
+      "name": "DOORS",
+      "v": "V4",
+      "game": "DOORS",
+      "category": "survival",
+      "oldId": "doors-v4",
+      "link": "https://www.roblox.com/games/6516141723",
+      "video": "https://www.youtube.com/watch?v=VUXIqiQhgmw",
+      "publication": "https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035"
+    },
+    {
+      "id": "mansao",
+      "name": "Giga Mansion",
+      "v": "V14.1",
+      "game": "Giga Mansion Tycoon",
+      "category": "tycoon",
+      "oldId": "giga-mansao-v13",
+      "link": "https://www.roblox.com/games/14238596528",
+      "video": "https://www.youtube.com/watch?v=Fur8YuCWNJo",
+      "publication": "https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235"
+    },
+    {
+      "id": "money",
+      "name": "Auto Farm",
+      "v": "V7",
+      "game": "+1 Money Per Click",
+      "category": "tycoon",
+      "oldId": "auto-farm-v6",
+      "link": "https://www.roblox.com/games/79039639963203",
+      "video": null,
+      "publication": "https://scriptblox.com/script/1-Money-Per-Click-NOTHRILO-Auto-Farm-V6-or-Cliques-Rebirth-Trilhas-Emotes-or-239158"
+    },
+    {
+      "id": "elemental",
+      "name": "Elemental Powers",
+      "v": "V2",
+      "game": "Elemental Powers Tycoon",
+      "category": "tycoon",
+      "oldId": "elemental-v2",
+      "link": "https://www.roblox.com/games/10253248401",
+      "video": null,
+      "publication": null
+    }
+  ]
+};
