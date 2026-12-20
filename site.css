@@ -174,3 +174,8 @@ html:lang(fa) .i-arrow{transform:scaleX(-1)}
 }
 @media(max-width:390px){.wrap{width:calc(100% - 24px)}.tools .i-globe,.navlink .i{display:none}.filters{gap:5px}.filters button{font-size:13px;padding:8px 9px}.hero-text{padding-inline:16px}.bar{column-gap:5px}.brand{font-size:23px}.hero-text h1{font-size:38px}#choices{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}#snow,.flakes{display:none}}
+.pending{display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:900;line-height:1.35}
+.card>.pending{position:absolute;inset-block-start:14px;left:13px;max-width:calc(100% - 78px);pointer-events:none;background:#101529ed;color:#ffdb88;border:1px solid #ffda8b80;box-shadow:0 2px 10px #070a2040;border-radius:20px;font-size:13px;padding:6px 11px}
+.outlinks .pending{color:var(--bright);font-size:15px;padding:10px 12px}
+.pending [data-t]{text-align:start}
+@media(max-width:420px){.outlinks .pending{flex-basis:100%}.card>.pending{font-size:12px}}

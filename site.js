@@ -104,7 +104,7 @@
       const heart = card.querySelector('.heart');
       heart.setAttribute('aria-pressed', String(saved));
       label(heart, (saved ? t.unfav : t.fav) + ' · ' + p.name);
-      const haystack = normalized([p.name, p.game, p.v, p.id, p.oldId, t[p.category], ...texts[language][i]].join(' '));
+      const haystack = normalized([p.name, p.game, p.v, p.id, p.oldId, t[p.category], p.publication ? '' : t.postSoon, ...texts[language][i]].join(' '));
       card.hidden = (mode === 'videos' && !p.video) || (mode === 'saved' && !saved) ||
         (filter !== 'all' && p.category !== filter) || !words.every(w => haystack.includes(w));
       if (!card.hidden) count++;
@@ -170,6 +170,7 @@
       if (href) link.href = href;
       else link.removeAttribute('href');
     }
+    $('p-soon').hidden = Boolean(p.publication);
     $('feedback').hidden = true;
     updateHash(p.id);
     if (!project.open) project.showModal();

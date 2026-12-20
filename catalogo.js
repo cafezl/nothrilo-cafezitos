@@ -60,7 +60,9 @@ const catalog = {
       "local": "Os favoritos ficam salvos neste navegador.",
       "soon": "Mais projetos em breve",
       "summary": "38 países · 40 opções regionais",
-      "langLabel": "Português"
+      "langLabel": "Português",
+      "action": "Ação",
+      "postSoon": "Em breve"
     },
     "en": {
       "home": "Home",
@@ -121,7 +123,9 @@ const catalog = {
       "local": "Favorites are saved in this browser.",
       "soon": "More projects coming soon",
       "summary": "38 countries · 40 regional options",
-      "langLabel": "English"
+      "langLabel": "English",
+      "action": "Action",
+      "postSoon": "Coming soon"
     },
     "es": {
       "home": "Inicio",
@@ -182,7 +186,9 @@ const catalog = {
       "local": "Los favoritos se guardan en este navegador.",
       "soon": "Pronto habrá más proyectos",
       "summary": "38 países · 40 opciones regionales",
-      "langLabel": "Español"
+      "langLabel": "Español",
+      "action": "Acción",
+      "postSoon": "Próximamente"
     },
     "fr": {
       "home": "Accueil",
@@ -243,7 +249,9 @@ const catalog = {
       "local": "Les favoris sont enregistrés dans ce navigateur.",
       "soon": "D’autres projets arrivent bientôt",
       "summary": "38 pays · 40 options régionales",
-      "langLabel": "Français"
+      "langLabel": "Français",
+      "action": "Action",
+      "postSoon": "Bientôt"
     },
     "ja": {
       "home": "ホーム",
@@ -304,7 +312,9 @@ const catalog = {
       "local": "お気に入りはこのブラウザに保存されます。",
       "soon": "新しいプロジェクトも近日公開",
       "summary": "38か国・40の地域設定",
-      "langLabel": "日本語"
+      "langLabel": "日本語",
+      "action": "アクション",
+      "postSoon": "近日公開"
     },
     "hi": {
       "home": "होम",
@@ -365,7 +375,9 @@ const catalog = {
       "local": "पसंदीदा प्रोजेक्ट इस ब्राउज़र में सेव होते हैं।",
       "soon": "जल्द ही और प्रोजेक्ट आएँगे",
       "summary": "38 देश · 40 क्षेत्रीय विकल्प",
-      "langLabel": "हिन्दी"
+      "langLabel": "हिन्दी",
+      "action": "एक्शन",
+      "postSoon": "जल्द आ रहा है"
     },
     "fa": {
       "home": "خانه",
@@ -426,7 +438,9 @@ const catalog = {
       "local": "علاقه‌مندی‌ها در همین مرورگر ذخیره می‌شوند.",
       "soon": "پروژه‌های بیشتر به‌زودی",
       "summary": "۳۸ کشور · ۴۰ گزینهٔ منطقه‌ای",
-      "langLabel": "فارسی"
+      "langLabel": "فارسی",
+      "action": "اکشن",
+      "postSoon": "به‌زودی"
     }
   },
   "regions": [
@@ -634,13 +648,16 @@ const catalog = {
   "texts": {
     "pt": [
       [
-        "Escolha entre Cafezitos V11 e Cart Ride V10 na tela de abertura.",
+        "Escolha entre Cafezitos V12 e Cart Ride V11 na tela de abertura.",
         "Grave rotas e marque até três checkpoints.",
         "Ajuste o estabilizador do carrinho para as descidas.",
         "Experimente três modos de treino com dois carrinhos simulados."
       ],
       [
-        "Explore a ilha de outro ângulo e alterne entre o dia e a noite.",
+        "Acompanhe a enchente e veja no radar os perigos mais próximos da ilha.",
+        "Ajuste o alcance de 25 a 350 studs e destaque até oito perigos.",
+        "Filtre fogo, lava, meteoros e avalanches por cor.",
+        "Receba um alerta quando a água chegar a 6 studs de você.",
         "Mova a câmera livremente ou ative a vista giratória.",
         "Oculte os efeitos de neve e areia sem mudar o clima da partida.",
         "Escolha entre 31 formações e ajuste o raio e a altura."
@@ -668,17 +685,26 @@ const catalog = {
         "Monte até três kits com quatro poderes cada.",
         "Marque seus favoritos para encontrá-los durante a sessão.",
         "Só dá para equipar poderes que já estão na mochila."
+      ],
+      [
+        "Procure troféus e guarde até três posições durante a partida.",
+        "Acompanhe as tentativas de coleta, o FPS e o número de jogadores.",
+        "Ajuste o campo de visão da câmera e a iluminação na sua tela.",
+        "Marque seus emotes R15 favoritos para encontrá-los mais rápido."
       ]
     ],
     "en": [
       [
-        "Choose between Cafezitos V11 and Cart Ride V10 on the welcome screen.",
+        "Choose between Cafezitos V12 and Cart Ride V11 on the welcome screen.",
         "Record routes and set up to three checkpoints.",
         "Adjust the cart stabilizer for downhill sections.",
         "Try three practice modes with two simulated carts."
       ],
       [
-        "See the island from a new angle and switch between day and night.",
+        "Track floodwater and spot nearby hazards on the island radar.",
+        "Adjust the range from 25 to 350 studs and highlight up to eight hazards.",
+        "Filter the color-coded markers for fire, lava, meteors and avalanches.",
+        "Get a warning when the water comes within 6 studs of you.",
         "Move the camera freely or let it orbit.",
         "Hide snow and sand effects without changing the weather in the game.",
         "Choose from 31 formations and adjust their radius and height."
@@ -706,17 +732,26 @@ const catalog = {
         "Create up to three kits with four powers each.",
         "Star your favorites to find them again during the session.",
         "Only powers already in your backpack can be equipped."
+      ],
+      [
+        "Look for trophies and save up to three locations during a match.",
+        "Track collection attempts, FPS and player count.",
+        "Adjust the camera’s field of view and lighting on your screen.",
+        "Save your favorite R15 emotes for quick access."
       ]
     ],
     "es": [
       [
-        "Elige entre Cafezitos V11 y Cart Ride V10 en la pantalla de inicio.",
+        "Elige entre Cafezitos V12 y Cart Ride V11 en la pantalla de inicio.",
         "Graba rutas y marca hasta tres puntos de control.",
         "Ajusta el estabilizador del carrito para las bajadas.",
         "Prueba tres modos de entrenamiento con dos carritos simulados."
       ],
       [
-        "Mira la isla desde otro ángulo y alterna entre el día y la noche.",
+        "Sigue el nivel del agua y localiza los peligros cercanos con el radar.",
+        "Ajusta el alcance de 25 a 350 studs y destaca hasta ocho peligros.",
+        "Filtra por color los avisos de fuego, lava, meteoritos y avalanchas.",
+        "Recibe un aviso cuando el agua esté a 6 studs de ti o menos.",
         "Mueve la cámara libremente o activa la vista giratoria.",
         "Oculta los efectos de nieve y arena sin cambiar el clima de la partida.",
         "Elige entre 31 formaciones y ajusta el radio y la altura."
@@ -744,17 +779,26 @@ const catalog = {
         "Crea hasta tres kits de cuatro poderes cada uno.",
         "Marca tus favoritos para tenerlos a mano durante la sesión.",
         "Solo puedes equipar los poderes que ya tienes en la mochila."
+      ],
+      [
+        "Busca trofeos y guarda hasta tres posiciones durante la partida.",
+        "Consulta los intentos de recolección, los FPS y el número de jugadores.",
+        "Ajusta el campo de visión de la cámara y la iluminación en tu pantalla.",
+        "Marca tus gestos R15 favoritos para encontrarlos enseguida."
       ]
     ],
     "fr": [
       [
-        "Choisis entre Cafezitos V11 et Cart Ride V10 sur l’écran d’accueil.",
+        "Choisis entre Cafezitos V12 et Cart Ride V11 sur l’écran d’accueil.",
         "Enregistre tes parcours et place jusqu’à trois points de contrôle.",
         "Règle le stabilisateur du wagonnet pour les descentes.",
         "Essaie trois modes d’entraînement avec deux wagonnets virtuels."
       ],
       [
-        "Découvre l’île sous un autre angle et passe du jour à la nuit.",
+        "Surveille la montée des eaux et repère les dangers proches sur le radar.",
+        "Règle la portée entre 25 et 350 studs pour repérer jusqu’à huit dangers.",
+        "Filtre les repères de couleur pour le feu, la lave, les météorites et les avalanches.",
+        "Une alerte te prévient quand l’eau arrive à 6 studs de toi ou moins.",
         "Déplace librement la caméra ou active la vue orbitale.",
         "Masque les effets de neige et de sable sans changer la météo de la partie.",
         "Choisis parmi 31 formations et règle leur rayon et leur hauteur."
@@ -782,17 +826,26 @@ const catalog = {
         "Compose jusqu’à trois kits de quatre pouvoirs chacun.",
         "Retrouve tes favoris tout au long de la session.",
         "Seuls les pouvoirs déjà dans ton sac à dos peuvent être équipés."
+      ],
+      [
+        "Cherche des trophées et mémorise jusqu’à trois positions par partie.",
+        "Suis les tentatives de collecte, les FPS et le nombre de joueurs.",
+        "Règle le champ de vision et l’éclairage sur ton écran.",
+        "Ajoute tes emotes R15 préférées aux favoris pour les retrouver facilement."
       ]
     ],
     "ja": [
       [
-        "スタート画面でCafezitos V11とCart Ride V10のどちらかを選んで、カートの走りを自分好みに調整しよう。",
+        "スタート画面でCafezitos V12とCart Ride V11のどちらかを選んで、カートの走りを自分好みに調整しよう。",
         "走ったルートを記録し、チェックポイントを3か所まで設定できます。",
         "下り坂に合わせてカートの安定装置の強さを調整できます。",
         "2台のカートを使ったシミュレーションで、3つの練習モードを試せます。"
       ],
       [
-        "カメラを自由に動かして好きな角度から島を眺めよう。昼と夜の切り替えや雪と砂の表示も、自分の画面だけで調整できます。",
+        "水位の変化を追いながら、島のどこに危険が迫っているかレーダーで確認しよう。",
+        "探知範囲を25～350スタッドに設定し、近くの危険を最大8件まで表示。",
+        "火災、溶岩、隕石、雪崩の色分けされたマーカーを種類ごとに絞り込めます。",
+        "水面までの距離が6スタッド以内になると警告が届きます。",
         "自由に動かせるカメラと回転するカメラを切り替えられます。",
         "雪や砂のエフェクトを隠しても、ゲーム内の天候は変わりません。",
         "31種類の配置パターンから選び、半径と高さを調整できます。"
@@ -820,17 +873,26 @@ const catalog = {
         "パワーを4つずつ組み合わせて、最大3つのキットを作れます。",
         "お気に入りに登録したパワーはセッション中いつでも見返せます。",
         "装備できるのは、すでにバックパックにあるパワーだけです。"
+      ],
+      [
+        "トロフィーを探しながら、プレイ中に最大3か所の位置を保存しよう。",
+        "回収を試みた回数、FPS、プレイヤー数を確認できます。",
+        "自分の画面でカメラの視野角や明るさを調整できます。",
+        "よく使うR15エモートをお気に入りに登録できます。"
       ]
     ],
     "hi": [
       [
-        "शुरुआती स्क्रीन पर Cafezitos V11 या Cart Ride V10 में से एक चुनें।",
+        "शुरुआती स्क्रीन पर Cafezitos V12 या Cart Ride V11 में से एक चुनें।",
         "अपने रास्ते रिकॉर्ड करें और तीन चेकपॉइंट तक तय करें।",
         "ढलान पर कार्ट को स्थिर रखने के लिए स्टेबलाइज़र की सेटिंग बदलें।",
         "दो वर्चुअल कार्ट के साथ अभ्यास के तीन मोड आज़माएँ।"
       ],
       [
-        "द्वीप को नए कोण से देखें और अपनी स्क्रीन पर दिन या रात चुनें।",
+        "बाढ़ का जलस्तर देखें और रडार पर आस-पास के खतरों का पता लगाएँ।",
+        "दायरा 25 से 350 स्टड तक सेट करें और आठ तक खतरे देखें।",
+        "आग, लावा, उल्का और हिमस्खलन के रंगीन निशान छाँटें।",
+        "पानी 6 स्टड या उससे कम दूरी पर आने पर चेतावनी पाएँ।",
         "कैमरा अपनी मर्ज़ी से घुमाएँ या ऑर्बिट मोड चुनें।",
         "गेम का मौसम बदले बिना बर्फ़ और रेत के दृश्य प्रभाव छिपाएँ।",
         "31 आकृतियों में से चुनें और उनकी त्रिज्या और ऊँचाई तय करें।"
@@ -858,17 +920,26 @@ const catalog = {
         "चार-चार शक्तियों वाली तीन किट तक बनाएँ।",
         "इस सत्र में आसानी से ढूँढने के लिए शक्तियों को पसंदीदा में जोड़ें।",
         "आप वही शक्तियाँ चुन सकते हैं जो आपके बैकपैक में पहले से हैं।"
+      ],
+      [
+        "ट्रॉफ़ियाँ खोजें और मैच के दौरान तीन जगहों तक की लोकेशन सेव करें।",
+        "ट्रॉफ़ी लेने की कोशिशों, FPS और खिलाड़ियों की संख्या पर नज़र रखें।",
+        "अपने स्क्रीन पर कैमरे का दृश्य क्षेत्र और रोशनी बदलें।",
+        "अपने पसंदीदा R15 इमोट आसानी से ढूँढने के लिए सेव करें।"
       ]
     ],
     "fa": [
       [
-        "در صفحهٔ شروع بین Cafezitos V11 و Cart Ride V10 یکی را انتخاب کن.",
+        "در صفحهٔ شروع بین Cafezitos V12 و Cart Ride V11 یکی را انتخاب کن.",
         "مسیرهایت را ضبط کن و تا سه نقطهٔ ذخیره تعیین کن.",
         "پایدارکنندهٔ واگن را برای سرازیری تنظیم کن.",
         "با دو واگن شبیه‌سازی‌شده سه حالت تمرین را امتحان کن."
       ],
       [
-        "جزیره را از زاویه‌ای تازه ببین و بین روز و شب جابه‌جا شو.",
+        "بالا آمدن آب را دنبال کن و خطرهای نزدیک را روی رادار جزیره ببین.",
+        "برد رادار را بین ۲۵ تا ۳۵۰ استاد تنظیم کن و تا هشت خطر را ببین.",
+        "نشانه‌های رنگی آتش، گدازه، شهاب‌سنگ و بهمن را فیلتر کن.",
+        "وقتی فاصله‌ات تا آب به ۶ استاد یا کمتر برسد، هشدار می‌گیری.",
         "دوربین را آزادانه حرکت بده یا حالت چرخشی را انتخاب کن.",
         "بدون تغییر آب‌وهوای بازی، جلوه‌های برف و شن را پنهان کن.",
         "از بین ۳۱ چیدمان انتخاب کن و شعاع و ارتفاع را تغییر بده."
@@ -896,6 +967,12 @@ const catalog = {
         "تا سه مجموعه بساز و در هر کدام حداکثر چهار قدرت قرار بده.",
         "قدرت‌های دلخواهت را برای همین جلسه به فهرست علاقه‌مندی‌ها اضافه کن.",
         "فقط قدرت‌هایی را می‌توانی به کار بگیری که در کوله‌پشتی‌ات هستند."
+      ],
+      [
+        "دنبال جام‌ها بگرد و در هر بازی تا سه موقعیت ذخیره کن.",
+        "تعداد تلاش‌ها برای جمع‌آوری جام‌ها، نرخ فریم و تعداد بازیکنان را ببین.",
+        "میدان دید دوربین و نور صفحه‌ات را تنظیم کن.",
+        "شکلک‌های R15 محبوبت را برای دسترسی سریع ذخیره کن."
       ]
     ]
   },
@@ -903,7 +980,7 @@ const catalog = {
     {
       "id": "hub",
       "name": "Nothrilo Hub",
-      "v": "V4.2",
+      "v": "V5",
       "game": "Cart Ride Around Nothing",
       "category": "adventure",
       "oldId": "cafezitos-v10",
@@ -914,7 +991,7 @@ const catalog = {
     {
       "id": "desastres",
       "name": "Desastres Naturais",
-      "v": "V12",
+      "v": "V13.01",
       "game": "Natural Disaster Survival",
       "category": "survival",
       "oldId": "desastres-v12",
@@ -925,7 +1002,7 @@ const catalog = {
     {
       "id": "doors",
       "name": "DOORS",
-      "v": "V4",
+      "v": "V5",
       "game": "DOORS",
       "category": "survival",
       "oldId": "doors-v4",
@@ -936,7 +1013,7 @@ const catalog = {
     {
       "id": "mansao",
       "name": "Giga Mansion",
-      "v": "V14.1",
+      "v": "V15",
       "game": "Giga Mansion Tycoon",
       "category": "tycoon",
       "oldId": "giga-mansao-v13",
@@ -947,7 +1024,7 @@ const catalog = {
     {
       "id": "money",
       "name": "Auto Farm",
-      "v": "V7",
+      "v": "V8",
       "game": "+1 Money Per Click",
       "category": "tycoon",
       "oldId": "auto-farm-v6",
@@ -958,11 +1035,22 @@ const catalog = {
     {
       "id": "elemental",
       "name": "Elemental Powers",
-      "v": "V2",
+      "v": "V4",
       "game": "Elemental Powers Tycoon",
       "category": "tycoon",
       "oldId": "elemental-v2",
       "link": "https://www.roblox.com/games/10253248401",
+      "video": null,
+      "publication": null
+    },
+    {
+      "id": "blind-shot",
+      "name": "Blind Shot",
+      "v": "V1",
+      "game": "Blind Shot",
+      "category": "action",
+      "oldId": "blind",
+      "link": "https://www.roblox.com/games/118614517739521",
       "video": null,
       "publication": null
     }
