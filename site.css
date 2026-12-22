@@ -179,3 +179,10 @@ html:lang(fa) .i-arrow{transform:scaleX(-1)}
 .outlinks .pending{color:var(--bright);font-size:15px;padding:10px 12px}
 .pending [data-t]{text-align:start}
 @media(max-width:420px){.outlinks .pending{flex-basis:100%}.card>.pending{font-size:12px}}
+
+/* Natal 2026: pisca-pisca no topo do hero e brilho dourado nos cards, sem mudar o layout */
+.hero::after{content:"";position:absolute;inset:0 0 auto;height:14px;pointer-events:none;background:radial-gradient(circle at 8px 7px,#ff5a6e 3.5px,transparent 4.5px),radial-gradient(circle at 32px 7px,#ffd166 3.5px,transparent 4.5px),radial-gradient(circle at 56px 7px,#5ee08a 3.5px,transparent 4.5px),radial-gradient(circle at 80px 7px,#6ecbff 3.5px,transparent 4.5px);background-size:96px 14px;filter:drop-shadow(0 0 6px #ffd166aa);animation:pisca 1.6s ease-in-out infinite alternate}
+@keyframes pisca{from{opacity:.55}to{opacity:1}}
+.card{box-shadow:0 6px 24px #0001,inset 0 0 0 1px var(--line),inset 0 3px 0 #ffcc6540}
+.festive{box-shadow:inset 0 0 0 1px #ffe7a580,0 0 18px #ffcc6538}
+@media(prefers-reduced-motion:reduce){.hero::after{animation:none}}

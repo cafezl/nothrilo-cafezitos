@@ -10,26 +10,26 @@
 
 [![Capa de Nothrilo Hub](hub.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#hub)
 
-Escolha entre Cafezitos V12 e Cart Ride V11 na tela de abertura.
+Café na mão e carrinho nos trilhos: na tela de Natal do Hub, escolha Cafezitos V12, Cart Ride V11 ou o menu completo V10, com Portal Gun em todas as versões.
 
-- Grave rotas e marque até três checkpoints.
-- Ajuste o estabilizador do carrinho para as descidas.
-- Experimente três modos de treino com dois carrinhos simulados.
+- Grave rotas, marque até três checkpoints e ajuste o estabilizador do carrinho para as descidas.
+- Boost, anti-flip, freio automático e treino local com dois carrinhos simulados.
+- Fly, ESP, noclip, invisibilidade local e proteções anti-fling, queda e void.
+- Teleporte por clique, checkpoints, formações de peças e coleta de itens sem duplicatas.
 
 [Roblox](https://www.roblox.com/games/10660791703) · [Gameplay](https://www.youtube.com/watch?v=znpPmNiJh9Q) · [Publicação](https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909)
 
-### [Desastres Naturais V13.01](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
+### [Desastres Naturais V14](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
 
 [![Capa de Desastres Naturais](desastres.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
 
-Acompanhe a enchente e veja no radar os perigos mais próximos da ilha.
+A ilha entrou no clima de Natal, mas os desastres não tiram férias: ligue o radar, acompanhe a enchente e ache o melhor ângulo.
 
-- Ajuste o alcance de 25 a 350 studs e destaque até oito perigos.
-- Filtre fogo, lava, meteoros e avalanches por cor.
-- Receba um alerta quando a água chegar a 6 studs de você.
-- Mova a câmera livremente ou ative a vista giratória.
-- Oculte os efeitos de neve e areia sem mudar o clima da partida.
-- Escolha entre 31 formações e ajuste o raio e a altura.
+- Radar de 25 a 350 studs destacando até oito perigos, com filtros de fogo, lava, meteoros e avalanches.
+- Alerta quando a água chegar a 6 studs de você, com contador de perigos e distância do mais próximo.
+- Proteções ao abrir: anti-fling, queda, abrigo contra chuva e neve e anti-void.
+- Câmera livre e giratória, FOV, iluminação e ocultação dos efeitos de neve e areia.
+- Portal Gun, fly, ESP, emotes R15 e 31 formações de peças com raio e altura ajustáveis.
 
 [Roblox](https://www.roblox.com/games/189707) · [Gameplay](https://www.youtube.com/watch?v=2q8fFsBd1fM) · [Publicação](https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234)
 
@@ -37,11 +37,12 @@ Acompanhe a enchente e veja no radar os perigos mais próximos da ilha.
 
 [![Capa de DOORS](doors.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#doors)
 
-Confira o número de cada porta e escolha os avisos que quer receber.
+Sinos de Natal ou passos no corredor? Escolha quais entidades de DOORS aparecem nos seus avisos.
 
-- Veja a distância até as portas das salas já carregadas.
-- Escolha quais entidades geram avisos na lateral da tela.
-- Ajuste a iluminação e o zoom da câmera.
+- Avisos em cartões na lateral da tela, só das entidades que você escolher.
+- Confira número e distância das portas nas salas já carregadas, com ESP de jogadores e entidades.
+- Ajuste iluminação, zoom e FOV, com câmera livre, fly e noclip.
+- Coleta de itens sem duplicatas, todos os emotes, teleporte e Portal Gun.
 
 [Roblox](https://www.roblox.com/games/6516141723) · [Gameplay](https://www.youtube.com/watch?v=VUXIqiQhgmw) · [Publicação](https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035)
 
@@ -49,11 +50,12 @@ Confira o número de cada porta e escolha os avisos que quer receber.
 
 [![Capa de Giga Mansion](mansao.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#mansao)
 
-Reserve parte do saldo e veja o que ainda cabe no orçamento da mansão.
+A ceia deste ano vai ser na sua mansão: veja qual melhoria cabe no orçamento antes do Natal.
 
-- Defina quanto dinheiro quer guardar.
-- Confira a próxima compra e a última ação no painel.
-- Ajuste os intervalos de compra e coleta separadamente.
+- Guarde uma reserva do saldo e destaque as melhorias que você já pode comprar.
+- Auto Build compra a melhoria mais barata dentro do orçamento, com coleta automática do dinheiro.
+- Confira próxima compra e última ação no painel, com controles separados por automação.
+- Emotes R15 com favoritos, fly, Portal Gun, teleportes e coleta de itens sem duplicatas.
 
 [Roblox](https://www.roblox.com/games/14238596528) · [Gameplay](https://www.youtube.com/watch?v=Fur8YuCWNJo) · [Publicação](https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235)
 
@@ -61,11 +63,12 @@ Reserve parte do saldo e veja o que ainda cabe no orçamento da mansão.
 
 [![Capa de Auto Farm](money.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#money)
 
-Veja quanto falta para o próximo mundo e planeje suas compras.
+Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras, tudo começando desligado.
 
-- O painel atualiza XP, vitórias e renascimentos a cada dois segundos.
-- Confira quantos renascimentos faltam para avançar.
-- Compare os preços das trilhas e veja quanto custa cada ovo.
+- AutoWin por teleporte que continua depois de renascer, com botão para voltar ao início.
+- Vai ao maior MoneyPad carregado e mostra estatísticas de rebirth, vitórias, dinheiro, XP e próximo mundo.
+- Trilhas com consulta de preço e compra automática, e ovos com preço, saldo e compra manual ou automática.
+- Emotes R15, fly com botões no celular, Portal Gun e proteções anti-fling, queda e void.
 
 [Roblox](https://www.roblox.com/games/79039639963203) · [Publicação](https://scriptblox.com/script/1-Money-Per-Click-NOTHRILO-Auto-Farm-V6-or-Cliques-Rebirth-Trilhas-Emotes-or-239158)
 
