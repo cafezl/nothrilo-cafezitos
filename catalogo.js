@@ -62,7 +62,8 @@ const catalog = {
       "summary": "38 países · 40 opções regionais",
       "langLabel": "Português",
       "action": "Ação",
-      "postSoon": "Em breve"
+      "postSoon": "Em breve",
+      "working": "Funcionando"
     },
     "en": {
       "home": "Home",
@@ -125,7 +126,8 @@ const catalog = {
       "summary": "38 countries · 40 regional options",
       "langLabel": "English",
       "action": "Action",
-      "postSoon": "Coming soon"
+      "postSoon": "Coming soon",
+      "working": "Working"
     },
     "es": {
       "home": "Inicio",
@@ -188,7 +190,8 @@ const catalog = {
       "summary": "38 países · 40 opciones regionales",
       "langLabel": "Español",
       "action": "Acción",
-      "postSoon": "Próximamente"
+      "postSoon": "Próximamente",
+      "working": "Funcionando"
     },
     "fr": {
       "home": "Accueil",
@@ -251,7 +254,8 @@ const catalog = {
       "summary": "38 pays · 40 options régionales",
       "langLabel": "Français",
       "action": "Action",
-      "postSoon": "Bientôt"
+      "postSoon": "Bientôt",
+      "working": "Fonctionne"
     },
     "ja": {
       "home": "ホーム",
@@ -314,7 +318,8 @@ const catalog = {
       "summary": "38か国・40の地域設定",
       "langLabel": "日本語",
       "action": "アクション",
-      "postSoon": "近日公開"
+      "postSoon": "近日公開",
+      "working": "動作中"
     },
     "hi": {
       "home": "होम",
@@ -377,7 +382,8 @@ const catalog = {
       "summary": "38 देश · 40 क्षेत्रीय विकल्प",
       "langLabel": "हिन्दी",
       "action": "एक्शन",
-      "postSoon": "जल्द आ रहा है"
+      "postSoon": "जल्द आ रहा है",
+      "working": "चल रहा है"
     },
     "fa": {
       "home": "خانه",
@@ -440,7 +446,8 @@ const catalog = {
       "summary": "۳۸ کشور · ۴۰ گزینهٔ منطقه‌ای",
       "langLabel": "فارسی",
       "action": "اکشن",
-      "postSoon": "به‌زودی"
+      "postSoon": "به‌زودی",
+      "working": "در حال کار"
     }
   },
   "regions": [
