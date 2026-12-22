@@ -76,13 +76,13 @@ Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras, tud
 
 [![Capa de Elemental Powers](elemental.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#elemental)
 
-Explore 111 poderes em 16 categorias e monte kits com seus favoritos.
+Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes em 16 categorias e monte kits com seus favoritos.
 
 - Monte até três kits com quatro poderes cada.
 - Marque seus favoritos para encontrá-los durante a sessão.
 - Só dá para equipar poderes que já estão na mochila.
 
-[Roblox](https://www.roblox.com/games/10253248401) · **ScriptBlox · Em breve**
+[Roblox](https://www.roblox.com/games/10253248401) · [Publicação](https://scriptblox.com/script/Elemental-Powers-Tycoon-Definitive-Edition-243777)
 
 ### [Blind Shot V1](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot)
 

@@ -684,7 +684,7 @@ const catalog = {
         "Emotes R15, fly com botões no celular, Portal Gun e proteções anti-fling, queda e void."
       ],
       [
-        "Explore 111 poderes em 16 categorias e monte kits com seus favoritos.",
+        "Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes em 16 categorias e monte kits com seus favoritos.",
         "Monte até três kits com quatro poderes cada.",
         "Marque seus favoritos para encontrá-los durante a sessão.",
         "Só dá para equipar poderes que já estão na mochila."
@@ -734,7 +734,7 @@ const catalog = {
         "R15 emotes, fly with on-screen mobile buttons, Portal Gun and anti-fling, fall and void protection."
       ],
       [
-        "Browse 111 powers across 16 categories and build kits with your favorites.",
+        "Fire or ice for your Christmas kit? Browse 111 powers across 16 categories and build kits with your favorites.",
         "Create up to three kits with four powers each.",
         "Star your favorites to find them again during the session.",
         "Only powers already in your backpack can be equipped."
@@ -1047,7 +1047,7 @@ const catalog = {
       "oldId": "elemental-v2",
       "link": "https://www.roblox.com/games/10253248401",
       "video": null,
-      "publication": null
+      "publication": "https://scriptblox.com/script/Elemental-Powers-Tycoon-Definitive-Edition-243777"
     },
     {
       "id": "blind-shot",
