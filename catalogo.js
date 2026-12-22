@@ -648,37 +648,40 @@ const catalog = {
   "texts": {
     "pt": [
       [
-        "Escolha entre Cafezitos V12 e Cart Ride V11 na tela de abertura.",
-        "Grave rotas e marque até três checkpoints.",
-        "Ajuste o estabilizador do carrinho para as descidas.",
-        "Experimente três modos de treino com dois carrinhos simulados."
+        "Café na mão e carrinho nos trilhos: na tela de Natal do Hub, escolha Cafezitos V12, Cart Ride V11 ou o menu completo V10, com Portal Gun em todas as versões.",
+        "Grave rotas, marque até três checkpoints e ajuste o estabilizador do carrinho para as descidas.",
+        "Boost, anti-flip, freio automático e treino local com dois carrinhos simulados.",
+        "Fly, ESP, noclip, invisibilidade local e proteções anti-fling, queda e void.",
+        "Teleporte por clique, checkpoints, formações de peças e coleta de itens sem duplicatas."
       ],
       [
-        "Acompanhe a enchente e veja no radar os perigos mais próximos da ilha.",
-        "Ajuste o alcance de 25 a 350 studs e destaque até oito perigos.",
-        "Filtre fogo, lava, meteoros e avalanches por cor.",
-        "Receba um alerta quando a água chegar a 6 studs de você.",
-        "Mova a câmera livremente ou ative a vista giratória.",
-        "Oculte os efeitos de neve e areia sem mudar o clima da partida.",
-        "Escolha entre 31 formações e ajuste o raio e a altura."
+        "A ilha entrou no clima de Natal, mas os desastres não tiram férias: ligue o radar, acompanhe a enchente e ache o melhor ângulo.",
+        "Radar de 25 a 350 studs destacando até oito perigos, com filtros de fogo, lava, meteoros e avalanches.",
+        "Alerta quando a água chegar a 6 studs de você, com contador de perigos e distância do mais próximo.",
+        "Proteções ao abrir: anti-fling, queda, abrigo contra chuva e neve e anti-void.",
+        "Câmera livre e giratória, FOV, iluminação e ocultação dos efeitos de neve e areia.",
+        "Portal Gun, fly, ESP, emotes R15 e 31 formações de peças com raio e altura ajustáveis."
       ],
       [
-        "Confira o número de cada porta e escolha os avisos que quer receber.",
-        "Veja a distância até as portas das salas já carregadas.",
-        "Escolha quais entidades geram avisos na lateral da tela.",
-        "Ajuste a iluminação e o zoom da câmera."
+        "Sinos de Natal ou passos no corredor? Escolha quais entidades de DOORS aparecem nos seus avisos.",
+        "Avisos em cartões na lateral da tela, só das entidades que você escolher.",
+        "Confira número e distância das portas nas salas já carregadas, com ESP de jogadores e entidades.",
+        "Ajuste iluminação, zoom e FOV, com câmera livre, fly e noclip.",
+        "Coleta de itens sem duplicatas, todos os emotes, teleporte e Portal Gun."
       ],
       [
-        "Reserve parte do saldo e veja o que ainda cabe no orçamento da mansão.",
-        "Defina quanto dinheiro quer guardar.",
-        "Confira a próxima compra e a última ação no painel.",
-        "Ajuste os intervalos de compra e coleta separadamente."
+        "A ceia deste ano vai ser na sua mansão: veja qual melhoria cabe no orçamento antes do Natal.",
+        "Guarde uma reserva do saldo e destaque as melhorias que você já pode comprar.",
+        "Auto Build compra a melhoria mais barata dentro do orçamento, com coleta automática do dinheiro.",
+        "Confira próxima compra e última ação no painel, com controles separados por automação.",
+        "Emotes R15 com favoritos, fly, Portal Gun, teleportes e coleta de itens sem duplicatas."
       ],
       [
-        "Veja quanto falta para o próximo mundo e planeje suas compras.",
-        "O painel atualiza XP, vitórias e renascimentos a cada dois segundos.",
-        "Confira quantos renascimentos faltam para avançar.",
-        "Compare os preços das trilhas e veja quanto custa cada ovo."
+        "Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras, tudo começando desligado.",
+        "AutoWin por teleporte que continua depois de renascer, com botão para voltar ao início.",
+        "Vai ao maior MoneyPad carregado e mostra estatísticas de rebirth, vitórias, dinheiro, XP e próximo mundo.",
+        "Trilhas com consulta de preço e compra automática, e ovos com preço, saldo e compra manual ou automática.",
+        "Emotes R15, fly com botões no celular, Portal Gun e proteções anti-fling, queda e void."
       ],
       [
         "Explore 111 poderes em 16 categorias e monte kits com seus favoritos.",
@@ -695,37 +698,40 @@ const catalog = {
     ],
     "en": [
       [
-        "Choose between Cafezitos V12 and Cart Ride V11 on the welcome screen.",
-        "Record routes and set up to three checkpoints.",
-        "Adjust the cart stabilizer for downhill sections.",
-        "Try three practice modes with two simulated carts."
+        "Coffee in hand and cart on the rails: on the Hub Christmas screen, pick Cafezitos V12, Cart Ride V11 or the full V10 menu, with the Portal Gun in every version.",
+        "Record routes, set up to three checkpoints and tune the cart stabilizer for downhill runs.",
+        "Boost, anti-flip, automatic braking and local practice with two simulated carts.",
+        "Fly, ESP, noclip, local invisibility and anti-fling, fall and void protection.",
+        "Click teleport, checkpoints, part formations and duplicate-free item collection."
       ],
       [
-        "Track floodwater and spot nearby hazards on the island radar.",
-        "Adjust the range from 25 to 350 studs and highlight up to eight hazards.",
-        "Filter the color-coded markers for fire, lava, meteors and avalanches.",
-        "Get a warning when the water comes within 6 studs of you.",
-        "Move the camera freely or let it orbit.",
-        "Hide snow and sand effects without changing the weather in the game.",
-        "Choose from 31 formations and adjust their radius and height."
+        "The island is in the Christmas spirit, but disasters take no holidays: turn on the radar, track the flood and find the best angle.",
+        "Radar from 25 to 350 studs highlighting up to eight hazards, filtering fire, lava, meteors and avalanches.",
+        "Warning when water comes within 6 studs, plus a hazard counter and nearest distance.",
+        "Protection on open: anti-fling, fall damage, rain and snow shelter and anti-void.",
+        "Free and orbiting camera, FOV, lighting and hiding snow and sand effects.",
+        "Portal Gun, fly, ESP, R15 emotes and 31 part formations with adjustable radius and height."
       ],
       [
-        "Check the number on each door and choose which alerts to see.",
-        "See how far away each door is in rooms that have loaded.",
-        "Pick which entities trigger alerts at the side of the screen.",
-        "Adjust the lighting and camera zoom."
+        "Christmas bells or footsteps in the hallway? Choose which DOORS entities appear in your alerts.",
+        "Side-screen alert cards, only for the entities you pick.",
+        "Check door numbers and distances in loaded rooms, with player and entity ESP.",
+        "Adjust lighting, zoom and FOV, with free camera, fly and noclip.",
+        "Duplicate-free item collection, every emote, teleport and Portal Gun."
       ],
       [
-        "Set aside some cash and see which upgrades fit your mansion budget.",
-        "Choose how much of your balance to keep in reserve.",
-        "Check the panel for your next purchase and most recent action.",
-        "Set separate intervals for purchases and cash collection."
+        "This year's Christmas dinner is at your mansion: see which upgrade fits the budget before Christmas.",
+        "Keep a cash reserve and highlight upgrades you can already afford.",
+        "Auto Build buys the cheapest upgrade within budget, with automatic cash collection.",
+        "Check your next purchase and last action on the panel, with separate automation controls.",
+        "R15 emotes with favorites, fly, Portal Gun, teleports and duplicate-free item collection."
       ],
       [
-        "Track your progress toward the next world and plan your purchases.",
-        "The panel updates XP, wins and rebirths every two seconds.",
-        "See how many more rebirths you need to advance.",
-        "Compare trail prices and check the cost of each egg."
+        "Christmas farming in +1 Money Per Click: automate clicks, rebirths and purchases, all starting switched off.",
+        "Teleport AutoWin that keeps working after respawning, with a button back to the start.",
+        "Goes to the biggest loaded MoneyPad and shows rebirth, wins, money, XP and next-world stats.",
+        "Trails with price checks and auto-buy, and eggs with price, balance and manual or automatic buying.",
+        "R15 emotes, fly with on-screen mobile buttons, Portal Gun and anti-fling, fall and void protection."
       ],
       [
         "Browse 111 powers across 16 categories and build kits with your favorites.",
@@ -991,7 +997,7 @@ const catalog = {
     {
       "id": "desastres",
       "name": "Desastres Naturais",
-      "v": "V13.01",
+      "v": "V14",
       "game": "Natural Disaster Survival",
       "category": "survival",
       "oldId": "desastres-v12",
