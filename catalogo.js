@@ -684,7 +684,7 @@ const catalog = {
         "Emotes R15, fly com botões no celular, Portal Gun e proteções anti-fling, queda e void."
       ],
       [
-        "Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes em 16 categorias e monte kits com seus favoritos.",
+        "Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes do catálogo de Elemental Powers Tycoon.",
         "Monte até três kits com quatro poderes cada.",
         "Marque seus favoritos para encontrá-los durante a sessão.",
         "Só dá para equipar poderes que já estão na mochila."
@@ -734,7 +734,7 @@ const catalog = {
         "R15 emotes, fly with on-screen mobile buttons, Portal Gun and anti-fling, fall and void protection."
       ],
       [
-        "Fire or ice for your Christmas kit? Browse 111 powers across 16 categories and build kits with your favorites.",
+        "Fire or ice for your Christmas kit? Explore the 111 powers in the Elemental Powers Tycoon catalog.",
         "Create up to three kits with four powers each.",
         "Star your favorites to find them again during the session.",
         "Only powers already in your backpack can be equipped."
@@ -985,7 +985,7 @@ const catalog = {
   "items": [
     {
       "id": "hub",
-      "name": "Nothrilo Hub",
+      "name": "Cafezitos - Definitive Edition",
       "v": "V5",
       "game": "Cart Ride Around Nothing",
       "category": "adventure",
@@ -996,7 +996,7 @@ const catalog = {
     },
     {
       "id": "desastres",
-      "name": "Desastres Naturais",
+      "name": "NEW DESASTRES - Definitive Edition",
       "v": "V14",
       "game": "Natural Disaster Survival",
       "category": "survival",
@@ -1007,8 +1007,8 @@ const catalog = {
     },
     {
       "id": "doors",
-      "name": "DOORS",
-      "v": "V5",
+      "name": "portas - Definitive Edition",
+      "v": "v4",
       "game": "DOORS",
       "category": "survival",
       "oldId": "doors-v4",
@@ -1018,8 +1018,8 @@ const catalog = {
     },
     {
       "id": "mansao",
-      "name": "Giga Mansion",
-      "v": "V15",
+      "name": "GIGA MANSO - Definitive Edition",
+      "v": "V13",
       "game": "Giga Mansion Tycoon",
       "category": "tycoon",
       "oldId": "giga-mansao-v13",
@@ -1029,7 +1029,7 @@ const catalog = {
     },
     {
       "id": "money",
-      "name": "Auto Farm",
+      "name": "Auto Farm - Definitive Edition",
       "v": "V8",
       "game": "+1 Money Per Click",
       "category": "tycoon",
@@ -1040,7 +1040,7 @@ const catalog = {
     },
     {
       "id": "elemental",
-      "name": "Elemental Powers",
+      "name": "Magnata dos Poderes Elementais - Definitive Edition",
       "v": "V4",
       "game": "Elemental Powers Tycoon",
       "category": "tycoon",

@@ -6,9 +6,9 @@
 
 ## Projetos
 
-### [Nothrilo Hub V5](https://cafezl.github.io/nothrilo-cafezitos/#hub)
+### [Cafezitos - Definitive Edition V5](https://cafezl.github.io/nothrilo-cafezitos/#hub)
 
-[![Capa de Nothrilo Hub](hub.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#hub)
+[![Capa de Cafezitos - Definitive Edition](hub.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#hub)
 
 Café na mão e carrinho nos trilhos: na tela de Natal do Hub, escolha Cafezitos V12, Cart Ride V11 ou o menu completo V10, com Portal Gun em todas as versões.
 
@@ -19,9 +19,9 @@ Café na mão e carrinho nos trilhos: na tela de Natal do Hub, escolha Cafezitos
 
 [Roblox](https://www.roblox.com/games/10660791703) · [Gameplay](https://www.youtube.com/watch?v=znpPmNiJh9Q) · [Publicação](https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909)
 
-### [Desastres Naturais V14](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
+### [NEW DESASTRES - Definitive Edition V14](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
 
-[![Capa de Desastres Naturais](desastres.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
+[![Capa de NEW DESASTRES - Definitive Edition](desastres.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
 
 A ilha entrou no clima de Natal, mas os desastres não tiram férias: ligue o radar, acompanhe a enchente e ache o melhor ângulo.
 
@@ -33,7 +33,7 @@ A ilha entrou no clima de Natal, mas os desastres não tiram férias: ligue o ra
 
 [Roblox](https://www.roblox.com/games/189707) · [Gameplay](https://www.youtube.com/watch?v=2q8fFsBd1fM) · [Publicação](https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234)
 
-### [DOORS V5](https://cafezl.github.io/nothrilo-cafezitos/#doors)
+### [portas - Definitive Edition v4](https://cafezl.github.io/nothrilo-cafezitos/#doors)
 
 [![Capa de DOORS](doors.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#doors)
 
@@ -46,9 +46,9 @@ Sinos de Natal ou passos no corredor? Escolha quais entidades de DOORS aparecem 
 
 [Roblox](https://www.roblox.com/games/6516141723) · [Gameplay](https://www.youtube.com/watch?v=VUXIqiQhgmw) · [Publicação](https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035)
 
-### [Giga Mansion V15](https://cafezl.github.io/nothrilo-cafezitos/#mansao)
+### [GIGA MANSO V13 - Definitive Edition](https://cafezl.github.io/nothrilo-cafezitos/#mansao)
 
-[![Capa de Giga Mansion](mansao.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#mansao)
+[![Capa de GIGA MANSO - Definitive Edition](mansao.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#mansao)
 
 A ceia deste ano vai ser na sua mansão: veja qual melhoria cabe no orçamento antes do Natal.
 
@@ -59,9 +59,9 @@ A ceia deste ano vai ser na sua mansão: veja qual melhoria cabe no orçamento a
 
 [Roblox](https://www.roblox.com/games/14238596528) · [Gameplay](https://www.youtube.com/watch?v=Fur8YuCWNJo) · [Publicação](https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235)
 
-### [Auto Farm V8](https://cafezl.github.io/nothrilo-cafezitos/#money)
+### [Auto Farm - Definitive Edition V8](https://cafezl.github.io/nothrilo-cafezitos/#money)
 
-[![Capa de Auto Farm](money.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#money)
+[![Capa de Auto Farm - Definitive Edition](money.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#money)
 
 Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras, tudo começando desligado.
 
@@ -72,11 +72,11 @@ Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras, tud
 
 [Roblox](https://www.roblox.com/games/79039639963203) · [Publicação](https://scriptblox.com/script/1-Money-Per-Click-NOTHRILO-Auto-Farm-V6-or-Cliques-Rebirth-Trilhas-Emotes-or-239158)
 
-### [Elemental Powers V4](https://cafezl.github.io/nothrilo-cafezitos/#elemental)
+### [Magnata dos Poderes Elementais - Definitive Edition V4](https://cafezl.github.io/nothrilo-cafezitos/#elemental)
 
-[![Capa de Elemental Powers](elemental.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#elemental)
+[![Capa de Magnata dos Poderes Elementais - Definitive Edition](elemental.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#elemental)
 
-Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes em 16 categorias e monte kits com seus favoritos.
+Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes do catálogo de Elemental Powers Tycoon.
 
 - Monte até três kits com quatro poderes cada.
 - Marque seus favoritos para encontrá-los durante a sessão.
