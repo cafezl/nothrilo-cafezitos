@@ -670,11 +670,15 @@ const catalog = {
         "Portal Gun, fly, ESP, emotes R15 e 31 formações de peças com raio e altura ajustáveis."
       ],
       [
-        "Sinos de Natal ou passos no corredor? Escolha quais entidades de DOORS aparecem nos seus avisos.",
-        "Avisos em cartões na lateral da tela, só das entidades que você escolher.",
-        "Confira número e distância das portas nas salas já carregadas, com ESP de jogadores e entidades.",
-        "Ajuste iluminação, zoom e FOV, com câmera livre, fly e noclip.",
-        "Coleta de itens sem duplicatas, todos os emotes, teleporte e Portal Gun."
+        "Sinos de Natal ou passos no corredor? Escolha quais entidades de DOORS vão aparecer nos seus avisos.",
+        "Avisos em cartões na lateral da tela, só das entidades que você escolher, com número e distância das portas nas salas já carregadas.",
+        "ESP de jogadores e entidades.",
+        "Iluminação, zoom, câmera livre, FOV personalizável, ajustes visuais, desempenho e coordenadas na tela.",
+        "Fly com controle de direção pela câmera e noclip para atravessar paredes.",
+        "Itens da mochila, busca de emotes pelo nome, coleta de itens existentes sem duplicatas e todos os emotes.",
+        "Teleporte por clique e para o lobby, e Portal Gun com diferentes modos de destino.",
+        "Anti-fling, proteção de queda local, L3 + R3 para abrir ou minimizar o menu e menu independente com interface personalizada.",
+        "O menu abre em português do Brasil, com 40 opções regionais para 38 países. Outros 16 idiomas têm tradução parcial da navegação, indicada pela marca + EN."
       ],
       [
         "A ceia deste ano vai ser na sua mansão: veja qual melhoria cabe no orçamento antes do Natal.",
@@ -728,10 +732,14 @@ const catalog = {
       ],
       [
         "Christmas bells or footsteps in the hallway? Choose which DOORS entities appear in your alerts.",
-        "Side-screen alert cards, only for the entities you pick.",
-        "Check door numbers and distances in loaded rooms, with player and entity ESP.",
-        "Adjust lighting, zoom and FOV, with free camera, fly and noclip.",
-        "Duplicate-free item collection, every emote, teleport and Portal Gun."
+        "Side-screen alert cards, only for the entities you pick, with door numbers and distances in loaded rooms.",
+        "Player and entity ESP.",
+        "Lighting, camera zoom, free camera, customizable FOV, visual settings, performance and on-screen coordinates.",
+        "Fly with camera-direction control and noclip to pass through walls.",
+        "Backpack items, emote search by name, duplicate-free collection of existing items and every emote.",
+        "Click teleport and teleport to the lobby, plus Portal Gun with different destination modes.",
+        "Anti-fling, local fall protection, L3 + R3 to open or minimize the menu and a standalone menu with a custom interface.",
+        "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries. Another 16 languages have partial navigation translation, marked + EN."
       ],
       [
         "This year's Christmas dinner is at your mansion: see which upgrade fits the budget before Christmas.",

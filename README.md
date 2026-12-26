@@ -37,12 +37,31 @@ A ilha entrou no clima de Natal, mas os desastres não tiram férias: ligue o ra
 
 [![Capa de DOORS](doors.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#doors)
 
-Sinos de Natal ou passos no corredor? Escolha quais entidades de DOORS aparecem nos seus avisos.
+🎄🚪 Sinos de Natal ou passos no corredor? Escolha quais entidades de DOORS vão aparecer nos seus avisos. 🔔👀
 
-- Avisos em cartões na lateral da tela, só das entidades que você escolher.
-- Confira número e distância das portas nas salas já carregadas, com ESP de jogadores e entidades.
-- Ajuste iluminação, zoom e FOV, com câmera livre, fly e noclip.
-- Coleta de itens sem duplicatas, todos os emotes, teleporte e Portal Gun.
+DOORS portas v4 - Definitive Edition — NOTHRILO GUI — Sobreviva mais longe. Feito por Cafezl. 👑
+
+- 🔔 Receba os avisos em cartões na lateral da tela, só das entidades que você escolher.
+- 🚪 Confira o número e a distância das portas nas salas já carregadas.
+- 👁️ ESP de jogadores e entidades.
+- 💡 Ajuste a iluminação e o zoom da câmera para explorar o hotel.
+- 🎥 Câmera livre e FOV personalizável.
+- ⚙️ Ajustes visuais, desempenho e coordenadas na tela.
+- ✈️ Fly com controle de direção pela câmera.
+- 🧱 Noclip para atravessar paredes.
+- 🎒 Confira os itens da mochila, procure emotes pelo nome e colete itens existentes sem duplicatas.
+- 💃 Todos os emotes.
+- 📍 Teleporte por clique e para o lobby.
+- 🌀 Portal Gun com diferentes modos de destino.
+- 🛡️ Anti-fling e proteção de queda local.
+- 🎮 Pressione L3 + R3 para abrir ou minimizar o menu.
+- ✨ Menu independente com interface personalizada.
+
+⚠️ As proteções são locais; o funcionamento dos recursos depende das regras do jogo.
+
+🌐 O menu abre em português do Brasil. Na bandeira do canto superior esquerdo, você encontra 40 opções regionais para 38 países. Os 7 idiomas principais são português, inglês, espanhol, francês, japonês, hindi e persa. Outros 16 têm tradução parcial da navegação. A marca + EN indica que o restante está em inglês.
+
+👑 Feito por Cafezl. Qual função você quer na próxima atualização? 💬
 
 [Roblox](https://www.roblox.com/games/6516141723) · [Gameplay](https://www.youtube.com/watch?v=VUXIqiQhgmw) · [Publicação](https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035)
 
