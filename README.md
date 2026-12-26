@@ -10,12 +10,31 @@
 
 [![Capa de Cafezitos - Definitive Edition](hub.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#hub)
 
-Café na mão e carrinho nos trilhos: na tela de Natal do Hub, escolha Cafezitos V12, Cart Ride V11 ou o menu completo V10, com Portal Gun em todas as versões.
+🎄☕ Café na mão e carrinho nos trilhos! 🚀🛒
 
-- Grave rotas, marque até três checkpoints e ajuste o estabilizador do carrinho para as descidas.
-- Boost, anti-flip, freio automático e treino local com dois carrinhos simulados.
-- Fly, ESP, noclip, invisibilidade local e proteções anti-fling, queda e void.
-- Teleporte por clique, checkpoints, formações de peças e coleta de itens sem duplicatas.
+Na tela de Natal do Nothrilo Hub V5, escolha entre Cafezitos V12 e Cart Ride V11 — além de todo o poder do ☕ CAFEZITOS V10 — MENU COMPLETO (Cart Ride Around Nothing + Desastres Naturais). A 🌀 Portal Gun está presente em todas as versões, modos e experiências! Feito por Cafezl. 👑
+
+- ☕ Cafezitos V12, 🛒 Cart Ride V11 e 🔥 Cafezitos V10 — Menu Completo, todos com Portal Gun integrada (modos de destino e dimensão de bolso).
+- 🎮 Pressione L3 + R3 para abrir ou minimizar o menu a qualquer momento.
+- 📱💻 Interface responsiva para PC e mobile. 🔒 Sem coleta de dados.
+- 🗺️ Grave sua rota e marque até três checkpoints pelo caminho.
+- 🛒 Ajuste o estabilizador do carrinho antes da descida, com boost, anti-flip e freio automático.
+- 🎮 Treino local com dois carrinhos simulados.
+- ✈️ Fly com direção pela câmera, velocidade ajustável e suporte mobile.
+- 👁️ ESP de jogadores, pulo infinito e ajustes de personagem.
+- 🛡️ Anti-fling, proteção de queda, abrigo local e anti-void.
+- 👻 Noclip, invisibilidade local, God Mode local e Anti-AFK.
+- 📍 Checkpoints, teleporte por clique, ir até jogador, posição salva e teleporte para lobby e mapa.
+- 🪐 Formações de peças com raio, altura e velocidade ajustáveis.
+- 🎒 Coleta de itens sem duplicatas, com opção de devolver.
+- 💀 Killer e vitória automática.
+- 🎥 Câmera livre, FOV, freecam e câmera giratória.
+- ⚙️ Desempenho, coordenadas na tela e interface personalizável.
+- 💃 Catálogo de emotes com favoritos e controle de reprodução.
+
+🌐 O menu abre em português do Brasil. Na bandeira do canto superior esquerdo, você encontra 40 opções regionais para 38 países. Os 7 idiomas principais são português, inglês, espanhol, francês, japonês, hindi e persa. Outros 16 têm tradução parcial da navegação. A marca + EN indica que o restante está em inglês.
+
+👑 Feito por Cafezl. Qual função você quer na V6? 💬
 
 [Roblox](https://www.roblox.com/games/10660791703) · [Gameplay](https://www.youtube.com/watch?v=znpPmNiJh9Q) · [Publicação](https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909)
 
@@ -23,13 +42,43 @@ Café na mão e carrinho nos trilhos: na tela de Natal do Hub, escolha Cafezitos
 
 [![Capa de NEW DESASTRES - Definitive Edition](desastres.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
 
-A ilha entrou no clima de Natal, mas os desastres não tiram férias: ligue o radar, acompanhe a enchente e ache o melhor ângulo.
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234)](https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234)
 
-- Radar de 25 a 350 studs destacando até oito perigos, com filtros de fogo, lava, meteoros e avalanches.
-- Alerta quando a água chegar a 6 studs de você, com contador de perigos e distância do mais próximo.
-- Proteções ao abrir: anti-fling, queda, abrigo contra chuva e neve e anti-void.
-- Câmera livre e giratória, FOV, iluminação e ocultação dos efeitos de neve e areia.
-- Portal Gun, fly, ESP, emotes R15 e 31 formações de peças com raio e altura ajustáveis.
+🎄🌪️ DESASTRES NATURAIS V14 — Definitive Edition | Nothrilo GUI
+📅 19/12/2026 • Feito por Cafezl 👑
+
+🏝️ A ilha entrou no clima de Natal, mas os desastres não tiram férias! Ligue o novo radar, acompanhe a enchente e encontre o melhor ângulo para o seu cartão de Natal. 📸
+
+- 📡 Radar de desastres com alcance ajustável de 25 a 350 studs.
+- 👁️ Destaque até 8 perigos simultaneamente, com filtros individuais: 🔴 fogo, 🟠 lava, 🟣 meteoros e 🔵 avalanche.
+- 🔔 Notificações de perigos próximos e identificação do desastre assim que o jogo informar a rodada.
+- 🌊 Monitoramento do nível da água e altura relativa, com ⚠️ alerta de enchente a 6 studs da água ou menos.
+- 📊 Contador de perigos e distância do mais próximo, com 💾 salvamento das configurações do radar.
+- 🛡️ Proteções ativadas ao abrir: anti-fling com limites de velocidade e rotação, 🪂 proteção local contra dano de queda, ☔ abrigo contra chuva e neve e 🕳️ anti-void com retorno à última posição segura — configuráveis individualmente.
+- 📸 Câmera livre e giratória com velocidade ajustável, 🔭 FOV personalizável e observação de jogadores.
+- 🌅 Controle local de dia, noite e iluminação, com 🌨️ ocultação dos efeitos visuais de neve e areia.
+- 💃 Catálogo de emotes R15 com busca, favoritos, velocidade e repetição.
+- ✈️ Fly V2 com direção pela câmera e orientação corporal.
+- 🌀 Portal Gun com modos de destino e dimensão de bolso.
+- 👁️ ESP de jogadores com cores personalizáveis.
+- 🦘 Pulo infinito, velocidade e força do salto, 👻 noclip, invisibilidade local, Anti-AFK e 🎭 personalização da aparência.
+- 🚗 Estabilizador ajustável e Car Freeze.
+- 👥 Lista de jogadores com distância e estado de movimentação, e 🎥 câmera no jogador selecionado.
+- 📍 Teleportes para lobby, mapa e BASE SECRETA, teleporte por clique com reposição automática opcional após renascer, destinos A/B, posições salvas e destino aleatório.
+- 🪐 31 formações de peças, incluindo Gravity, Super Ring e W7, com ajustes de raio, altura, velocidade, inclinação e força de atração.
+- 🎒 Coleta de itens próximos, gerenciamento da mochila e prevenção de duplicatas.
+- 📱 Suporte para PC, celular e controle; 🕹️ K ou L3 + R3 para abrir e minimizar.
+- 🔍 Busca de funções e seções recolhíveis, 📊 FPS, jogadores e coordenadas na tela.
+- 🎨 Cores RGB, fontes e tamanho personalizáveis, ⚡ ajustes gráficos e de desempenho e 💾 salvamento e carregamento de configurações.
+- 📖 Menu independente com abertura no Poema.
+
+🌐 7 idiomas • 38 países: português do Brasil ao iniciar, 40 opções regionais no seletor de bandeiras do canto superior esquerdo. Português, inglês, espanhol, francês, japonês, hindi e persa; outros 16 idiomas com navegação parcial, indicada por +EN.
+
+⚠️ O radar depende das informações disponibilizadas pelo jogo. As proteções são locais e não garantem invulnerabilidade.
+
+🎁 Edição especial de Natal — V14
+👑 Desenvolvido por Cafezl ❤️
+💬 Qual função você quer na próxima atualização?
 
 [Roblox](https://www.roblox.com/games/189707) · [Gameplay](https://www.youtube.com/watch?v=2q8fFsBd1fM) · [Publicação](https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234)
 
@@ -69,12 +118,31 @@ DOORS portas v4 - Definitive Edition — NOTHRILO GUI — Sobreviva mais longe. 
 
 [![Capa de GIGA MANSO - Definitive Edition](mansao.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#mansao)
 
-A ceia deste ano vai ser na sua mansão: veja qual melhoria cabe no orçamento antes do Natal.
+🎄🏰 A ceia deste ano vai ser na sua mansão. Qual melhoria cabe no orçamento antes do Natal? ✨🍽️
 
-- Guarde uma reserva do saldo e destaque as melhorias que você já pode comprar.
-- Auto Build compra a melhoria mais barata dentro do orçamento, com coleta automática do dinheiro.
-- Confira próxima compra e última ação no painel, com controles separados por automação.
-- Emotes R15 com favoritos, fly, Portal Gun, teleportes e coleta de itens sem duplicatas.
+NOTHRILO TYCOON V13 — GIGA MANSÃO - Edição Definitiva | Nothrilo — Construa sua mansão, organize suas automações e comemore com novos emotes! Feito por Cafezl. 👑
+
+- 💰 Escolha quanto dinheiro quer guardar antes de gastar (reserva de dinheiro configurável para controlar seus gastos).
+- 🏗️ Destaque as melhorias com preço conhecido que você já pode comprar (destaque visual dos botões disponíveis).
+- 📋 Confira a próxima compra e a última ação no painel (painel de estado com controles separados para cada automação).
+- 🏗️ O Auto Build prioriza a melhoria mais barata que cabe no orçamento (compra automaticamente o botão disponível mais barato dentro do orçamento).
+- 🤑 Coleta automática do dinheiro produzido pelo seu tycoon.
+- ⚡ Ações manuais para comprar e coletar quando quiser.
+- 💃 Salve seus emotes favoritos para a festa — novo catálogo de emotes com busca, favoritos e controles de reprodução para personagens R15.
+- ✈️ Fly, Portal Gun, teleportes e ajustes do jogador.
+- 🎒 Coleta de itens existentes: um por nome, com opção de devolver.
+- 🛡️ Anti-fling, proteção local de queda, abrigo local e proteção contra void ativados ao abrir.
+- 🎥 Ajustes de câmera, aparência e desempenho.
+- 🎮 Pressione L3 + R3 para abrir ou minimizar o menu.
+- 📱 Interface para computador e celular.
+- ✨ Ordem das abas: Poema → Proteção → Tycoon → Emotes → Jogador → Teleporte.
+- 🔄 Cada menu funciona de forma independente.
+
+⚠️ Proteções locais e coleta de itens dependem das regras do jogo.
+
+🌐 O menu abre em português do Brasil. Na bandeira do canto superior esquerdo, você encontra 40 opções regionais para 38 países. Os 7 idiomas principais são português, inglês, espanhol, francês, japonês, hindi e persa. Outros 16 têm tradução parcial da navegação. A marca + EN indica que o restante está em inglês.
+
+👑 Feito por Cafezl. Sua próxima mansão começa aqui! 🏡
 
 [Roblox](https://www.roblox.com/games/14238596528) · [Gameplay](https://www.youtube.com/watch?v=Fur8YuCWNJo) · [Publicação](https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235)
 

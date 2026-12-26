@@ -655,19 +655,34 @@ const catalog = {
   "texts": {
     "pt": [
       [
-        "Café na mão e carrinho nos trilhos: na tela de Natal do Hub, escolha Cafezitos V12, Cart Ride V11 ou o menu completo V10, com Portal Gun em todas as versões.",
-        "Grave rotas, marque até três checkpoints e ajuste o estabilizador do carrinho para as descidas.",
-        "Boost, anti-flip, freio automático e treino local com dois carrinhos simulados.",
-        "Fly, ESP, noclip, invisibilidade local e proteções anti-fling, queda e void.",
-        "Teleporte por clique, checkpoints, formações de peças e coleta de itens sem duplicatas."
+        "Café na mão e carrinho nos trilhos: na tela de Natal do Nothrilo Hub V5, escolha Cafezitos V12, Cart Ride V11 ou o menu completo V10, com Portal Gun em todas as versões.",
+        "Cafezitos V12, Cart Ride V11 e Cafezitos V10 — Menu Completo (Cart Ride Around Nothing + Desastres Naturais), todos com Portal Gun integrada, modos de destino e dimensão de bolso.",
+        "L3 + R3 para abrir ou minimizar o menu, interface responsiva para PC e mobile e sem coleta de dados.",
+        "Grave sua rota, marque até três checkpoints, ajuste o estabilizador do carrinho e use boost, anti-flip e freio automático.",
+        "Treino local com dois carrinhos simulados.",
+        "Fly com direção pela câmera, velocidade ajustável e suporte mobile, ESP de jogadores, pulo infinito e ajustes de personagem.",
+        "Anti-fling, proteção de queda, abrigo local, anti-void, noclip, invisibilidade local, God Mode local e Anti-AFK.",
+        "Checkpoints, teleporte por clique, ir até jogador, posição salva e teleporte para lobby e mapa.",
+        "Formações de peças com raio, altura e velocidade ajustáveis, coleta de itens sem duplicatas com opção de devolver, Killer e vitória automática.",
+        "Câmera livre, FOV, freecam, câmera giratória, desempenho, coordenadas na tela, interface personalizável e catálogo de emotes com favoritos e controle de reprodução.",
+        "O menu abre em português do Brasil, com 40 opções regionais para 38 países. Outros 16 idiomas têm tradução parcial da navegação, indicada pela marca + EN."
       ],
       [
         "A ilha entrou no clima de Natal, mas os desastres não tiram férias: ligue o radar, acompanhe a enchente e ache o melhor ângulo.",
-        "Radar de 25 a 350 studs destacando até oito perigos, com filtros de fogo, lava, meteoros e avalanches.",
-        "Alerta quando a água chegar a 6 studs de você, com contador de perigos e distância do mais próximo.",
-        "Proteções ao abrir: anti-fling, queda, abrigo contra chuva e neve e anti-void.",
-        "Câmera livre e giratória, FOV, iluminação e ocultação dos efeitos de neve e areia.",
-        "Portal Gun, fly, ESP, emotes R15 e 31 formações de peças com raio e altura ajustáveis."
+        "Radar de desastres com alcance ajustável de 25 a 350 studs, destacando até 8 perigos simultaneamente, com filtros individuais de fogo, lava, meteoros e avalanche.",
+        "Notificações de perigos próximos, identificação do desastre assim que o jogo informar a rodada, monitoramento do nível da água e alerta de enchente a 6 studs ou menos.",
+        "Contador de perigos, distância do mais próximo e salvamento das configurações do radar.",
+        "Proteções ativadas ao abrir: anti-fling, proteção local contra dano de queda, abrigo contra chuva e neve e anti-void com retorno à última posição segura, configuráveis individualmente.",
+        "Câmera livre e giratória, FOV personalizável, observação de jogadores, controle local de dia, noite e iluminação e ocultação dos efeitos de neve e areia.",
+        "Catálogo de emotes R15 com busca, favoritos, velocidade e repetição, Fly V2 com direção pela câmera e Portal Gun com modos de destino e dimensão de bolso.",
+        "ESP de jogadores com cores personalizáveis, pulo infinito, velocidade, força do salto, noclip, invisibilidade local, Anti-AFK e personalização da aparência.",
+        "Estabilizador ajustável, Car Freeze, lista de jogadores com distância e estado de movimentação e câmera no jogador selecionado.",
+        "Teleportes para lobby, mapa e BASE SECRETA, teleporte por clique, destinos A/B, posições salvas e destino aleatório.",
+        "31 formações de peças, incluindo Gravity, Super Ring e W7, com raio, altura, velocidade, inclinação e força de atração ajustáveis.",
+        "Coleta de itens próximos, gerenciamento da mochila e prevenção de duplicatas.",
+        "PC, celular e controle, K ou L3 + R3 para abrir e minimizar, busca de funções, seções recolhíveis, FPS, jogadores e coordenadas na tela.",
+        "Cores RGB, fontes e tamanho personalizáveis, ajustes gráficos e de desempenho, salvamento de configurações e menu independente com abertura no Poema.",
+        "7 idiomas e 38 países, com 40 opções regionais. Outros 16 idiomas têm navegação parcial, indicada por +EN. O radar depende das informações do jogo e as proteções são locais."
       ],
       [
         "Sinos de Natal ou passos no corredor? Escolha quais entidades de DOORS vão aparecer nos seus avisos.",
@@ -682,10 +697,16 @@ const catalog = {
       ],
       [
         "A ceia deste ano vai ser na sua mansão: veja qual melhoria cabe no orçamento antes do Natal.",
-        "Guarde uma reserva do saldo e destaque as melhorias que você já pode comprar.",
-        "Auto Build compra a melhoria mais barata dentro do orçamento, com coleta automática do dinheiro.",
-        "Confira próxima compra e última ação no painel, com controles separados por automação.",
-        "Emotes R15 com favoritos, fly, Portal Gun, teleportes e coleta de itens sem duplicatas."
+        "Construa sua mansão, organize suas automações e comemore com novos emotes, com reserva de dinheiro configurável para controlar seus gastos.",
+        "Destaque as melhorias com preço conhecido que você já pode comprar.",
+        "Confira a próxima compra e a última ação no painel, com controles separados para cada automação.",
+        "O Auto Build prioriza a melhoria mais barata que cabe no orçamento e coleta automaticamente o dinheiro produzido pelo seu tycoon.",
+        "Ações manuais para comprar e coletar quando quiser.",
+        "Catálogo de emotes R15 com busca, favoritos e controles de reprodução, fly, Portal Gun, teleportes e ajustes do jogador.",
+        "Coleta de itens existentes, um por nome, com opção de devolver.",
+        "Anti-fling, proteção local de queda, abrigo local e proteção contra void ativados ao abrir, com ajustes de câmera, aparência e desempenho.",
+        "L3 + R3 para abrir ou minimizar o menu, interface para computador e celular e abas Poema, Proteção, Tycoon, Emotes, Jogador e Teleporte, cada menu independente.",
+        "O menu abre em português do Brasil, com 40 opções regionais para 38 países. Outros 16 idiomas têm tradução parcial da navegação, indicada pela marca + EN."
       ],
       [
         "Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras com o menu Nothrilo, tudo começando desligado.",
@@ -716,19 +737,34 @@ const catalog = {
     ],
     "en": [
       [
-        "Coffee in hand and cart on the rails: on the Hub Christmas screen, pick Cafezitos V12, Cart Ride V11 or the full V10 menu, with the Portal Gun in every version.",
-        "Record routes, set up to three checkpoints and tune the cart stabilizer for downhill runs.",
-        "Boost, anti-flip, automatic braking and local practice with two simulated carts.",
-        "Fly, ESP, noclip, local invisibility and anti-fling, fall and void protection.",
-        "Click teleport, checkpoints, part formations and duplicate-free item collection."
+        "Coffee in hand and cart on the rails: on the Nothrilo Hub V5 Christmas screen, pick Cafezitos V12, Cart Ride V11 or the full V10 menu, with the Portal Gun in every version.",
+        "Cafezitos V12, Cart Ride V11 and Cafezitos V10 — Full Menu (Cart Ride Around Nothing + Natural Disasters), all with an integrated Portal Gun, destination modes and a pocket dimension.",
+        "L3 + R3 to open or minimize the menu, responsive PC and mobile interface and no data collection.",
+        "Record your route, set up to three checkpoints, tune the cart stabilizer and use boost, anti-flip and automatic braking.",
+        "Local practice with two simulated carts.",
+        "Camera-direction fly with adjustable speed and mobile support, player ESP, infinite jump and character settings.",
+        "Anti-fling, fall protection, local shelter, anti-void, noclip, local invisibility, local God Mode and Anti-AFK.",
+        "Checkpoints, click teleport, go to player, saved position and teleport to lobby and map.",
+        "Part formations with adjustable radius, height and speed, duplicate-free item collection with a return option, Killer and automatic victory.",
+        "Free camera, FOV, freecam, orbiting camera, performance, on-screen coordinates, customizable interface and an emote catalog with favorites and playback control.",
+        "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries. Another 16 languages have partial navigation translation, marked + EN."
       ],
       [
         "The island is in the Christmas spirit, but disasters take no holidays: turn on the radar, track the flood and find the best angle.",
-        "Radar from 25 to 350 studs highlighting up to eight hazards, filtering fire, lava, meteors and avalanches.",
-        "Warning when water comes within 6 studs, plus a hazard counter and nearest distance.",
-        "Protection on open: anti-fling, fall damage, rain and snow shelter and anti-void.",
-        "Free and orbiting camera, FOV, lighting and hiding snow and sand effects.",
-        "Portal Gun, fly, ESP, R15 emotes and 31 part formations with adjustable radius and height."
+        "Disaster radar with adjustable 25 to 350 stud range, highlighting up to 8 hazards at once, with individual fire, lava, meteor and avalanche filters.",
+        "Nearby-hazard notifications, disaster identification as soon as the game reports the round, water-level monitoring and a flood warning at 6 studs or less.",
+        "Hazard counter, nearest distance and saved radar settings.",
+        "Protection on open: anti-fling, local fall-damage protection, rain and snow shelter and anti-void returning to the last safe position, each configurable.",
+        "Free and orbiting camera, customizable FOV, player watching, local day, night and lighting control and hiding snow and sand effects.",
+        "R15 emote catalog with search, favorites, speed and repeat, camera-direction Fly V2 and Portal Gun with destination modes and a pocket dimension.",
+        "Player ESP with customizable colors, infinite jump, speed, jump power, noclip, local invisibility, Anti-AFK and appearance customization.",
+        "Adjustable stabilizer, Car Freeze, player list with distance and movement state and camera on the selected player.",
+        "Teleports to lobby, map and SECRET BASE, click teleport, A/B destinations, saved positions and a random destination.",
+        "31 part formations, including Gravity, Super Ring and W7, with adjustable radius, height, speed, tilt and attraction force.",
+        "Nearby item collection, backpack management and duplicate prevention.",
+        "PC, mobile and controller, K or L3 + R3 to open and minimize, feature search, collapsible sections, FPS, players and on-screen coordinates.",
+        "Customizable RGB colors, fonts and size, graphics and performance settings, saved settings and a standalone menu opening on the Poem.",
+        "7 languages and 38 countries, with 40 regional options. Another 16 languages have partial navigation, marked +EN. The radar depends on game information and protections are local."
       ],
       [
         "Christmas bells or footsteps in the hallway? Choose which DOORS entities appear in your alerts.",
@@ -743,10 +779,16 @@ const catalog = {
       ],
       [
         "This year's Christmas dinner is at your mansion: see which upgrade fits the budget before Christmas.",
-        "Keep a cash reserve and highlight upgrades you can already afford.",
-        "Auto Build buys the cheapest upgrade within budget, with automatic cash collection.",
-        "Check your next purchase and last action on the panel, with separate automation controls.",
-        "R15 emotes with favorites, fly, Portal Gun, teleports and duplicate-free item collection."
+        "Build your mansion, organize your automations and celebrate with new emotes, with a configurable cash reserve to control spending.",
+        "Highlight known-price upgrades you can already buy.",
+        "Check your next purchase and last action on the panel, with separate controls for each automation.",
+        "Auto Build prioritizes the cheapest upgrade within budget and automatically collects the money your tycoon produces.",
+        "Manual actions to buy and collect whenever you want.",
+        "R15 emote catalog with search, favorites and playback controls, fly, Portal Gun, teleports and player settings.",
+        "Collection of existing items, one per name, with a return option.",
+        "Anti-fling, local fall protection, local shelter and anti-void protection on open, with camera, appearance and performance settings.",
+        "L3 + R3 to open or minimize the menu, computer and mobile interface and Poem, Protection, Tycoon, Emotes, Player and Teleport tabs, each menu independent.",
+        "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries. Another 16 languages have partial navigation translation, marked + EN."
       ],
       [
         "Christmas farming in +1 Money Per Click: automate clicks, rebirths and purchases with the Nothrilo menu, all starting switched off.",
