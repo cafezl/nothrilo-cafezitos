@@ -213,7 +213,7 @@ Sem chave, execute e use: voo de câmera entre vistas e menu Nothrilo GUI direto
 
 Feito por Cafezl
 
-[Roblox](https://www.roblox.com/games/118614517739521) · **ScriptBlox · Funcionando · Sem chave**
+[Roblox](https://www.roblox.com/games/118614517739521) · **ScriptBlox · Em breve (em revisão) · Sem chave**
 
 ## Idiomas e navegação
 

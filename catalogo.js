@@ -1138,7 +1138,7 @@ const catalog = {
       "id": "blind-shot",
       "name": "Blind Shot - Definitive Edition",
       "v": "V1.03",
-      "status": "working",
+      "status": "soon",
       "game": "Blind Shot",
       "category": "action",
       "oldId": "blind",
