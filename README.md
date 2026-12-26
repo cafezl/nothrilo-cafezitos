@@ -194,17 +194,26 @@ Feito por Cafezl
 
 [Roblox](https://www.roblox.com/games/10253248401) · [Publicação](https://scriptblox.com/script/Elemental-Powers-Tycoon-Definitive-Edition-243777)
 
-### [Blind Shot V1](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot)
+### [Blind Shot - Definitive Edition V1.03](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot)
 
-[![Capa de Blind Shot](blind-shot.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot)
+[![Capa de Blind Shot - Definitive Edition](blind-shot.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot)
 
-Procure troféus e guarde até três posições durante a partida.
+Sem chave, execute e use: voo de câmera entre vistas e menu Nothrilo GUI direto no executor, sem instalar nada no Studio.
 
-- Acompanhe as tentativas de coleta, o FPS e o número de jogadores.
-- Ajuste o campo de visão da câmera e a iluminação na sua tela.
-- Marque seus emotes R15 favoritos para encontrá-los mais rápido.
+- Voo de câmera entre duas vistas: guarde as vistas A, B e C, escolha a inicial e a final, ajuste a duração e inicie — o voo é só da câmera, seu personagem não sai do lugar.
+- FOV personalizável, botão para voltar à câmera do jogo, iluminação local Original, Dia ou Noite, câmera livre com velocidade ajustável (WASD, Q/E e Shift para acelerar) e observar qualquer jogador.
+- Velocidade de caminhada e força do pulo ajustáveis com botão para restaurar, pulo infinito, atravessar paredes, Anti-AFK e sair do assento.
+- Anti-lançamento com limite de velocidade ajustável e proteção contra void.
+- Posições guardadas em vários espaços, ir até o jogador selecionado e teleporte por clique (Ctrl + clique).
+- Selecionar, equipar e guardar itens da mochila, e emotes equipados com reprodução e favoritos.
+- FPS e número de jogadores em tempo real, coordenadas na tela e lista de participantes com paginação.
+- K abre e minimiza; no controle, L3 + R3 abre, L1/R1 troca de aba, L2/R2 ajusta valores, ✕ confirma e ○ volta. Busca de controles e atalho para ir direto a qualquer aba.
+- Cor personalizada (#RRGGBB ou R,G,B), 4 fontes, tamanho da janela de 70% a 150%, perfil da interface em código para reutilizar em outra sessão e abertura com o poema "Para meu irmão".
+- O menu abre em português do Brasil, com 40 opções regionais para 38 países. Outros 16 idiomas têm navegação parcial, indicada pela marca +EN. As proteções são locais e as preferências ficam salvas apenas na sessão atual.
 
-[Roblox](https://www.roblox.com/games/118614517739521) · **ScriptBlox · Em breve**
+Feito por Cafezl
+
+[Roblox](https://www.roblox.com/games/118614517739521) · **ScriptBlox · Funcionando · Sem chave**
 
 ## Idiomas e navegação
 

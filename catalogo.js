@@ -729,10 +729,17 @@ const catalog = {
         "O menu abre em português do Brasil, com 40 opções regionais para 38 países na bandeira do canto superior esquerdo. Outros 16 idiomas têm tradução parcial da navegação, indicada pela marca “+ EN”."
       ],
       [
-        "Procure troféus e guarde até três posições durante a partida.",
-        "Acompanhe as tentativas de coleta, o FPS e o número de jogadores.",
-        "Ajuste o campo de visão da câmera e a iluminação na sua tela.",
-        "Marque seus emotes R15 favoritos para encontrá-los mais rápido."
+        "Sem chave, execute e use: voo de câmera entre vistas e menu Nothrilo GUI direto no executor, sem instalar nada no Studio.",
+        "Voo de câmera entre duas vistas: guarde as vistas A, B e C, escolha a inicial e a final, ajuste a duração e inicie — o voo é só da câmera, seu personagem não sai do lugar.",
+        "FOV personalizável, botão para voltar à câmera do jogo, iluminação local Original, Dia ou Noite, câmera livre com velocidade ajustável (WASD, Q/E e Shift para acelerar) e observar qualquer jogador.",
+        "Velocidade de caminhada e força do pulo ajustáveis com botão para restaurar, pulo infinito, atravessar paredes, Anti-AFK e sair do assento.",
+        "Anti-lançamento com limite de velocidade ajustável e proteção contra void.",
+        "Posições guardadas em vários espaços, ir até o jogador selecionado e teleporte por clique (Ctrl + clique).",
+        "Selecionar, equipar e guardar itens da mochila, e emotes equipados com reprodução e favoritos.",
+        "FPS e número de jogadores em tempo real, coordenadas na tela e lista de participantes com paginação.",
+        "K abre e minimiza; no controle, L3 + R3 abre, L1/R1 troca de aba, L2/R2 ajusta valores, ✕ confirma e ○ volta. Busca de controles e atalho para ir direto a qualquer aba.",
+        "Cor personalizada (#RRGGBB ou R,G,B), 4 fontes, tamanho da janela de 70% a 150%, perfil da interface em código para reutilizar em outra sessão e abertura com o poema \"Para meu irmão\".",
+        "O menu abre em português do Brasil, com 40 opções regionais para 38 países. Outros 16 idiomas têm navegação parcial, indicada pela marca +EN. As proteções são locais e as preferências ficam salvas apenas na sessão atual."
       ]
     ],
     "en": [
@@ -811,10 +818,17 @@ const catalog = {
         "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries under the flag in the top left. Another 16 languages have partial navigation translation, marked “+ EN”."
       ],
       [
-        "Look for trophies and save up to three locations during a match.",
-        "Track collection attempts, FPS and player count.",
-        "Adjust the camera’s field of view and lighting on your screen.",
-        "Save your favorite R15 emotes for quick access."
+        "Keyless, just execute and use: camera flights between saved views and the Nothrilo GUI menu straight in the executor, with nothing to install in Studio.",
+        "Camera flight between two views: save views A, B and C, pick the start and end, set the duration and start — only the camera flies, your character stays put.",
+        "Customizable FOV, a button back to the game camera, local Original, Day or Night lighting, free camera with adjustable speed (WASD, Q/E and Shift to speed up) and watch any player.",
+        "Adjustable walk speed and jump power with a restore button, infinite jump, walk through walls, Anti-AFK and leave seat.",
+        "Anti-fling with an adjustable speed limit and anti-void protection.",
+        "Saved positions in several slots, go to the selected player and click teleport (Ctrl + click).",
+        "Select, equip and store backpack items, plus equipped emotes with playback and favorites.",
+        "Real-time FPS and player count, on-screen coordinates and a paginated participant list.",
+        "K opens and minimizes; on controller, L3 + R3 opens, L1/R1 switches tabs, L2/R2 adjusts values, ✕ confirms and ○ goes back. Control search and shortcuts straight to any tab.",
+        "Custom color (#RRGGBB or R,G,B), 4 fonts, window size from 70% to 150%, interface profile as a code to reuse in another session and opening with the poem \"Para meu irmão\".",
+        "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries. Another 16 languages have partial navigation, marked +EN. Protections are local and preferences are saved only for the current session."
       ]
     ],
     "es": [
@@ -1122,8 +1136,9 @@ const catalog = {
     },
     {
       "id": "blind-shot",
-      "name": "Blind Shot",
-      "v": "V1",
+      "name": "Blind Shot - Definitive Edition",
+      "v": "V1.03",
+      "status": "working",
       "game": "Blind Shot",
       "category": "action",
       "oldId": "blind",
