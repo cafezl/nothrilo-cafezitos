@@ -684,17 +684,24 @@ const catalog = {
         "Emotes R15 com favoritos, fly, Portal Gun, teleportes e coleta de itens sem duplicatas."
       ],
       [
-        "Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras, tudo começando desligado.",
-        "AutoWin por teleporte que continua depois de renascer, com botão para voltar ao início.",
-        "Vai ao maior MoneyPad carregado e mostra estatísticas de rebirth, vitórias, dinheiro, XP e próximo mundo.",
-        "Trilhas com consulta de preço e compra automática, e ovos com preço, saldo e compra manual ou automática.",
-        "Emotes R15, fly com botões no celular, Portal Gun e proteções anti-fling, queda e void."
+        "Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras com o menu Nothrilo, tudo começando desligado.",
+        "AutoWin por teleporte que continua depois que seu personagem reaparece, com botão para voltar ao início.",
+        "Vai ao maior MoneyPad carregado e toca nele, com estatísticas de rebirth, vitórias, dinheiro, XP e próximo mundo.",
+        "Botão de parar tudo.",
+        "Trilhas com consulta de preço e compra automática das que suas vitórias pagam, e ovos com preço, saldo e compra na hora ou em automático.",
+        "Catálogo de emotes R15 com busca, favoritos e controles de reprodução.",
+        "Fly com botões na tela para celular, Portal Gun, teleportes, ajustes do jogador, câmera, gravidade, aparência e desempenho.",
+        "Proteções anti-fling, queda local, abrigo local e contra void — proteções locais dependem das regras do jogo."
       ],
       [
-        "Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes do catálogo de Elemental Powers Tycoon.",
-        "Monte até três kits com quatro poderes cada.",
-        "Marque seus favoritos para encontrá-los durante a sessão.",
-        "Só dá para equipar poderes que já estão na mochila."
+        "Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes do catálogo de Elemental Powers Tycoon no Roblox Studio.",
+        "Marque favoritos para encontrá-los de novo durante a sessão.",
+        "Monte até três kits com até quatro poderes em cada um.",
+        "Teste a passagem entre os portais A e B no seu projeto do Studio.",
+        "Filtre o catálogo por uma das 16 categorias.",
+        "Pressione L3 + R3 para abrir ou minimizar o menu.",
+        "O catálogo não libera poderes. Você só pode equipar os que já estão na mochila.",
+        "O menu abre em português do Brasil, com 40 opções regionais para 38 países na bandeira do canto superior esquerdo. Outros 16 idiomas têm tradução parcial da navegação, indicada pela marca “+ EN”."
       ],
       [
         "Procure troféus e guarde até três posições durante a partida.",
@@ -734,17 +741,24 @@ const catalog = {
         "R15 emotes with favorites, fly, Portal Gun, teleports and duplicate-free item collection."
       ],
       [
-        "Christmas farming in +1 Money Per Click: automate clicks, rebirths and purchases, all starting switched off.",
-        "Teleport AutoWin that keeps working after respawning, with a button back to the start.",
-        "Goes to the biggest loaded MoneyPad and shows rebirth, wins, money, XP and next-world stats.",
-        "Trails with price checks and auto-buy, and eggs with price, balance and manual or automatic buying.",
-        "R15 emotes, fly with on-screen mobile buttons, Portal Gun and anti-fling, fall and void protection."
+        "Christmas farming in +1 Money Per Click: automate clicks, rebirths and purchases with the Nothrilo menu, all starting switched off.",
+        "Teleport AutoWin that keeps working after your character respawns, with a button back to the start.",
+        "Goes to the biggest loaded MoneyPad and touches it, with rebirth, wins, money, XP and next-world stats.",
+        "Stop-everything button.",
+        "Trails with price checks and auto-buy for the ones your wins can pay for, and eggs with price, balance and instant or automatic buying.",
+        "R15 emote catalog with search, favorites and playback controls.",
+        "Fly with on-screen mobile buttons, Portal Gun, teleports, player settings, camera, gravity, appearance and performance.",
+        "Anti-fling, local fall, local shelter and anti-void protection — local protections depend on the game's rules."
       ],
       [
-        "Fire or ice for your Christmas kit? Explore the 111 powers in the Elemental Powers Tycoon catalog.",
-        "Create up to three kits with four powers each.",
-        "Star your favorites to find them again during the session.",
-        "Only powers already in your backpack can be equipped."
+        "Fire or ice for your Christmas kit? Explore the 111 powers in the Elemental Powers Tycoon catalog in Roblox Studio.",
+        "Star favorites to find them again during the session.",
+        "Create up to three kits with up to four powers each.",
+        "Test travelling between portals A and B in your Studio project.",
+        "Filter the catalog by one of the 16 categories.",
+        "Press L3 + R3 to open or minimize the menu.",
+        "The catalog does not unlock powers. You can only equip powers already in your backpack.",
+        "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries under the flag in the top left. Another 16 languages have partial navigation translation, marked “+ EN”."
       ],
       [
         "Look for trophies and save up to three locations during a match.",

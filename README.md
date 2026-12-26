@@ -63,12 +63,25 @@ A ceia deste ano vai ser na sua mansão: veja qual melhoria cabe no orçamento a
 
 [![Capa de Auto Farm - Definitive Edition](money.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#money)
 
-Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras, tudo começando desligado.
+🎄🏆 +1 Money Per Click | Nothrilo Auto Farm V8 • Natal ✨🎁
 
-- AutoWin por teleporte que continua depois de renascer, com botão para voltar ao início.
-- Vai ao maior MoneyPad carregado e mostra estatísticas de rebirth, vitórias, dinheiro, XP e próximo mundo.
-- Trilhas com consulta de preço e compra automática, e ovos com preço, saldo e compra manual ou automática.
-- Emotes R15, fly com botões no celular, Portal Gun e proteções anti-fling, queda e void.
+Automatize seus cliques, rebirths e compras com o menu Nothrilo! Feito por Cafezl. 👑
+
+- 🖱️ Clique, rebirth e evolução — rotinas automáticas, todas começam desligadas.
+- 🏃 AutoWin por teleporte — continua funcionando depois que seu personagem reaparece, com botão para voltar ao início.
+- 💰 Maior MoneyPad — vai ao maior MoneyPad carregado e toca nele.
+- 📊 Estatísticas de rebirth, vitórias, dinheiro, XP e próximo mundo.
+- 🛑 Botão de parar tudo.
+- 👟 Trilhas — consulta de preço e compra automática das que suas vitórias pagam.
+- 🥚 Ovos — escolha o ovo, veja preço e saldo e compre na hora ou em automático.
+- 💃 Catálogo de emotes — busca, favoritos e controles de reprodução para personagens R15.
+- ✈️ Fly (com botões na tela para celular), Portal Gun, teleportes e ajustes do jogador.
+- 🎥 Câmera, gravidade, aparência e desempenho.
+- 🛡️ Proteção: anti-fling, queda local, abrigo local e proteção contra void.
+
+⚠️ Proteções locais dependem das regras do jogo.
+
+👑 Feito por Cafezl. Seu próximo farm começa aqui! 🚀
 
 [Roblox](https://www.roblox.com/games/79039639963203) · [Publicação](https://scriptblox.com/script/1-Money-Per-Click-NOTHRILO-Auto-Farm-V6-or-Cliques-Rebirth-Trilhas-Emotes-or-239158)
 
@@ -76,11 +89,21 @@ Farm de Natal no +1 Money Per Click: automatize cliques, rebirths e compras, tud
 
 [![Capa de Magnata dos Poderes Elementais - Definitive Edition](elemental.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#elemental)
 
-Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes do catálogo de Elemental Powers Tycoon.
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Elemental-Powers-Tycoon-Definitive-Edition-243777)](https://scriptblox.com/script/Elemental-Powers-Tycoon-Definitive-Edition-243777)
 
-- Monte até três kits com quatro poderes cada.
-- Marque seus favoritos para encontrá-los durante a sessão.
-- Só dá para equipar poderes que já estão na mochila.
+🎄 Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes do catálogo de Elemental Powers Tycoon no Roblox Studio.
+
+- ⭐ Marque favoritos para encontrá-los de novo durante a sessão.
+- 🎒 Monte até três kits com até quatro poderes em cada um.
+- 🌀 Teste a passagem entre os portais A e B no seu projeto do Studio.
+- 🗂️ Filtre o catálogo por uma das 16 categorias.
+- 🎮 Pressione L3 + R3 para abrir ou minimizar o menu.
+
+O catálogo não libera poderes. Você só pode equipar os que já estão na mochila.
+
+🌐 O menu abre em português do Brasil. Na bandeira do canto superior esquerdo, você encontra 40 opções regionais para 38 países. Os 7 idiomas principais são português, inglês, espanhol, francês, japonês, hindi e persa. Outros 16 têm tradução parcial da navegação. A marca “+ EN” indica que o restante está em inglês.
+
+Feito por Cafezl
 
 [Roblox](https://www.roblox.com/games/10253248401) · [Publicação](https://scriptblox.com/script/Elemental-Powers-Tycoon-Definitive-Edition-243777)
 
