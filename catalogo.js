@@ -655,8 +655,10 @@ const catalog = {
   "texts": {
     "pt": [
       [
-        "Café na mão e carrinho nos trilhos: na tela de Natal do Nothrilo Hub V5, escolha Cafezitos V12, Cart Ride V11 ou o menu completo V10, com Portal Gun em todas as versões.",
-        "Cafezitos V12, Cart Ride V11 e Cafezitos V10 — Menu Completo (Cart Ride Around Nothing + Desastres Naturais), todos com Portal Gun integrada, modos de destino e dimensão de bolso.",
+        "Cafezitos V12.03 + Cart Ride V11.03 reunidos no mesmo hub Nothrilo V5.03, com Portal Gun, fly, emotes e ajustes do personagem.",
+        "Cafezitos V12.03 e Cart Ride V11.03 no mesmo hub, com Portal Gun integrada, modos de destino e dimensão de bolso.",
+        "Controles do carrinho, estabilização e recursos de veículos; rotas, checkpoints, posições salvas e teleportes.",
+        "Câmera livre, observação e voo entre vistas, com proteções locais e ajustes de desempenho. Recursos dependem do jogo e do ambiente utilizado.",
         "L3 + R3 para abrir ou minimizar o menu, interface responsiva para PC e mobile e sem coleta de dados.",
         "Grave sua rota, marque até três checkpoints, ajuste o estabilizador do carrinho e use boost, anti-flip e freio automático.",
         "Treino local com dois carrinhos simulados.",
@@ -682,7 +684,8 @@ const catalog = {
         "Coleta de itens próximos, gerenciamento da mochila e prevenção de duplicatas.",
         "PC, celular e controle, K ou L3 + R3 para abrir e minimizar, busca de funções, seções recolhíveis, FPS, jogadores e coordenadas na tela.",
         "Cores RGB, fontes e tamanho personalizáveis, ajustes gráficos e de desempenho, salvamento de configurações e menu independente com abertura no Poema.",
-        "7 idiomas e 38 países, com 40 opções regionais. Outros 16 idiomas têm navegação parcial, indicada por +EN. O radar depende das informações do jogo e as proteções são locais."
+        "Câmera livre, observação e voo entre vistas, com ajustes locais de iluminação e efeitos climáticos.",
+        "7 idiomas e 38 países, com 40 opções regionais. Outros 16 idiomas têm navegação parcial, indicada por +EN. O radar depende das informações do jogo e as proteções são locais e não garantem invulnerabilidade."
       ],
       [
         "Sinos de Natal ou passos no corredor? Escolha quais entidades de DOORS vão aparecer nos seus avisos.",
@@ -693,7 +696,8 @@ const catalog = {
         "Itens da mochila, busca de emotes pelo nome, coleta de itens existentes sem duplicatas e todos os emotes.",
         "Teleporte por clique e para o lobby, e Portal Gun com diferentes modos de destino.",
         "Anti-fling, proteção de queda local, L3 + R3 para abrir ou minimizar o menu e menu independente com interface personalizada.",
-        "O menu abre em português do Brasil, com 40 opções regionais para 38 países. Outros 16 idiomas têm tradução parcial da navegação, indicada pela marca + EN."
+        "Avisos de proximidade e acompanhamento da sessão, configurações locais, atalhos personalizáveis e Parar tudo para desligar os recursos integrados.",
+        "O menu abre em português do Brasil, com 40 opções regionais para 38 países. Outros 16 idiomas têm tradução parcial da navegação, indicada pela marca + EN. A detecção depende das entidades carregadas e recursos locais não garantem proteção contra ataques."
       ],
       [
         "A ceia deste ano vai ser na sua mansão: veja qual melhoria cabe no orçamento antes do Natal.",
@@ -705,7 +709,8 @@ const catalog = {
         "Catálogo de emotes R15 com busca, favoritos e controles de reprodução, fly, Portal Gun, teleportes e ajustes do jogador.",
         "Coleta de itens existentes, um por nome, com opção de devolver.",
         "Anti-fling, proteção local de queda, abrigo local e proteção contra void ativados ao abrir, com ajustes de câmera, aparência e desempenho.",
-        "L3 + R3 para abrir ou minimizar o menu, interface para computador e celular e abas Poema, Proteção, Tycoon, Emotes, Jogador e Teleporte, cada menu independente.",
+        "Checkpoints, posições salvas e teleportes, câmeras, vistas salvas e transições ajustáveis.",
+        "L3 + R3 para abrir ou minimizar o menu, interface para PC, celular e controle e abas Poema, Proteção, Tycoon, Emotes, Jogador e Teleporte, cada menu independente. Compras e recompensas dependem das regras do jogo.",
         "O menu abre em português do Brasil, com 40 opções regionais para 38 países. Outros 16 idiomas têm tradução parcial da navegação, indicada pela marca + EN."
       ],
       [
@@ -716,7 +721,9 @@ const catalog = {
         "Trilhas com consulta de preço e compra automática das que suas vitórias pagam, e ovos com preço, saldo e compra na hora ou em automático.",
         "Catálogo de emotes R15 com busca, favoritos e controles de reprodução.",
         "Fly com botões na tela para celular, Portal Gun, teleportes, ajustes do jogador, câmera, gravidade, aparência e desempenho.",
-        "Proteções anti-fling, queda local, abrigo local e contra void — proteções locais dependem das regras do jogo."
+        "Checkpoints, posições salvas e voo de câmera entre vistas.",
+        "Proteções anti-fling, queda local, abrigo local e contra void. As automações dependem do mapa carregado e das regras do jogo.",
+        "O menu abre em português do Brasil, com seletor de idiomas com bandeiras; opções + EN têm tradução parcial."
       ],
       [
         "Fogo ou gelo para o seu kit de Natal? Explore os 111 poderes do catálogo de Elemental Powers Tycoon no Roblox Studio.",
@@ -725,11 +732,16 @@ const catalog = {
         "Teste a passagem entre os portais A e B no seu projeto do Studio.",
         "Filtre o catálogo por uma das 16 categorias.",
         "Pressione L3 + R3 para abrir ou minimizar o menu.",
-        "O catálogo não libera poderes. Você só pode equipar os que já estão na mochila.",
+        "Recursos de construção e coleta do tycoon, checkpoints, posições e ferramentas de rota.",
+        "Cinema com vistas salvas e transições de câmera, emotes e recursos universais do Nothrilo, para PC, celular e controle.",
+        "O catálogo não garante desbloqueio de poderes. Equipamentos e compras dependem do jogo.",
         "O menu abre em português do Brasil, com 40 opções regionais para 38 países na bandeira do canto superior esquerdo. Outros 16 idiomas têm tradução parcial da navegação, indicada pela marca “+ EN”."
       ],
       [
-        "Sem chave, execute e use: voo de câmera entre vistas e menu Nothrilo GUI direto no executor, sem instalar nada no Studio.",
+        "Um menu feito para meu irmão: ESP, troféus, mira e Portal Gun, sem chave interna e sem farm de dinheiro.",
+        "ESP com nomes, vida, distância, contornos, linhas e laser visual; busca, teleporte e tentativas de coleta de troféus.",
+        "Seleção de alvo, mira e ativação da ferramenta equipada; voo do personagem e voo de câmera em controles separados.",
+        "Portal Gun original, catálogo de emotes, coleta de itens, posições salvas, noclip, ajustes de movimento, Parar tudo e encerramento dos recursos.",
         "Voo de câmera entre duas vistas: guarde as vistas A, B e C, escolha a inicial e a final, ajuste a duração e inicie — o voo é só da câmera, seu personagem não sai do lugar.",
         "FOV personalizável, botão para voltar à câmera do jogo, iluminação local Original, Dia ou Noite, câmera livre com velocidade ajustável (WASD, Q/E e Shift para acelerar) e observar qualquer jogador.",
         "Velocidade de caminhada e força do pulo ajustáveis com botão para restaurar, pulo infinito, atravessar paredes, Anti-AFK e sair do assento.",
@@ -739,13 +751,15 @@ const catalog = {
         "FPS e número de jogadores em tempo real, coordenadas na tela e lista de participantes com paginação.",
         "K abre e minimiza; no controle, L3 + R3 abre, L1/R1 troca de aba, L2/R2 ajusta valores, ✕ confirma e ○ volta. Busca de controles e atalho para ir direto a qualquer aba.",
         "Cor personalizada (#RRGGBB ou R,G,B), 4 fontes, tamanho da janela de 70% a 150%, perfil da interface em código para reutilizar em outra sessão e abertura com o poema \"Para meu irmão\".",
-        "O menu abre em português do Brasil, com 40 opções regionais para 38 países. Outros 16 idiomas têm navegação parcial, indicada pela marca +EN. As proteções são locais e as preferências ficam salvas apenas na sessão atual."
+        "O menu abre em português do Brasil, com opções regionais com bandeiras; + EN indica tradução parcial. Sem chave interna, sem farm de dinheiro; ações e recompensas dependem do jogo e a integração ainda precisa de validação em partida."
       ]
     ],
     "en": [
       [
-        "Coffee in hand and cart on the rails: on the Nothrilo Hub V5 Christmas screen, pick Cafezitos V12, Cart Ride V11 or the full V10 menu, with the Portal Gun in every version.",
-        "Cafezitos V12, Cart Ride V11 and Cafezitos V10 — Full Menu (Cart Ride Around Nothing + Natural Disasters), all with an integrated Portal Gun, destination modes and a pocket dimension.",
+        "Cafezitos V12.03 + Cart Ride V11.03 together in the Nothrilo Hub V5.03, with Portal Gun, fly, emotes and character settings.",
+        "Cafezitos V12.03 and Cart Ride V11.03 in the same hub, with an integrated Portal Gun, destination modes and a pocket dimension.",
+        "Cart controls, stabilization and vehicle features; routes, checkpoints, saved positions and teleports.",
+        "Free camera, watching and flights between views, with local protections and performance settings. Features depend on the game and environment.",
         "L3 + R3 to open or minimize the menu, responsive PC and mobile interface and no data collection.",
         "Record your route, set up to three checkpoints, tune the cart stabilizer and use boost, anti-flip and automatic braking.",
         "Local practice with two simulated carts.",
@@ -771,7 +785,8 @@ const catalog = {
         "Nearby item collection, backpack management and duplicate prevention.",
         "PC, mobile and controller, K or L3 + R3 to open and minimize, feature search, collapsible sections, FPS, players and on-screen coordinates.",
         "Customizable RGB colors, fonts and size, graphics and performance settings, saved settings and a standalone menu opening on the Poem.",
-        "7 languages and 38 countries, with 40 regional options. Another 16 languages have partial navigation, marked +EN. The radar depends on game information and protections are local."
+        "Free camera, watching and flights between views, with local lighting and weather-effect settings.",
+        "7 languages and 38 countries, with 40 regional options. Another 16 languages have partial navigation, marked +EN. The radar depends on game information and local protections do not guarantee invulnerability."
       ],
       [
         "Christmas bells or footsteps in the hallway? Choose which DOORS entities appear in your alerts.",
@@ -782,7 +797,8 @@ const catalog = {
         "Backpack items, emote search by name, duplicate-free collection of existing items and every emote.",
         "Click teleport and teleport to the lobby, plus Portal Gun with different destination modes.",
         "Anti-fling, local fall protection, L3 + R3 to open or minimize the menu and a standalone menu with a custom interface.",
-        "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries. Another 16 languages have partial navigation translation, marked + EN."
+        "Proximity alerts and session tracking, local settings, customizable shortcuts and stop-everything to switch off integrated features.",
+        "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries. Another 16 languages have partial navigation translation, marked + EN. Detection depends on loaded entities and local features do not guarantee protection from attacks."
       ],
       [
         "This year's Christmas dinner is at your mansion: see which upgrade fits the budget before Christmas.",
@@ -794,7 +810,8 @@ const catalog = {
         "R15 emote catalog with search, favorites and playback controls, fly, Portal Gun, teleports and player settings.",
         "Collection of existing items, one per name, with a return option.",
         "Anti-fling, local fall protection, local shelter and anti-void protection on open, with camera, appearance and performance settings.",
-        "L3 + R3 to open or minimize the menu, computer and mobile interface and Poem, Protection, Tycoon, Emotes, Player and Teleport tabs, each menu independent.",
+        "Checkpoints, saved positions and teleports, cameras, saved views and adjustable transitions.",
+        "L3 + R3 to open or minimize the menu, PC, mobile and controller interface and Poem, Protection, Tycoon, Emotes, Player and Teleport tabs, each menu independent. Purchases and rewards depend on the game rules.",
         "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries. Another 16 languages have partial navigation translation, marked + EN."
       ],
       [
@@ -805,7 +822,9 @@ const catalog = {
         "Trails with price checks and auto-buy for the ones your wins can pay for, and eggs with price, balance and instant or automatic buying.",
         "R15 emote catalog with search, favorites and playback controls.",
         "Fly with on-screen mobile buttons, Portal Gun, teleports, player settings, camera, gravity, appearance and performance.",
-        "Anti-fling, local fall, local shelter and anti-void protection — local protections depend on the game's rules."
+        "Checkpoints, saved positions and camera flights between views.",
+        "Anti-fling, local fall, local shelter and anti-void protection. Automations depend on the loaded map and the game rules.",
+        "The menu opens in Brazilian Portuguese, with a flag language selector; + EN options have partial translation."
       ],
       [
         "Fire or ice for your Christmas kit? Explore the 111 powers in the Elemental Powers Tycoon catalog in Roblox Studio.",
@@ -814,11 +833,16 @@ const catalog = {
         "Test travelling between portals A and B in your Studio project.",
         "Filter the catalog by one of the 16 categories.",
         "Press L3 + R3 to open or minimize the menu.",
-        "The catalog does not unlock powers. You can only equip powers already in your backpack.",
+        "Tycoon building and collection features, checkpoints, positions and route tools.",
+        "Cinema with saved views and camera transitions, emotes and universal Nothrilo features, for PC, mobile and controller.",
+        "The catalog does not guarantee unlocking powers. Equipment and purchases depend on the game.",
         "The menu opens in Brazilian Portuguese, with 40 regional options for 38 countries under the flag in the top left. Another 16 languages have partial navigation translation, marked “+ EN”."
       ],
       [
-        "Keyless, just execute and use: camera flights between saved views and the Nothrilo GUI menu straight in the executor, with nothing to install in Studio.",
+        "A menu made for my brother: ESP, trophies, aim and Portal Gun, with no internal key and no money farm.",
+        "ESP with names, health, distance, outlines, lines and a visual laser; trophy search, teleport and collection attempts.",
+        "Target selection, aim and equipped-tool activation; character flight and camera flight on separate controls.",
+        "Original Portal Gun, emote catalog, item collection, saved positions, noclip, movement settings, stop-everything and feature shutdown.",
         "Camera flight between two views: save views A, B and C, pick the start and end, set the duration and start — only the camera flies, your character stays put.",
         "Customizable FOV, a button back to the game camera, local Original, Day or Night lighting, free camera with adjustable speed (WASD, Q/E and Shift to speed up) and watch any player.",
         "Adjustable walk speed and jump power with a restore button, infinite jump, walk through walls, Anti-AFK and leave seat.",
@@ -833,7 +857,7 @@ const catalog = {
     ],
     "es": [
       [
-        "Elige entre Cafezitos V12 y Cart Ride V11 en la pantalla de inicio.",
+        "Elige entre Cafezitos V12.03 y Cart Ride V11.03 en la pantalla de inicio.",
         "Graba rutas y marca hasta tres puntos de control.",
         "Ajusta el estabilizador del carrito para las bajadas.",
         "Prueba tres modos de entrenamiento con dos carritos simulados."
@@ -880,7 +904,7 @@ const catalog = {
     ],
     "fr": [
       [
-        "Choisis entre Cafezitos V12 et Cart Ride V11 sur l’écran d’accueil.",
+        "Choisis entre Cafezitos V12.03 et Cart Ride V11.03 sur l’écran d’accueil.",
         "Enregistre tes parcours et place jusqu’à trois points de contrôle.",
         "Règle le stabilisateur du wagonnet pour les descentes.",
         "Essaie trois modes d’entraînement avec deux wagonnets virtuels."
@@ -927,7 +951,7 @@ const catalog = {
     ],
     "ja": [
       [
-        "スタート画面でCafezitos V12とCart Ride V11のどちらかを選んで、カートの走りを自分好みに調整しよう。",
+        "スタート画面でCafezitos V12.03とCart Ride V11.03のどちらかを選んで、カートの走りを自分好みに調整しよう。",
         "走ったルートを記録し、チェックポイントを3か所まで設定できます。",
         "下り坂に合わせてカートの安定装置の強さを調整できます。",
         "2台のカートを使ったシミュレーションで、3つの練習モードを試せます。"
@@ -974,7 +998,7 @@ const catalog = {
     ],
     "hi": [
       [
-        "शुरुआती स्क्रीन पर Cafezitos V12 या Cart Ride V11 में से एक चुनें।",
+        "शुरुआती स्क्रीन पर Cafezitos V12.03 या Cart Ride V11.03 में से एक चुनें।",
         "अपने रास्ते रिकॉर्ड करें और तीन चेकपॉइंट तक तय करें।",
         "ढलान पर कार्ट को स्थिर रखने के लिए स्टेबलाइज़र की सेटिंग बदलें।",
         "दो वर्चुअल कार्ट के साथ अभ्यास के तीन मोड आज़माएँ।"
@@ -1021,7 +1045,7 @@ const catalog = {
     ],
     "fa": [
       [
-        "در صفحهٔ شروع بین Cafezitos V12 و Cart Ride V11 یکی را انتخاب کن.",
+        "در صفحهٔ شروع بین Cafezitos V12.03 و Cart Ride V11.03 یکی را انتخاب کن.",
         "مسیرهایت را ضبط کن و تا سه نقطهٔ ذخیره تعیین کن.",
         "پایدارکنندهٔ واگن را برای سرازیری تنظیم کن.",
         "با دو واگن شبیه‌سازی‌شده سه حالت تمرین را امتحان کن."
@@ -1071,7 +1095,7 @@ const catalog = {
     {
       "id": "hub",
       "name": "Cafezitos - Definitive Edition",
-      "v": "V5",
+      "v": "V5.03",
       "game": "Cart Ride Around Nothing",
       "category": "adventure",
       "oldId": "cafezitos-v10",
@@ -1082,7 +1106,7 @@ const catalog = {
     {
       "id": "desastres",
       "name": "NEW DESASTRES - Definitive Edition",
-      "v": "V14",
+      "v": "V13.04",
       "game": "Natural Disaster Survival",
       "category": "survival",
       "oldId": "desastres-v12",
@@ -1093,7 +1117,7 @@ const catalog = {
     {
       "id": "doors",
       "name": "portas - Definitive Edition",
-      "v": "v4",
+      "v": "V6.01",
       "game": "DOORS",
       "category": "survival",
       "oldId": "doors-v4",
@@ -1104,7 +1128,7 @@ const catalog = {
     {
       "id": "mansao",
       "name": "GIGA MANSO - Definitive Edition",
-      "v": "V13",
+      "v": "V16.01",
       "game": "Giga Mansion Tycoon",
       "category": "tycoon",
       "oldId": "giga-mansao-v13",
@@ -1115,7 +1139,7 @@ const catalog = {
     {
       "id": "money",
       "name": "Auto Farm - Definitive Edition",
-      "v": "V8",
+      "v": "V9.01",
       "game": "+1 Money Per Click",
       "category": "tycoon",
       "oldId": "auto-farm-v6",
@@ -1126,7 +1150,7 @@ const catalog = {
     {
       "id": "elemental",
       "name": "Magnata dos Poderes Elementais - Definitive Edition",
-      "v": "V4",
+      "v": "V4.04",
       "game": "Elemental Powers Tycoon",
       "category": "tycoon",
       "oldId": "elemental-v2",
@@ -1137,7 +1161,7 @@ const catalog = {
     {
       "id": "blind-shot",
       "name": "Blind Shot - Definitive Edition",
-      "v": "V1.03",
+      "v": "V1.04",
       "status": "soon",
       "game": "Blind Shot",
       "category": "action",
