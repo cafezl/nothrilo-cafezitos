@@ -1322,13 +1322,13 @@ const catalog = {
       "id": "blind-shot",
       "name": "Blind Shot - Definitive Edition",
       "v": "V1.04",
-      "status": "soon",
+      "status": "working",
       "game": "Blind Shot",
       "category": "action",
       "oldId": "blind",
       "link": "https://www.roblox.com/games/118614517739521",
       "video": null,
-      "publication": null
+      "publication": "https://scriptblox.com/script/UPD-Blind-Shot-KEYLESS-blinder-shorter-2-Definitive-Edition-244947"
     }
   ]
 };

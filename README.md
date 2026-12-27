@@ -335,6 +335,8 @@
 
 [![Capa de Blind Shot - Definitive Edition](blind-shot.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot)
 
+[![Reviewed on ScriptBlox](https://scriptblox.com/badge/UPD-Blind-Shot-KEYLESS-blinder-shorter-2-Definitive-Edition-244947)](https://scriptblox.com/script/UPD-Blind-Shot-KEYLESS-blinder-shorter-2-Definitive-Edition-244947)
+
 🎄🎯 BLIND SHOT V1.04 — Definitive Edition | Nothrilo
 📅 26/12/2026 • Um menu feito para meu irmão, por Cafezl ❤️
 
@@ -387,5 +389,5 @@
 
 #Roblox #BlindShot #Nothrilo #Cafezl
 
-[Roblox](https://www.roblox.com/games/118614517739521) · **ScriptBlox · Em breve (em revisão) · Sem chave**
+[Roblox](https://www.roblox.com/games/118614517739521) · [Publicação](https://scriptblox.com/script/UPD-Blind-Shot-KEYLESS-blinder-shorter-2-Definitive-Edition-244947) · **Sem chave**
 
