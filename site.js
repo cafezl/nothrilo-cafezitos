@@ -159,11 +159,41 @@
     $('p-version').textContent = p.v;
     $('game').textContent = p.game;
     $('p-summary').textContent = summary;
-    $('p-list').replaceChildren(...bullets.map(value => {
-      const li = document.createElement('li');
-      li.textContent = value;
-      return li;
-    }));
+    const sections = bullets.map(value => {
+      if (language !== 'pt') {
+        const li = document.createElement('li');
+        li.textContent = value;
+        return li;
+      }
+      const lines = value.split('\n');
+      const section = document.createElement('section');
+      section.className = 'description-section';
+      if (lines.length === 1) {
+        const note = document.createElement('p');
+        note.textContent = value;
+        section.append(note);
+      } else {
+        const heading = document.createElement('h3');
+        heading.textContent = lines.shift();
+        const list = document.createElement('ul');
+        lines.forEach(line => {
+          const li = document.createElement('li');
+          li.textContent = line;
+          list.append(li);
+        });
+        section.append(heading, list);
+      }
+      return section;
+    });
+    if (language === 'pt') $('p-list').replaceChildren(...sections);
+    else {
+      const list = document.createElement('ul');
+      list.append(...sections);
+      $('p-list').replaceChildren(list);
+    }
+    $('p-description-download').href = './' + p.descriptionFile;
+    $('p-facts').hidden = language === 'pt';
+    $('p-tip').hidden = language === 'pt';
     for (const [id,href] of [['p-game',p.link],['p-video',p.video],['p-post',p.publication]]) {
       const link = $(id);
       link.hidden = !href;

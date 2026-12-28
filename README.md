@@ -1,393 +1,427 @@
-# Nothrilo & Cafezitos
+# Nothrilo — Definitive Edition
 
 ![Especial de Natal do Nothrilo](natal.jpg)
 
-**[Abrir o catálogo do Cafezl](https://cafezl.github.io/nothrilo-cafezitos/)** · Sete projetos para Roblox, com navegação por teclado, toque e controle.
+**[Abrir o catálogo do Cafezl](https://cafezl.github.io/nothrilo-cafezitos/)** · Sete projetos para Roblox.
 
-## Projetos
+Descrições revisadas em **28/12/2026**, com funções, idiomas e atalhos de teclado, celular e controle. As versões dos roteiros foram mantidas.
 
-### [Cafezitos - Definitive Edition V5.03](https://cafezl.github.io/nothrilo-cafezitos/#hub)
+| Projeto | Versão | Descrição em PT-BR |
+| --- | --- | --- |
+| [Nothrilo Hub](https://cafezl.github.io/nothrilo-cafezitos/#hub) | V5.03 | [TXT](descricoes/hub.txt) |
+| [Desastres Naturais](https://cafezl.github.io/nothrilo-cafezitos/#desastres) | V13.04 | [TXT](descricoes/desastres.txt) |
+| [DOORS](https://cafezl.github.io/nothrilo-cafezitos/#doors) | V6.01 | [TXT](descricoes/doors.txt) |
+| [Giga Mansion Tycoon](https://cafezl.github.io/nothrilo-cafezitos/#mansao) | V16.01 | [TXT](descricoes/mansao.txt) |
+| [Auto Farm](https://cafezl.github.io/nothrilo-cafezitos/#money) | V9.01 | [TXT](descricoes/money.txt) |
+| [Elemental Powers Tycoon](https://cafezl.github.io/nothrilo-cafezitos/#elemental) | V4.04 | [TXT](descricoes/elemental.txt) |
+| [Blind Shot](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot) | V1.04 | [TXT](descricoes/blind-shot.txt) |
 
-[![Capa de Cafezitos - Definitive Edition](hub.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#hub)
+As sete descrições abaixo têm menos de 3.000 caracteres UTF-16 cada. Esse é o teto adotado para estes textos; não é uma afirmação sobre o limite oficial do ScriptBlox.
 
-☕🎄 NOTHRILO HUB V5.03 — Definitive Edition
-📅 26/12/2026 • Feito por Cafezl 👑
+## Nothrilo Hub V5.03
 
-🚀 Cafezitos V12.03 + Cart Ride V11.03 reunidos no mesmo hub! Escolha seu destino e entre direto no menu.
+[![Capa de Nothrilo Hub](hub.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#hub)
 
-🛒 CARRINHO, ROTAS & TREINO
-🗺️ Grave sua rota e marque até três checkpoints pelo caminho.
-🚀 Boost, anti-flip, freio automático e estabilizador do carrinho.
-🎮 Treino local com dois carrinhos simulados.
-🌀 Portal Gun com modos de destino e dimensão de bolso.
+🎄☕ NOTHRILO HUB V5.03 — Definitive Edition<br>
+Cafezitos V12.03 + Cart Ride V11.03 • Feito por Cafezl 👑<br>
+📅 Descrição revisada em 28/12/2026.
 
-✈️ MOVIMENTO, PERSONAGEM & PROTEÇÃO
-✈️ Fly com direção pela câmera e suporte para celular.
-👁️ ESP de jogadores, pulo infinito e ajustes do personagem.
-🛡️ Anti-fling, proteção de queda, abrigo local e anti-void.
-👻 Noclip, invisibilidade local, God Mode local e Anti-AFK.
+**🛒 CARRINHO, ROTAS E VEÍCULOS**
 
-📍 TELEPORTE, ITENS & AÇÃO
-📍 Checkpoints, teleporte por clique, ir até jogador e posições salvas.
-🪐 Formações de peças com raio, altura e velocidade ajustáveis.
-🎒 Coleta de itens sem duplicatas, com opção de devolver.
-💀 Killer e vitória automática.
+- Boost, anti-flip, freio e estabilização do carrinho.
+- Gravador de rotas, checkpoints e posições salvas.
+- Veículo+: Car Freeze e estabilizador com ajustes de força e distribuição pelas rodas.
 
-🎥 CÂMERA, EMOTES & SISTEMA
-🎥 Câmera livre, FOV, observação e voo entre vistas.
-💃 Catálogo de emotes com busca, favoritos e reprodução.
-⚙️ Desempenho, coordenadas na tela e interface personalizável.
-🎮 K ou L3 + R3 abre e minimiza. PC, celular e controle.
+**✈️ PERSONAGEM E EXPLORAÇÃO**
 
-🌐 7 IDIOMAS • 38 PAÍSES
-🇧🇷 Português do Brasil ao abrir.
-🚩 40 opções regionais no seletor de bandeiras.
-🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa.
-🌍 Outros 16 com navegação parcial; “+ EN” indica restante em inglês.
+- Fly e Fly V2 com direção pela câmera, velocidade e orientação ajustáveis.
+- ESP, pulo infinito, noclip, Anti-AFK e ajustes de caminhada/salto.
+- Portal Gun original, teleporte por clique, destinos A/B e ida até jogadores.
+- Jogadores+: lista com distância e estado, seleção e observação pela câmera.
 
-⚠️ Recursos locais dependem do jogo e do ambiente utilizado.
-🎁 EDIÇÃO ESPECIAL DE NATAL — V5.03
-👑 Desenvolvido por Cafezl ❤️
-💬 Qual função você quer na próxima atualização?
+**🪐 GRAVIDADE E RECURSOS LOCAIS**
 
-#Roblox #CartRide #Cafezitos #Nothrilo #Cafezl
+- Formações Gravity, Super Ring e W7, com raio, altura, velocidade e força ajustáveis.
+- Gravity Gun, seleção de peças e ajustes gráficos.
+- Anti-fling, proteção local de queda, abrigo e anti-void.
+- Catálogo de emotes R15 com busca, favoritos e controles de reprodução.
+- Busca de itens próximos, mochila e prevenção de duplicatas.
 
-[Roblox](https://www.roblox.com/games/10660791703) · [Gameplay](https://www.youtube.com/watch?v=znpPmNiJh9Q) · [Publicação](https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909)
+**🎥 CÂMERA E INTERFACE**
 
-### [NEW DESASTRES - Definitive Edition V13.04](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
+- Câmera livre/giratória, FOV, vistas salvas e voo entre vistas.
+- Interface arredondada, busca, seções recolhíveis, cores, fontes e escala.
+- HUD, coordenadas, FPS, jogadores e estatísticas da sessão.
 
-[![Capa de NEW DESASTRES - Definitive Edition](desastres.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
+**⌨️ TECLADO — PADRÕES**
 
-[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234)](https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234)
+- K: abrir/minimizar. V: Fly. H: Fly V2. L: ESP. P: pulo infinito. T: ferramenta de teleporte. B: boost.
+- Cafezitos: G equipa a Portal Gun. Num 1/2/3: checkpoints. X: fechar, exceto com o Portal ativo.
+- Q: lista de Jogadores+. C: câmera no selecionado. Atalhos podem variar com o modo ativo ou a personalização.
 
-🎄🌪️ DESASTRES NATURAIS V13.04 — Definitive Edition | Nothrilo GUI
-📅 26/12/2026 • Feito por Cafezl 👑
+**🎮 CONTROLE E CELULAR**
 
-🏝️ A ilha entrou no clima de Natal, mas os desastres não tiram férias! Ligue o radar e acompanhe a enchente. 📸
+- L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
 
-🆕 RADAR DE DESASTRES
-📡 Alcance ajustável de 25 a 350 studs.
-👁️ Destaque até 8 perigos simultaneamente, com filtros individuais.
-🔴 Fogo • 🟠 Lava • 🟣 Meteoros • 🔵 Avalanche.
-🔔 Notificações de perigos próximos e identificação da rodada.
-🌊 Monitoramento do nível da água e altura relativa.
-⚠️ Alerta de enchente a 6 studs da água ou menos.
-📊 Contador, distância do perigo mais próximo e configurações salvas.
+**🌐 IDIOMAS E REGIÕES**
 
-🛡️ PROTEÇÕES ATIVADAS AO ABRIR
-🛡️ Anti-fling com limites de velocidade e rotação.
-🪂 Proteção local contra dano de queda.
-☔ Abrigo contra chuva e neve.
-🕳️ Anti-void com retorno à última posição segura.
-⚙️ Proteções configuráveis individualmente.
+- 🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+- 🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
 
-🎥 CÂMERA E CLIMA
-📸 Câmera livre, giratória, observação e voo entre vistas.
-🔭 FOV personalizável e observação de jogadores.
-🌅 Controle local de dia, noite e iluminação.
-🌨️ Ocultação dos efeitos visuais de neve e areia.
+⚠️ Funções dependem do jogo e das APIs disponíveis. As proteções são locais e não garantem invulnerabilidade. Compilação revisada; funcionamento em partida e após ofuscação ainda precisa de validação.
 
-💃 EMOTES, MOVIMENTO E PORTAL GUN
-⭐ Catálogo R15 com busca, favoritos, velocidade e repetição.
-✈️ Fly V2 com direção pela câmera e orientação corporal.
-🌀 Portal Gun com modos de destino e dimensão de bolso.
-👁️ ESP de jogadores com cores personalizáveis.
-🦘 Pulo infinito, velocidade, força do salto, noclip e Anti-AFK.
+[Roblox](https://www.roblox.com/games/10660791703) · [Publicação](https://scriptblox.com/script/cart-ride-around-nothing-Cafezitos-V2-Menu-Completo-224909) · [Gameplay](https://www.youtube.com/watch?v=znpPmNiJh9Q) · [Baixar descrição](descricoes/hub.txt)
 
-🚗 VEÍCULOS, JOGADORES E TELEPORTES
-🔒 Estabilizador ajustável e Car Freeze.
-👥 Lista de jogadores com distância e estado de movimentação.
-📍 Teleportes para lobby, mapa e BASE SECRETA!
-🖱️ Teleporte por clique, destinos A/B e posições salvas.
+## Desastres Naturais V13.04
 
-🪐 GRAVIDADE E INVENTÁRIO
-🌌 31 formações de peças, incluindo Gravity, Super Ring e W7.
-🧲 Ajustes de raio, altura, velocidade, inclinação e atração.
-🎒 Coleta de itens próximos e gerenciamento da mochila.
+[![Capa de Desastres Naturais](desastres.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#desastres)
 
-🎮 INTERFACE, DESEMPENHO E CONTROLE
-📱 PC, celular e controle • K ou L3 + R3 abre e minimiza.
-🔍 Busca, seções recolhíveis, FPS e coordenadas.
-🎨 Cores RGB, fontes, tamanho e configurações salvas.
+🎄🌪️ DESASTRES NATURAIS V13.04 — Definitive Edition<br>
+Nothrilo GUI • Feito por Cafezl 👑<br>
+📅 Descrição revisada em 28/12/2026.
 
-🌐 7 IDIOMAS • 38 PAÍSES
-🇧🇷 Português do Brasil ao abrir • 🚩 40 opções regionais.
-🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa.
-🌍 Outros 16 com navegação parcial; “+ EN” indica restante em inglês.
+**📡 RADAR DE DESASTRES**
 
-⚠️ O radar depende das informações do jogo. Proteções locais não garantem invulnerabilidade.
-🎁 EDIÇÃO ESPECIAL DE NATAL — V13.04
-👑 Desenvolvido por Cafezl ❤️
-💬 Qual função você quer na próxima atualização?
+- Alcance de 25 a 350 studs e destaque de até 8 perigos, com filtros individuais.
+- Fogo, lava, meteoros e avalanche; avisos de proximidade e distância do perigo mais próximo.
+- Identificação da rodada quando o jogo disponibiliza a informação.
+- Nível da enchente, altura relativa e alerta a 6 studs da água ou menos.
+- Configurações do radar podem ser salvas.
 
-#Roblox #NaturalDisasterSurvival #Nothrilo #Cafezl
+**🛡️ PROTEÇÕES E MOVIMENTO**
 
-[Roblox](https://www.roblox.com/games/189707) · [Gameplay](https://www.youtube.com/watch?v=2q8fFsBd1fM) · [Publicação](https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234)
+- Anti-fling com limites ajustáveis, proteção local de queda, abrigo e anti-void.
+- Fly V2 pela câmera, orientação corporal, velocidade e controles de subida/descida.
+- ESP, pulo infinito, noclip, invisibilidade local, Anti-AFK e ajustes do personagem.
+- Portal Gun original com modos de destino e dimensão de bolso.
 
-### [portas - Definitive Edition V6.01](https://cafezl.github.io/nothrilo-cafezitos/#doors)
+**🎥 CÂMERA, MAPA E CLIMA**
+
+- Câmera livre, giro, observação de jogadores e FOV.
+- Vistas A/B/C e voo entre vistas com duração e suavização ajustáveis.
+- Dia/noite e ocultação local de neve e areia.
+- Teleportes para lobby, mapa e base secreta; posições salvas, destinos A/B e teleporte por clique.
+
+**🚗 EXTRAS E INTERFACE**
+
+- Veículo+: estabilizador e Car Freeze. Jogadores+: lista com distância e estado.
+- 31 formações de peças com raio, altura, velocidade e força ajustáveis.
+- Catálogo de emotes R15, busca, favoritos, repetição e velocidade.
+- Coleta de itens próximos e gerenciamento da mochila.
+- Busca de funções, seções recolhíveis, cores, fontes, escala, FPS e coordenadas.
+
+**⌨️ TECLADO — PADRÕES**
+
+- K: abrir/minimizar. V: Fly. H: Fly V2. P: ativar/equipar Portal Gun.
+- L: ESP. J: pulo infinito. T: ferramenta de teleporte.
+- Q: lista de Jogadores+. C: câmera no selecionado.
+- Câmera livre: WASD move; E sobe e Q desce. Use os atalhos no contexto do recurso ativo.
+
+**🎮 CONTROLE E CELULAR**
+
+- L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
+
+**🌐 IDIOMAS E REGIÕES**
+
+- 🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+- 🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ Radar e destinos dependem do mapa carregado. As proteções são locais; não garantem invulnerabilidade. Validação em partida ainda necessária.
+
+[Roblox](https://www.roblox.com/games/189707) · [Publicação](https://scriptblox.com/script/Natural-Disaster-Survival-DESASTRES-V2-or-Nothrilo-GUI-229234) · [Gameplay](https://www.youtube.com/watch?v=2q8fFsBd1fM) · [Baixar descrição](descricoes/desastres.txt)
+
+## DOORS V6.01
 
 [![Capa de DOORS](doors.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#doors)
 
-🎄🚪 DOORS V6.01 — Definitive Edition | Nothrilo
-📅 26/12/2026 • Feito por Cafezl 👑
-
-🔔 Sinos de Natal ou passos no corredor? Explore o hotel com avisos, ESP e o menu Nothrilo. 👀
-
-👁️ ENTIDADES, ESP & AVISOS
-🔔 Avisos de proximidade em cartões na lateral da tela.
-👀 Escolha quais entidades aparecem nos seus avisos.
-🚪 Número e distância das portas nas salas já carregadas.
-👁️ ESP de jogadores e entidades.
-📊 Acompanhamento da sessão e estatísticas.
-
-💡 ILUMINAÇÃO, CÂMERA & VISUAL
-💡 Ajuste de iluminação e zoom para explorar o hotel.
-🎥 Câmera livre, FOV personalizável e coordenadas na tela.
-⚙️ Ajustes visuais e de desempenho.
-
-✈️ MOVIMENTO, ITENS & EMOTES
-✈️ Fly com controle de direção pela câmera.
-🧱 Noclip para atravessar paredes.
-🎒 Mochila, coleta de itens sem duplicatas e gerenciamento de itens.
-💃 Catálogo de emotes com busca e favoritos.
-📍 Teleporte por clique, lobby e recursos de navegação.
-🌀 Portal Gun com diferentes modos de destino.
-
-🛡️ PROTEÇÕES & CONTROLE
-🛡️ Anti-fling e proteção local de queda.
-🛑 Parar tudo desliga os recursos integrados.
-💾 Configurações locais e atalhos personalizáveis.
-🎮 K ou L3 + R3 abre e minimiza • PC, celular e controle.
-
-🌐 7 IDIOMAS • 38 PAÍSES
-🇧🇷 Português do Brasil ao abrir • 🚩 40 opções regionais.
-🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa.
-🌍 Outros 16 com navegação parcial; “+ EN” indica restante em inglês.
-
-⚠️ A detecção depende das entidades carregadas. Recursos locais não garantem proteção contra ataques.
-🎁 EDIÇÃO ESPECIAL DE NATAL — V6.01
-👑 Desenvolvido por Cafezl ❤️
-💬 Qual função você quer na próxima atualização?
-
-#Roblox #DOORS #Nothrilo #Cafezl
-
-[Roblox](https://www.roblox.com/games/6516141723) · [Gameplay](https://www.youtube.com/watch?v=VUXIqiQhgmw) · [Publicação](https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035)
-
-### [GIGA MANSO - Definitive Edition V16.01](https://cafezl.github.io/nothrilo-cafezitos/#mansao)
-
-[![Capa de GIGA MANSO - Definitive Edition](mansao.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#mansao)
-
-🎄🏰 GIGA MANSION TYCOON V16.01 — Definitive Edition | Nothrilo
-📅 26/12/2026 • Feito por Cafezl 👑
-
-✨ A ceia deste ano vai ser na sua mansão! Construa, organize suas automações e comemore com novos emotes. 🍽️
-
-🏗️ CONSTRUÇÃO & ORÇAMENTO
-💰 Reserva de dinheiro configurável para controlar os gastos.
-👁️ Destaque visual das melhorias que você já pode comprar.
-📋 Painel com próxima compra, última ação e controles separados.
-🏗️ Auto Build prioriza a melhoria mais barata dentro do orçamento.
-🤑 Coleta automática do dinheiro produzido pelo tycoon.
-⚡ Ações manuais para comprar e coletar quando quiser.
-🛑 Parar tudo para desligar as automações integradas.
+🎄🚪 DOORS V6.01 — Definitive Edition<br>
+Nothrilo GUI • Feito por Cafezl 👑<br>
+📅 Descrição revisada em 28/12/2026.
 
-📍 CHECKPOINTS, CÂMERAS & ROTAS
-💾 Checkpoints de 1 a 3 e posições salvas.
-🎥 Voo de câmera entre vistas, com pausa temporária.
-📸 Vistas salvas e transições ajustáveis.
-📊 Progresso e estatísticas da sessão.
-🌐 Informações do jogo e do servidor.
-
-💃 EMOTES, MOVIMENTO & ITENS
-⭐ Catálogo R15 com busca, favoritos e reprodução.
-✈️ Fly, Portal Gun, teleportes e ajustes do personagem.
-🎒 Coleta de itens existentes, um por nome, com opção de devolver.
-👁️ Recursos universais do Nothrilo e atalhos extras.
-
-🛡️ PROTEÇÕES, CÂMERA & VISUAL
-🛡️ Anti-fling, queda local, abrigo local e anti-void ao abrir.
-🎥 Ajustes de câmera, aparência e desempenho.
-⚠️ Proteções locais e coleta dependem das regras do jogo.
-
-🎮 INTERFACE & CONTROLE
-📱 PC, celular e controle • L3 + R3 abre e minimiza.
-✨ Abas organizadas e cada menu funcionando de forma independente.
-🔍 Busca de controles e configurações personalizáveis.
-
-🌐 7 IDIOMAS • 38 PAÍSES
-🇧🇷 Português do Brasil ao abrir • 🚩 40 opções regionais.
-🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa.
-🌍 Outros 16 com navegação parcial; “+ EN” indica restante em inglês.
-
-⚠️ Compras, coleta e recompensas dependem das regras do jogo.
-🎁 EDIÇÃO ESPECIAL DE NATAL — V16.01
-👑 Desenvolvido por Cafezl ❤️
-💬 Qual função você quer na próxima atualização?
-
-#Roblox #GigaMansionTycoon #Nothrilo #Cafezl
-
-[Roblox](https://www.roblox.com/games/14238596528) · [Gameplay](https://www.youtube.com/watch?v=Fur8YuCWNJo) · [Publicação](https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235)
-
-### [Auto Farm - Definitive Edition V9.01](https://cafezl.github.io/nothrilo-cafezitos/#money)
+**👁️ PORTAS, ENTIDADES E ITENS**
 
-[![Capa de Auto Farm - Definitive Edition](money.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#money)
+- Detecção de entidades e itens carregados, contornos de objetivos e distância ajustável.
+- Cadastro de nomes adicionais para detecção.
+- Avisos individuais de perigo e alertas de proximidade.
+- Teleporte até a próxima porta, deixando a abertura depender do jogo.
+- Estatísticas da sessão e exportação quando o ambiente permite.
 
-🎄🏆 AUTO FARM V9.01 — Definitive Edition | Nothrilo
-📅 26/12/2026 • Feito por Cafezl 👑
+**💾 CONFIGURAÇÕES E SESSÃO**
 
-✨ Organize sua evolução no +1 Money Per Click com cliques, rebirths, compras e o menu Nothrilo! 🚀
+- Salvar/carregar configurações, opções de carregamento automático e atalhos personalizáveis.
+- Parar tudo para interromper recursos mantendo o menu disponível.
+- Busca e navegação rápida pelas funções.
 
-🖱️ CLIQUES, REBIRTH & EVOLUÇÃO
-🖱️ Rotinas automáticas de cliques, rebirths e evolução.
-🏃 AutoWin por teleporte, inclusive depois de renascer.
-💰 Vá ao maior MoneyPad carregado e toque nele.
-📊 Estatísticas de rebirth, vitórias, dinheiro, XP e próximo mundo.
-🛑 Botão de parar tudo.
+**✈️ MOVIMENTO E EXTRAS**
 
-👟 TRILHAS & OVOS
-👟 Consulta de preço e compra automática das trilhas que suas vitórias pagam.
-🥚 Escolha o ovo, veja preço e saldo e compre na hora ou em automático.
-📊 Acompanhamento da sessão e das automações.
+- Fly/Fly V2, ESP de jogadores, pulo infinito, noclip e ajustes do personagem.
+- Portal Gun, ferramenta de teleporte e posições/destinos de sessão.
+- Anti-fling e outras proteções locais configuráveis.
+- Catálogo de emotes R15 com busca, favoritos, repetição e velocidade.
+- Coleta de itens próximos e organização da mochila.
+- Veículo+: estabilizador e Car Freeze. Jogadores+: lista, distância e observação.
+- Formações de peças e ajustes gráficos locais.
 
-📍 CHECKPOINTS & CÂMERA
-💾 Checkpoints e posições salvas.
-🎥 Voo de câmera entre vistas sem mover o personagem.
-📸 Câmera livre, FOV e ajustes visuais.
+**🎥 VISUAL E INTERFACE**
 
-💃 EMOTES, MOVIMENTO & PROTEÇÃO
-⭐ Catálogo R15 com busca, favoritos e reprodução.
-✈️ Fly com botões na tela, Portal Gun e teleportes.
-🎥 Câmera, gravidade, aparência e desempenho.
-🛡️ Anti-fling, queda local, abrigo local e anti-void.
+- Iluminação reversível, ângulos de câmera, câmera livre e FOV.
+- Interface arredondada, cores, fontes, tamanho e seções recolhíveis.
+- FPS, jogadores e coordenadas na tela.
 
-🎮 INTERFACE & CONTROLE
-📱 PC, celular e controle • L3 + R3 abre e minimiza.
-🔍 Busca de controles, configurações e atalhos personalizáveis.
+**⌨️ TECLADO — PADRÕES**
 
-🌐 7 IDIOMAS • 38 PAÍSES
-🇧🇷 Português do Brasil ao abrir • 🚩 40 opções regionais.
-🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa.
-🌍 Outros 16 com navegação parcial; “+ EN” indica restante em inglês.
+- K: abrir/minimizar. F4: entidades. F5: itens. F6: avisos. F7: clarear ambiente.
+- P: Parar tudo. H: Fly V2. Q: lista de Jogadores+. C: câmera no selecionado.
+- O atalho da próxima porta começa sem tecla: escolha uma no menu. Teclas configuráveis podem ser remapeadas.
 
-⚠️ Automações dependem do mapa carregado e das regras do jogo.
-🎁 EDIÇÃO ESPECIAL DE NATAL — V9.01
-👑 Desenvolvido por Cafezl ❤️
-💬 Qual função você quer na próxima atualização?
+**🎮 CONTROLE E CELULAR**
 
-#Roblox #MoneyPerClick #AutoFarm #Nothrilo #Cafezl
+- L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
 
-[Roblox](https://www.roblox.com/games/79039639963203) · [Publicação](https://scriptblox.com/script/1-Money-Per-Click-NOTHRILO-Auto-Farm-V6-or-Cliques-Rebirth-Trilhas-Emotes-or-239158)
+**🌐 IDIOMAS E REGIÕES**
 
-### [Magnata dos Poderes Elementais - Definitive Edition V4.04](https://cafezl.github.io/nothrilo-cafezitos/#elemental)
+- 🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+- 🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
 
-[![Capa de Magnata dos Poderes Elementais - Definitive Edition](elemental.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#elemental)
-
-[![Reviewed on ScriptBlox](https://scriptblox.com/badge/Elemental-Powers-Tycoon-Definitive-Edition-243777)](https://scriptblox.com/script/Elemental-Powers-Tycoon-Definitive-Edition-243777)
+⚠️ A detecção depende dos objetos carregados e dos nomes reconhecidos. Recursos locais não garantem imunidade às entidades. Validação em partida ainda necessária.
 
-🎄🔥 ELEMENTAL POWERS TYCOON V4.04 — Definitive Edition | Nothrilo
-📅 26/12/2026 • Feito por Cafezl 👑
-
-❄️ Fogo ou gelo para o seu kit de Natal? Organize seus poderes, construa seu tycoon e explore com o menu Nothrilo. ✨
+[Roblox](https://www.roblox.com/games/6516141723) · [Publicação](https://scriptblox.com/script/DOORS-GUI-or-emotesFly-ESP-Noclip-e-Itens-or-Nothrilo-GUI-235035) · [Gameplay](https://www.youtube.com/watch?v=VUXIqiQhgmw) · [Baixar descrição](descricoes/doors.txt)
 
-🗂️ CATÁLOGO, FAVORITOS & KITS
-⭐ Marque favoritos para encontrá-los de novo durante a sessão.
-🎒 Monte e organize kits com os equipamentos disponíveis.
-🗂️ Filtre o catálogo de poderes por categorias.
-⚠️ O catálogo não garante desbloqueio; equipar e comprar dependem do jogo.
+## Giga Mansion Tycoon V16.01
 
-🏗️ TYCOON, CONSTRUÇÃO & COLETA
-🏗️ Recursos de construção e coleta do seu tycoon.
-👁️ Destaque de compras disponíveis e ações manuais.
-📊 Progresso, estatísticas e tempo de sessão.
-🎒 Gerenciamento dos itens da mochila.
+[![Capa de Giga Mansion Tycoon](mansao.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#mansao)
 
-🌀 PORTAIS, ROTAS & CHECKPOINTS
-🌀 Portal Gun original incorporada.
-🌟 Portais de luz, portal clássico e portais de viagem.
-📍 Checkpoints, posições salvas, gravador de rota e utilidades.
-🧲 Gravity Gun e ferramentas de exploração.
+🎄🏰 GIGA MANSION TYCOON V16.01 — Definitive Edition<br>
+Nothrilo GUI • Feito por Cafezl 👑<br>
+📅 Descrição revisada em 28/12/2026.
 
-🎥 CINEMA & CÂMERAS
-🎬 Cinema com vistas salvas e transições de câmera.
-📸 Voo de câmera entre vistas sem mover o personagem.
-🌅 Efeitos locais, som local e ajustes visuais.
+**🏗️ CONSTRUÇÃO E COLETA**
 
-💃 EMOTES & RECURSOS UNIVERSAIS
-⭐ Catálogo de emotes com busca, favoritos e reprodução.
-✈️ Fly, teleportes, ajustes do personagem e atalhos.
-🎮 PC, celular e controle • L3 + R3 abre e minimiza.
+- Auto Build: tenta uma compra por vez, priorizando o botão elegível mais barato.
+- Respeita saldo e reserva de dinheiro, com intervalo entre tentativas.
+- Coleta automática e ações manuais para comprar/coletar.
+- Destaque de compras disponíveis e painel de acompanhamento.
 
-🌐 7 IDIOMAS • 38 PAÍSES
-🇧🇷 Português do Brasil ao abrir • 🚩 40 opções regionais.
-🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa.
-🌍 Outros 16 com navegação parcial; “+ EN” indica restante em inglês.
+**📍 CHECKPOINTS E ESTATÍSTICAS**
 
-⚠️ Equipamentos, compras e recompensas dependem das regras do jogo.
-🎁 EDIÇÃO ESPECIAL DE NATAL — V4.04
-👑 Desenvolvido por Cafezl ❤️
-💬 Qual função você quer na próxima atualização?
+- Três checkpoints de sessão, retorno a posições e teleportes.
+- Estatísticas, acompanhamento de ganhos e informações do jogo/servidor.
+- Cópia de informações quando o ambiente oferece área de transferência.
 
-#Roblox #ElementalPowersTycoon #Nothrilo #Cafezl
+**✈️ RECURSOS NOTHRILO**
 
-[Roblox](https://www.roblox.com/games/10253248401) · [Publicação](https://scriptblox.com/script/Elemental-Powers-Tycoon-Definitive-Edition-243777)
+- Fly/Fly V2, ESP, pulo infinito, noclip, Anti-AFK e ajustes do personagem.
+- Portal Gun, destinos A/B, teleporte por clique e exploração do mapa.
+- Anti-fling, proteção local de queda, abrigo e anti-void.
+- Veículo+: estabilizador e Car Freeze. Jogadores+: lista, distância, estado e observação.
+- Formações de peças com ajustes de raio, altura, velocidade e força.
+- Catálogo de emotes R15 com busca, favoritos e reprodução ajustável.
+- Busca/coleta de itens próximos e gerenciamento da mochila.
 
-### [Blind Shot - Definitive Edition V1.04](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot)
+**🎥 CÂMERA E INTERFACE**
 
-[![Capa de Blind Shot - Definitive Edition](blind-shot.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot)
+- Câmera livre, FOV, observação, vistas salvas e voo entre vistas.
+- Ajustes de duração e suavização das transições.
+- Interface arredondada, busca, seções recolhíveis, cores, fontes, escala e desempenho.
+- HUD com FPS, jogadores e coordenadas.
 
-[![Reviewed on ScriptBlox](https://scriptblox.com/badge/UPD-Blind-Shot-KEYLESS-blinder-shorter-2-Definitive-Edition-244947)](https://scriptblox.com/script/UPD-Blind-Shot-KEYLESS-blinder-shorter-2-Definitive-Edition-244947)
+**⌨️ TECLADO — PADRÕES**
 
-🎄🎯 BLIND SHOT V1.04 — Definitive Edition | Nothrilo
-📅 26/12/2026 • Um menu feito para meu irmão, por Cafezl ❤️
+- K: abrir/minimizar. Shift direito: atalho extra do menu.
+- P: parar as rotinas do menu. X: fechar. H: Fly V2.
+- Q: lista de Jogadores+. C: câmera no selecionado.
+- Os atalhos configuráveis podem ser alterados no próprio menu.
 
-🚀 Sem chave interna: execute e use direto no executor, sem instalar nada no Studio.
+**🎮 CONTROLE E CELULAR**
 
-👁️ ESP & JOGADORES
-👁️ ESP com nomes, vida, distância, contornos, linhas e laser visual.
-👥 Lista de participantes com paginação.
-📊 FPS, jogadores e coordenadas em tempo real.
-🎥 Observar qualquer jogador e parar quando quiser.
+- L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
 
-🏆 TROFÉUS, ALVO & FERRAMENTA
-🏆 Busca, teleporte e tentativas de coleta de troféus.
-🎯 Seleção de alvo, mira e ativação da ferramenta equipada.
-⚠️ Ações e recompensas dependem do jogo e ainda precisam de validação em partida.
+**🌐 IDIOMAS E REGIÕES**
 
-📸 CÂMERA & VOO
-🎬 Voo de câmera entre vistas A, B e C, com duração ajustável.
-👁️ O voo da câmera não move seu personagem.
-✈️ Voo do personagem em controle separado.
-🔭 FOV, iluminação local e câmera livre com velocidade ajustável.
+- 🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+- 🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
 
-🏃 JOGADOR & PROTEÇÃO
-⚡ Velocidade e força do pulo ajustáveis, com restauração.
-🦘 Pulo infinito, noclip, Anti-AFK e sair do assento.
-🧲 Anti-lançamento com limite ajustável e proteção contra void.
-🛑 Parar tudo e encerramento dos recursos.
+⚠️ Compras e coleta dependem do seu tycoon, saldo e resposta do jogo. Recursos locais não garantem proteção. Validação em partida ainda necessária.
 
-📍 TELEPORTE, ITENS & EMOTES
-💾 Posições guardadas em vários espaços.
-🏃 Ir até o jogador selecionado e teleporte por clique.
-🌀 Portal Gun original, catálogo de emotes e coleta de itens.
-🎒 Selecionar, equipar e guardar itens da mochila.
+[Roblox](https://www.roblox.com/games/14238596528) · [Publicação](https://scriptblox.com/script/Giga-Mansion-Tycoon-Nothrilo-Tycoon-Menu-Completo-228235) · [Gameplay](https://www.youtube.com/watch?v=Fur8YuCWNJo) · [Baixar descrição](descricoes/mansao.txt)
 
-🎮 INTERFACE & CONTROLE
-🕹️ K abre e minimiza • L3 + R3 no controle.
-🎨 Cor personalizada, fontes, tamanho da janela e perfil em código.
-📖 Abertura com o poema “Para meu irmão”.
-📱 PC, celular e controle.
+## Auto Farm V9.01
 
-🌐 7 IDIOMAS • 38 PAÍSES
-🇧🇷 Português do Brasil ao abrir • 🚩 40 opções regionais.
-🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa.
-🌍 Outros 16 com navegação parcial; “+ EN” indica restante em inglês.
+[![Capa de Auto Farm](money.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#money)
 
-⚠️ Não inclui farm de dinheiro. Proteções locais não garantem invulnerabilidade.
-🎁 EDIÇÃO ESPECIAL DE NATAL — V1.04
-👑 Desenvolvido por Cafezl ❤️
-💬 Qual função você quer na próxima atualização?
+🎄🏆 AUTO FARM V9.01 — Definitive Edition<br>
+Nothrilo GUI • Money per Click • Feito por Cafezl 👑<br>
+📅 Descrição revisada em 28/12/2026.
 
-#Roblox #BlindShot #Nothrilo #Cafezl
+**🖱️ FARM E EVOLUÇÃO**
 
-[Roblox](https://www.roblox.com/games/118614517739521) · [Publicação](https://scriptblox.com/script/UPD-Blind-Shot-KEYLESS-blinder-shorter-2-Definitive-Edition-244947) · **Sem chave**
+- Rotinas de cliques, rebirth e evolução com controles separados.
+- Ações manuais de clique e rotinas de vitória por teleporte.
+- Consulta e seleção de pads, com opção de retornar ao início.
+- Trilhas: seleção, consulta de preço, compra manual e automação disponível no menu.
+- Ovos: seleção, preço, saldo e compra manual/automática.
+- Estatísticas de progressão e controles para interromper as rotinas.
 
+**📍 POSIÇÕES, VISTAS E SESSÃO**
+
+- Checkpoints, posições salvas e teleportes.
+- Vistas de câmera com duração, suavização e opção de permanecer no destino.
+- Estatísticas da sessão, ganhos e informações do jogo.
+- Preferências locais com salvar/carregar quando o ambiente permite.
+
+**✈️ EXTRAS NOTHRILO**
+
+- Fly/Fly V2, ESP, pulo infinito, noclip, Anti-AFK e ajustes do personagem.
+- Portal local: marque uma superfície e clique novamente para se teleportar.
+- Anti-fling, proteção local de queda, abrigo e anti-void.
+- Câmera livre, giro, FOV e observação de jogadores.
+- Veículo+: estabilizador e Car Freeze. Jogadores+: lista, distância e estado.
+- Formações Gravity, Super Ring e W7 com parâmetros ajustáveis.
+- Catálogo de emotes R15, favoritos e controles de reprodução.
+- Busca/coleta de itens próximos, mochila e prevenção de duplicatas.
+
+**🎨 INTERFACE E DESEMPENHO**
+
+- Busca, seções recolhíveis, cores, fontes, tamanho, ajustes gráficos, FPS e coordenadas.
+
+**⌨️ TECLADO — PADRÕES**
+
+- K: abrir/minimizar. V: Fly. H: Fly V2. P: ativar/equipar o portal local.
+- L: ESP. J: pulo infinito. T: ferramenta de teleporte.
+- Q: lista de Jogadores+. C: câmera no selecionado.
+- Câmera livre: WASD move; E sobe e Q desce. Use os atalhos no contexto do recurso ativo.
+
+**🎮 CONTROLE E CELULAR**
+
+- L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
+
+**🌐 IDIOMAS E REGIÕES**
+
+- 🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+- 🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ Recompensas, saldo e compras são validados pelo jogo. Recursos dependem do mapa e das APIs disponíveis. Proteções locais não garantem invulnerabilidade; validação em partida ainda necessária.
+
+[Roblox](https://www.roblox.com/games/79039639963203) · [Publicação](https://scriptblox.com/script/1-Money-Per-Click-NOTHRILO-Auto-Farm-V6-or-Cliques-Rebirth-Trilhas-Emotes-or-239158) · [Baixar descrição](descricoes/money.txt)
+
+## Elemental Powers Tycoon V4.04
+
+[![Capa de Elemental Powers Tycoon](elemental.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#elemental)
+
+🎄🔥 ELEMENTAL POWERS TYCOON V4.04 — Definitive Edition<br>
+Nothrilo GUI • Feito por Cafezl 👑<br>
+📅 Descrição revisada em 28/12/2026.
+
+**🗂️ PODERES E TYCOON**
+
+- Catálogo de poderes com categorias, busca e favoritos.
+- Organização de kits e controles para solicitar equipamentos.
+- Auto Build com prioridade ao botão elegível mais barato, reserva de dinheiro e intervalo de compras.
+- Coleta, destaque de compras disponíveis, ações manuais e progresso da sessão.
+
+**🌀 PORTAIS, ROTAS E BANCADA**
+
+- Portal Gun original incorporada, modos do item e controles de equipamento.
+- Portais de viagem, seleção de bases e configuração de portais A/B.
+- Checkpoints, gravador de rota, vistas salvas e voo de câmera.
+- Gravity Gun com força ajustável e atração/repulsão.
+- Configurações de vistas, checkpoints, rotas e ajustes da bancada.
+
+**✈️ RECURSOS NOTHRILO**
+
+- Fly V2, ESP, pulo infinito, noclip, Anti-AFK e ajustes do personagem.
+- Teleportes, exploração, iluminação e efeitos locais.
+- Anti-fling, proteção local de queda, abrigo e anti-void.
+- Veículo+: estabilizador e Car Freeze. Jogadores+: lista, distância e observação.
+- Formações de peças, ajustes gráficos e FPS Boost.
+- Emotes R15 com busca, favoritos e controles de reprodução.
+- Gerenciamento dos itens da mochila.
+
+**🎨 INTERFACE**
+
+- Menu arredondado, busca, seções recolhíveis, cores, fontes e escala.
+- Painel com FPS, jogadores, coordenadas e tempo de sessão.
+
+**⌨️ TECLADO — PADRÕES**
+
+- K: abrir/minimizar. G: ativar/equipar Portal Gun. P: parar recursos. X: fechar com o menu aberto, quando a Portal Gun não estiver equipada.
+- Q: lista de Jogadores+. C: câmera no selecionado.
+- Consulte as abas de atalhos e portais antes de remapear teclas compartilhadas entre recursos.
+
+**🎮 CONTROLE E CELULAR**
+
+- L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. Esquerda/direita do direcional: ajustar o controle de valor selecionado. No celular, use os botões da interface.
+
+**🌐 IDIOMAS E REGIÕES**
+
+- 🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+- 🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ O catálogo não garante desbloqueio de poderes. Equipamentos, compras e portais dependem do jogo e do ambiente utilizado. Validação em partida ainda necessária.
+
+[Roblox](https://www.roblox.com/games/10253248401) · [Publicação](https://scriptblox.com/script/Elemental-Powers-Tycoon-Definitive-Edition-243777) · [Baixar descrição](descricoes/elemental.txt)
+
+## Blind Shot V1.04
+
+[![Capa de Blind Shot](blind-shot.jpg)](https://cafezl.github.io/nothrilo-cafezitos/#blind-shot)
+
+🎄🎯 BLIND SHOT V1.04 — Definitive Edition<br>
+Nothrilo GUI • Feito por Cafezl, para meu irmão ❤️<br>
+📅 Descrição revisada em 28/12/2026.
+
+**👁️ ESP E VISIBILIDADE**
+
+- Nomes, barras de vida, distância, velocidade, contornos e preenchimento.
+- Caixa da cabeça, linhas até jogadores, laser visual e distância máxima ajustável.
+- Opções para partes invisíveis e modelos skin_ reconhecidos.
+
+**🏆 TROFÉUS E ALVOS**
+
+- Busca de troféus, teleporte, retorno à posição anterior e tentativas automáticas de coleta com intervalo.
+- Mira no jogador mais próximo, alcance e ângulo de seleção.
+- Filtros de aliados e linha de visão.
+- Ativação da ferramenta equipada e acompanhamento do alvo, com deslocamento ajustável.
+- As ações específicas verificam o jogo e pausam conforme o estado do menu.
+
+**✈️ MOVIMENTO E PROTEÇÃO**
+
+- Voo do personagem com velocidade ajustável, separado do voo de câmera.
+- Caminhada, salto, pulo infinito, noclip, Anti-AFK e proteções locais de queda, fling e void.
+- Posições salvas, teleporte até jogador e teleporte por clique.
+
+**🌀 ITENS, EMOTES E CÂMERA**
+
+- Portal Gun original incorporada, equipamento e dimensão do portal.
+- Catálogo de emotes R15 com busca, favoritos e controles de reprodução.
+- Emotes equipados, busca/coleta de itens próximos e gerenciamento da mochila.
+- Câmera livre, observação, FOV, iluminação e voo entre vistas A/B/C.
+
+**🎨 INTERFACE E SESSÃO**
+
+- Busca, cores, fontes, escala e navegação por controle.
+- FPS, jogadores, coordenadas e contagem de troféus disponível na sessão.
+- Preferências de aparência/idioma, Parar tudo e encerramento dos módulos.
+
+**⌨️ TECLADO E VOO**
+
+- K: abrir/minimizar. Teleporte por clique: Ctrl esquerdo + clique, com o recurso ligado.
+- Voo do personagem: WASD, Espaço para subir e Ctrl para descer. No controle, Y/△ sobe e X/□ desce; celular tem botões.
+- Câmera livre: WASD, Q desce, E sobe e Shift acelera; segure o botão direito para olhar.
+- B: dimensão da Portal Gun enquanto o item estiver ativo.
+
+**🎮 CONTROLE E CELULAR**
+
+- L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
+
+**🌐 IDIOMAS E REGIÕES**
+
+- 🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+- 🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ Sem chave interna e sem farm de dinheiro. A coleta registra tentativas; recompensas e ações dependem do jogo. A integração dos módulos ainda precisa de validação em partida.
+
+[Roblox](https://www.roblox.com/games/118614517739521) · [Publicação](https://scriptblox.com/script/UPD-Blind-Shot-KEYLESS-blinder-shorter-2-Definitive-Edition-244947) · [Baixar descrição](descricoes/blind-shot.txt)
+
+## Conteúdo deste repositório
+
+Vitrine pública com descrições, imagens e links. Os fontes Lua e as chaves de acesso não fazem parte desta publicação. As funções dependem do jogo e do ambiente utilizado; a revisão de código não substitui a validação em partida.

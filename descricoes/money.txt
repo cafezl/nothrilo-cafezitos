@@ -1,0 +1,45 @@
+🎄🏆 AUTO FARM V9.01 — Definitive Edition
+Nothrilo GUI • Money per Click • Feito por Cafezl 👑
+📅 Descrição revisada em 28/12/2026.
+
+🖱️ FARM E EVOLUÇÃO
+Rotinas de cliques, rebirth e evolução com controles separados.
+Ações manuais de clique e rotinas de vitória por teleporte.
+Consulta e seleção de pads, com opção de retornar ao início.
+Trilhas: seleção, consulta de preço, compra manual e automação disponível no menu.
+Ovos: seleção, preço, saldo e compra manual/automática.
+Estatísticas de progressão e controles para interromper as rotinas.
+
+📍 POSIÇÕES, VISTAS E SESSÃO
+Checkpoints, posições salvas e teleportes.
+Vistas de câmera com duração, suavização e opção de permanecer no destino.
+Estatísticas da sessão, ganhos e informações do jogo.
+Preferências locais com salvar/carregar quando o ambiente permite.
+
+✈️ EXTRAS NOTHRILO
+Fly/Fly V2, ESP, pulo infinito, noclip, Anti-AFK e ajustes do personagem.
+Portal local: marque uma superfície e clique novamente para se teleportar.
+Anti-fling, proteção local de queda, abrigo e anti-void.
+Câmera livre, giro, FOV e observação de jogadores.
+Veículo+: estabilizador e Car Freeze. Jogadores+: lista, distância e estado.
+Formações Gravity, Super Ring e W7 com parâmetros ajustáveis.
+Catálogo de emotes R15, favoritos e controles de reprodução.
+Busca/coleta de itens próximos, mochila e prevenção de duplicatas.
+
+🎨 INTERFACE E DESEMPENHO
+Busca, seções recolhíveis, cores, fontes, tamanho, ajustes gráficos, FPS e coordenadas.
+
+⌨️ TECLADO — PADRÕES
+K: abrir/minimizar. V: Fly. H: Fly V2. P: ativar/equipar o portal local.
+L: ESP. J: pulo infinito. T: ferramenta de teleporte.
+Q: lista de Jogadores+. C: câmera no selecionado.
+Câmera livre: WASD move; E sobe e Q desce. Use os atalhos no contexto do recurso ativo.
+
+🎮 CONTROLE E CELULAR
+L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
+
+🌐 IDIOMAS E REGIÕES
+🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ Recompensas, saldo e compras são validados pelo jogo. Recursos dependem do mapa e das APIs disponíveis. Proteções locais não garantem invulnerabilidade; validação em partida ainda necessária.

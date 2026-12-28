@@ -1,0 +1,44 @@
+🎄🏰 GIGA MANSION TYCOON V16.01 — Definitive Edition
+Nothrilo GUI • Feito por Cafezl 👑
+📅 Descrição revisada em 28/12/2026.
+
+🏗️ CONSTRUÇÃO E COLETA
+Auto Build: tenta uma compra por vez, priorizando o botão elegível mais barato.
+Respeita saldo e reserva de dinheiro, com intervalo entre tentativas.
+Coleta automática e ações manuais para comprar/coletar.
+Destaque de compras disponíveis e painel de acompanhamento.
+
+📍 CHECKPOINTS E ESTATÍSTICAS
+Três checkpoints de sessão, retorno a posições e teleportes.
+Estatísticas, acompanhamento de ganhos e informações do jogo/servidor.
+Cópia de informações quando o ambiente oferece área de transferência.
+
+✈️ RECURSOS NOTHRILO
+Fly/Fly V2, ESP, pulo infinito, noclip, Anti-AFK e ajustes do personagem.
+Portal Gun, destinos A/B, teleporte por clique e exploração do mapa.
+Anti-fling, proteção local de queda, abrigo e anti-void.
+Veículo+: estabilizador e Car Freeze. Jogadores+: lista, distância, estado e observação.
+Formações de peças com ajustes de raio, altura, velocidade e força.
+Catálogo de emotes R15 com busca, favoritos e reprodução ajustável.
+Busca/coleta de itens próximos e gerenciamento da mochila.
+
+🎥 CÂMERA E INTERFACE
+Câmera livre, FOV, observação, vistas salvas e voo entre vistas.
+Ajustes de duração e suavização das transições.
+Interface arredondada, busca, seções recolhíveis, cores, fontes, escala e desempenho.
+HUD com FPS, jogadores e coordenadas.
+
+⌨️ TECLADO — PADRÕES
+K: abrir/minimizar. Shift direito: atalho extra do menu.
+P: parar as rotinas do menu. X: fechar. H: Fly V2.
+Q: lista de Jogadores+. C: câmera no selecionado.
+Os atalhos configuráveis podem ser alterados no próprio menu.
+
+🎮 CONTROLE E CELULAR
+L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
+
+🌐 IDIOMAS E REGIÕES
+🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ Compras e coleta dependem do seu tycoon, saldo e resposta do jogo. Recursos locais não garantem proteção. Validação em partida ainda necessária.

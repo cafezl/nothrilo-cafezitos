@@ -1,0 +1,44 @@
+🎄🌪️ DESASTRES NATURAIS V13.04 — Definitive Edition
+Nothrilo GUI • Feito por Cafezl 👑
+📅 Descrição revisada em 28/12/2026.
+
+📡 RADAR DE DESASTRES
+Alcance de 25 a 350 studs e destaque de até 8 perigos, com filtros individuais.
+Fogo, lava, meteoros e avalanche; avisos de proximidade e distância do perigo mais próximo.
+Identificação da rodada quando o jogo disponibiliza a informação.
+Nível da enchente, altura relativa e alerta a 6 studs da água ou menos.
+Configurações do radar podem ser salvas.
+
+🛡️ PROTEÇÕES E MOVIMENTO
+Anti-fling com limites ajustáveis, proteção local de queda, abrigo e anti-void.
+Fly V2 pela câmera, orientação corporal, velocidade e controles de subida/descida.
+ESP, pulo infinito, noclip, invisibilidade local, Anti-AFK e ajustes do personagem.
+Portal Gun original com modos de destino e dimensão de bolso.
+
+🎥 CÂMERA, MAPA E CLIMA
+Câmera livre, giro, observação de jogadores e FOV.
+Vistas A/B/C e voo entre vistas com duração e suavização ajustáveis.
+Dia/noite e ocultação local de neve e areia.
+Teleportes para lobby, mapa e base secreta; posições salvas, destinos A/B e teleporte por clique.
+
+🚗 EXTRAS E INTERFACE
+Veículo+: estabilizador e Car Freeze. Jogadores+: lista com distância e estado.
+31 formações de peças com raio, altura, velocidade e força ajustáveis.
+Catálogo de emotes R15, busca, favoritos, repetição e velocidade.
+Coleta de itens próximos e gerenciamento da mochila.
+Busca de funções, seções recolhíveis, cores, fontes, escala, FPS e coordenadas.
+
+⌨️ TECLADO — PADRÕES
+K: abrir/minimizar. V: Fly. H: Fly V2. P: ativar/equipar Portal Gun.
+L: ESP. J: pulo infinito. T: ferramenta de teleporte.
+Q: lista de Jogadores+. C: câmera no selecionado.
+Câmera livre: WASD move; E sobe e Q desce. Use os atalhos no contexto do recurso ativo.
+
+🎮 CONTROLE E CELULAR
+L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
+
+🌐 IDIOMAS E REGIÕES
+🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ Radar e destinos dependem do mapa carregado. As proteções são locais; não garantem invulnerabilidade. Validação em partida ainda necessária.

@@ -1,0 +1,43 @@
+🎄🔥 ELEMENTAL POWERS TYCOON V4.04 — Definitive Edition
+Nothrilo GUI • Feito por Cafezl 👑
+📅 Descrição revisada em 28/12/2026.
+
+🗂️ PODERES E TYCOON
+Catálogo de poderes com categorias, busca e favoritos.
+Organização de kits e controles para solicitar equipamentos.
+Auto Build com prioridade ao botão elegível mais barato, reserva de dinheiro e intervalo de compras.
+Coleta, destaque de compras disponíveis, ações manuais e progresso da sessão.
+
+🌀 PORTAIS, ROTAS E BANCADA
+Portal Gun original incorporada, modos do item e controles de equipamento.
+Portais de viagem, seleção de bases e configuração de portais A/B.
+Checkpoints, gravador de rota, vistas salvas e voo de câmera.
+Gravity Gun com força ajustável e atração/repulsão.
+Configurações de vistas, checkpoints, rotas e ajustes da bancada.
+
+✈️ RECURSOS NOTHRILO
+Fly V2, ESP, pulo infinito, noclip, Anti-AFK e ajustes do personagem.
+Teleportes, exploração, iluminação e efeitos locais.
+Anti-fling, proteção local de queda, abrigo e anti-void.
+Veículo+: estabilizador e Car Freeze. Jogadores+: lista, distância e observação.
+Formações de peças, ajustes gráficos e FPS Boost.
+Emotes R15 com busca, favoritos e controles de reprodução.
+Gerenciamento dos itens da mochila.
+
+🎨 INTERFACE
+Menu arredondado, busca, seções recolhíveis, cores, fontes e escala.
+Painel com FPS, jogadores, coordenadas e tempo de sessão.
+
+⌨️ TECLADO — PADRÕES
+K: abrir/minimizar. G: ativar/equipar Portal Gun. P: parar recursos. X: fechar com o menu aberto, quando a Portal Gun não estiver equipada.
+Q: lista de Jogadores+. C: câmera no selecionado.
+Consulte as abas de atalhos e portais antes de remapear teclas compartilhadas entre recursos.
+
+🎮 CONTROLE E CELULAR
+L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. Esquerda/direita do direcional: ajustar o controle de valor selecionado. No celular, use os botões da interface.
+
+🌐 IDIOMAS E REGIÕES
+🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ O catálogo não garante desbloqueio de poderes. Equipamentos, compras e portais dependem do jogo e do ambiente utilizado. Validação em partida ainda necessária.

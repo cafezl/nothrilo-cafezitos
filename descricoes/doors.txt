@@ -1,0 +1,43 @@
+🎄🚪 DOORS V6.01 — Definitive Edition
+Nothrilo GUI • Feito por Cafezl 👑
+📅 Descrição revisada em 28/12/2026.
+
+👁️ PORTAS, ENTIDADES E ITENS
+Detecção de entidades e itens carregados, contornos de objetivos e distância ajustável.
+Cadastro de nomes adicionais para detecção.
+Avisos individuais de perigo e alertas de proximidade.
+Teleporte até a próxima porta, deixando a abertura depender do jogo.
+Estatísticas da sessão e exportação quando o ambiente permite.
+
+💾 CONFIGURAÇÕES E SESSÃO
+Salvar/carregar configurações, opções de carregamento automático e atalhos personalizáveis.
+Parar tudo para interromper recursos mantendo o menu disponível.
+Busca e navegação rápida pelas funções.
+
+✈️ MOVIMENTO E EXTRAS
+Fly/Fly V2, ESP de jogadores, pulo infinito, noclip e ajustes do personagem.
+Portal Gun, ferramenta de teleporte e posições/destinos de sessão.
+Anti-fling e outras proteções locais configuráveis.
+Catálogo de emotes R15 com busca, favoritos, repetição e velocidade.
+Coleta de itens próximos e organização da mochila.
+Veículo+: estabilizador e Car Freeze. Jogadores+: lista, distância e observação.
+Formações de peças e ajustes gráficos locais.
+
+🎥 VISUAL E INTERFACE
+Iluminação reversível, ângulos de câmera, câmera livre e FOV.
+Interface arredondada, cores, fontes, tamanho e seções recolhíveis.
+FPS, jogadores e coordenadas na tela.
+
+⌨️ TECLADO — PADRÕES
+K: abrir/minimizar. F4: entidades. F5: itens. F6: avisos. F7: clarear ambiente.
+P: Parar tudo. H: Fly V2. Q: lista de Jogadores+. C: câmera no selecionado.
+O atalho da próxima porta começa sem tecla: escolha uma no menu. Teclas configuráveis podem ser remapeadas.
+
+🎮 CONTROLE E CELULAR
+L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
+
+🌐 IDIOMAS E REGIÕES
+🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ A detecção depende dos objetos carregados e dos nomes reconhecidos. Recursos locais não garantem imunidade às entidades. Validação em partida ainda necessária.

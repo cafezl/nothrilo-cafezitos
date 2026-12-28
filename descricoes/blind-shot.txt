@@ -1,0 +1,46 @@
+🎄🎯 BLIND SHOT V1.04 — Definitive Edition
+Nothrilo GUI • Feito por Cafezl, para meu irmão ❤️
+📅 Descrição revisada em 28/12/2026.
+
+👁️ ESP E VISIBILIDADE
+Nomes, barras de vida, distância, velocidade, contornos e preenchimento.
+Caixa da cabeça, linhas até jogadores, laser visual e distância máxima ajustável.
+Opções para partes invisíveis e modelos skin_ reconhecidos.
+
+🏆 TROFÉUS E ALVOS
+Busca de troféus, teleporte, retorno à posição anterior e tentativas automáticas de coleta com intervalo.
+Mira no jogador mais próximo, alcance e ângulo de seleção.
+Filtros de aliados e linha de visão.
+Ativação da ferramenta equipada e acompanhamento do alvo, com deslocamento ajustável.
+As ações específicas verificam o jogo e pausam conforme o estado do menu.
+
+✈️ MOVIMENTO E PROTEÇÃO
+Voo do personagem com velocidade ajustável, separado do voo de câmera.
+Caminhada, salto, pulo infinito, noclip, Anti-AFK e proteções locais de queda, fling e void.
+Posições salvas, teleporte até jogador e teleporte por clique.
+
+🌀 ITENS, EMOTES E CÂMERA
+Portal Gun original incorporada, equipamento e dimensão do portal.
+Catálogo de emotes R15 com busca, favoritos e controles de reprodução.
+Emotes equipados, busca/coleta de itens próximos e gerenciamento da mochila.
+Câmera livre, observação, FOV, iluminação e voo entre vistas A/B/C.
+
+🎨 INTERFACE E SESSÃO
+Busca, cores, fontes, escala e navegação por controle.
+FPS, jogadores, coordenadas e contagem de troféus disponível na sessão.
+Preferências de aparência/idioma, Parar tudo e encerramento dos módulos.
+
+⌨️ TECLADO E VOO
+K: abrir/minimizar. Teleporte por clique: Ctrl esquerdo + clique, com o recurso ligado.
+Voo do personagem: WASD, Espaço para subir e Ctrl para descer. No controle, Y/△ sobe e X/□ desce; celular tem botões.
+Câmera livre: WASD, Q desce, E sobe e Shift acelera; segure o botão direito para olhar.
+B: dimensão da Portal Gun enquanto o item estiver ativo.
+
+🎮 CONTROLE E CELULAR
+L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
+
+🌐 IDIOMAS E REGIÕES
+🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ Sem chave interna e sem farm de dinheiro. A coleta registra tentativas; recompensas e ações dependem do jogo. A integração dos módulos ainda precisa de validação em partida.

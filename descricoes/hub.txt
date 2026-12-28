@@ -1,0 +1,40 @@
+🎄☕ NOTHRILO HUB V5.03 — Definitive Edition
+Cafezitos V12.03 + Cart Ride V11.03 • Feito por Cafezl 👑
+📅 Descrição revisada em 28/12/2026.
+
+🛒 CARRINHO, ROTAS E VEÍCULOS
+Boost, anti-flip, freio e estabilização do carrinho.
+Gravador de rotas, checkpoints e posições salvas.
+Veículo+: Car Freeze e estabilizador com ajustes de força e distribuição pelas rodas.
+
+✈️ PERSONAGEM E EXPLORAÇÃO
+Fly e Fly V2 com direção pela câmera, velocidade e orientação ajustáveis.
+ESP, pulo infinito, noclip, Anti-AFK e ajustes de caminhada/salto.
+Portal Gun original, teleporte por clique, destinos A/B e ida até jogadores.
+Jogadores+: lista com distância e estado, seleção e observação pela câmera.
+
+🪐 GRAVIDADE E RECURSOS LOCAIS
+Formações Gravity, Super Ring e W7, com raio, altura, velocidade e força ajustáveis.
+Gravity Gun, seleção de peças e ajustes gráficos.
+Anti-fling, proteção local de queda, abrigo e anti-void.
+Catálogo de emotes R15 com busca, favoritos e controles de reprodução.
+Busca de itens próximos, mochila e prevenção de duplicatas.
+
+🎥 CÂMERA E INTERFACE
+Câmera livre/giratória, FOV, vistas salvas e voo entre vistas.
+Interface arredondada, busca, seções recolhíveis, cores, fontes e escala.
+HUD, coordenadas, FPS, jogadores e estatísticas da sessão.
+
+⌨️ TECLADO — PADRÕES
+K: abrir/minimizar. V: Fly. H: Fly V2. L: ESP. P: pulo infinito. T: ferramenta de teleporte. B: boost.
+Cafezitos: G equipa a Portal Gun. Num 1/2/3: checkpoints. X: fechar, exceto com o Portal ativo.
+Q: lista de Jogadores+. C: câmera no selecionado. Atalhos podem variar com o modo ativo ou a personalização.
+
+🎮 CONTROLE E CELULAR
+L3 + R3: abrir/minimizar. Direcional: navegar. ✕/A: confirmar. ○/B: voltar. L1/R1 ou LB/RB: mudar abas. L2/R2 ou LT/RT: ajustar valores selecionados. No celular, use os botões da interface.
+
+🌐 IDIOMAS E REGIÕES
+🇧🇷 Abre em português do Brasil. Seletor de bandeiras no canto superior esquerdo, com 40 opções regionais para 38 países.
+🗣️ Português, inglês, espanhol, francês, japonês, hindi e persa são os 7 idiomas principais. Outros 16 têm navegação parcial; “+ EN” indica textos restantes em inglês.
+
+⚠️ Funções dependem do jogo e das APIs disponíveis. As proteções são locais e não garantem invulnerabilidade. Compilação revisada; funcionamento em partida e após ofuscação ainda precisa de validação.

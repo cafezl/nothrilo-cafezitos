@@ -189,3 +189,11 @@ html:lang(fa) .i-arrow{transform:scaleX(-1)}
 
 .card>.status-ok{color:#b7f4c7;border-color:#4ade8080}
 .status-ok .dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e;flex:none}
+.description-date{color:var(--hint);font-size:14px;margin-block:8px 20px}
+.description-section{margin-block:24px}
+.description-section h3{font-size:18px;line-height:1.4;letter-spacing:0;color:var(--bright)}
+.description-section ul{padding-inline-start:22px;margin-block:10px 0}
+.description-section li{margin-block:7px;line-height:1.6}
+.description-section p{line-height:1.6;color:var(--secondary)}
+#p-list{overflow-wrap:anywhere;padding-inline-start:0}
+#p-description-download{border:1px solid var(--line)}
